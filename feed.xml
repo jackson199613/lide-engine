@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 29 Nov 2026 06:07:37 +0800</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 07:03:52 +0800</lastBuildDate>
+<item>
+<title>外贸获客成本越来越高？算清展会、平台、广告与 GEO 的账</title>
+<link>https://ileadengine.com/news/export-customer-acquisition-cost.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/export-customer-acquisition-cost.html</guid>
+<pubDate>Sun, 29 Nov 2026 07:03:52 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>外贸获客成本要按同一口径计算：把展会、B2B 平台、竞价广告和 GEO 的完全成本摊到合格询盘和成交客户上再比较。本文给出计算公式、四个渠道的成本结构对比、核算表字段，以及预算有限时先砍什么、先补什么。</description>
+</item>
 <item>
 <title>Organization 结构化数据：让 AI 认准你的公司实体</title>
 <link>https://ileadengine.com/news/organization-schema-entity.html</link>
