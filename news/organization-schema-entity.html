@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organization 结构化数据：让 AI 认准你的公司实体 | 立德引擎</title>
+<meta name="description" content="Organization 结构化数据用 JSON-LD 在官网首页或关于页声明公司的名称、法定名称、网址、Logo、地址、税号与官方账号，帮助搜索引擎和 AI 把散落各处的信息归到同一实体。本文给出 Google 推荐属性清单、出口工厂写法、示例代码与一致性自查方法。">
+<meta name="keywords" content="Organization 结构化数据,Organization Schema,JSON-LD,实体识别,legalName,sameAs,GEO,外贸独立站">
+<link rel="canonical" href="https://ileadengine.com/news/organization-schema-entity.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Organization 结构化数据：让 AI 认准你的公司实体">
+<meta property="og:description" content="Organization 结构化数据用 JSON-LD 在官网首页或关于页声明公司的名称、法定名称、网址、Logo、地址、税号与官方账号，帮助搜索引擎和 AI 把散落各处的信息归到同一实体。本文给出 Google 推荐属性清单、出口工厂写法、示例代码与一致性自查方法。">
+<meta property="og:url" content="https://ileadengine.com/news/organization-schema-entity.html">
+<meta property="og:site_name" content="立德引擎 Lead Engine">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ileadengine.com/og-cover.jpg">
+<meta property="article:published_time" content="2026-11-29T06:07:37+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Organization 结构化数据：让 AI 认准你的公司实体">
+<meta name="twitter:description" content="Organization 结构化数据用 JSON-LD 在官网首页或关于页声明公司的名称、法定名称、网址、Logo、地址、税号与官方账号，帮助搜索引擎和 AI 把散落各处的信息归到同一实体。本文给出 Google 推荐属性清单、出口工厂写法、示例代码与一致性自查方法。">
+<meta name="twitter:image" content="https://ileadengine.com/og-cover.jpg">
+<meta name="theme-color" content="#2B5BFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=41">
+<style>
+.post-meta{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--mono);font-size:.76rem;color:var(--ink-3)}
+.post-tag{background:var(--grad-soft);color:var(--blue);padding:4px 11px;border-radius:999px;font-weight:500;letter-spacing:.06em}
+.post-src{margin-top:28px;padding:18px 20px;background:var(--surface-2);border-radius:var(--radius);border-left:3px solid var(--blue)}
+.post-src strong{font-size:.82rem;font-family:var(--mono);letter-spacing:.08em;color:var(--ink-2);text-transform:uppercase}
+.post-src ul{margin:8px 0 0;padding-left:1.1em}
+.post-src li{font-size:.88rem;margin-bottom:4px}
+.log{list-style:none;margin:0;padding:0;position:relative}
+.log::before{content:'';position:absolute;left:6px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(180deg,var(--blue),var(--violet),transparent)}
+.log li{display:flex;gap:22px;padding:0 0 26px 26px;position:relative;margin:0}
+.log li::before{content:'';position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--grad);border:3px solid var(--bg-soft)}
+.log time{flex:none;width:88px;font-family:var(--mono);font-size:.78rem;color:var(--ink-3);padding-top:5px}
+.log h3{font-size:1rem;margin:0 0 4px}
+.log p{font-size:.9rem;color:var(--ink-3);margin:0}
+@media (max-width:640px){.log li{flex-direction:column;gap:4px}.log time{width:auto}}
+article.section p code,article.section li code{font-family:var(--mono);font-size:.84em;background:var(--surface-2);color:var(--ink-2);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ileadengine.com/news/organization-schema-entity.html",
+      "mainEntityOfPage": "https://ileadengine.com/news/organization-schema-entity.html",
+      "headline": "Organization 结构化数据：让 AI 认准你的公司实体",
+      "description": "Organization 结构化数据用 JSON-LD 在官网首页或关于页声明公司的名称、法定名称、网址、Logo、地址、税号与官方账号，帮助搜索引擎和 AI 把散落各处的信息归到同一实体。本文给出 Google 推荐属性清单、出口工厂写法、示例代码与一致性自查方法。",
+      "keywords": [
+        "Organization 结构化数据",
+        "Organization Schema",
+        "JSON-LD",
+        "实体识别",
+        "legalName",
+        "sameAs",
+        "GEO",
+        "外贸独立站"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-11-29T06:07:37+08:00",
+      "dateModified": "2026-11-29T06:07:37+08:00",
+      "image": "https://ileadengine.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ileadengine.com/about.html#founder",
+        "name": "蒋军",
+        "url": "https://ileadengine.com/about.html#founder"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "立德引擎",
+        "url": "https://ileadengine.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ileadengine.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://ileadengine.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "动态与行业观察",
+          "item": "https://ileadengine.com/news.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Organization 结构化数据：让 AI 认准你的公司实体",
+          "item": "https://ileadengine.com/news/organization-schema-entity.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Organization 结构化数据要放在每个页面上吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。Google 建议放在首页或单独描述公司的页面（如「关于我们」）上，并明确说明无需在每个网页中添加；其他页面用 @id 引用即可。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "中国公司的 taxID 应该填什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以填统一社会信用代码。Google 要求税号与 address 中的国家相对应，地址写中国（CN）就填中国的税号，不要混填海外子公司的税号。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "没有邓白氏编码或 LEI，会影响效果吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不必专门为此申请。这些都是推荐属性而非必填，有就按 iso6523Code 的「前缀:编号」格式填，没有就留空，把名称、网址、地址、sameAs 写准更重要。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "加了 Organization 标记，AI 就会推荐我们吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会有这种保证。Google 明确表示不能保证结构化数据相关功能一定展示；它的作用是帮机器认准你是谁，推荐与否还取决于产品参数、第三方证据和内容是否回答了买家问题。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "官网中英文名称不一样，标记里该怎么写？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "name 写对外英文品牌名，legalName 写执照或出口单证上的英文全称，中文名和旧名放进 alternateName 数组，各平台资料再按这套名称统一。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="立德引擎 动态与研究报告" href="https://ileadengine.com/feed.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <span>立德引擎 · 出海询盘产线：主动线 Email 开发 + 被动线 GEO 获客</span>
+      <div class="topbar-contact">
+        <a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a>
+        <a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="/index.html">
+        <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+        <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/index.html">首页</a></li>
+        <li><a href="/solutions.html">行业方案</a></li>
+        <li><a href="/method.html">方法论</a></li>
+        <li><a href="/pipeline.html">询盘产线</a></li>
+        <li><a href="/pricing.html">服务档位</a></li>
+        <li><a href="/insights.html">资源中心</a></li>
+        <li><a href="/cases.html">客户实证</a></li>
+        <li><a href="/about.html">关于我们</a></li>
+        <li><a href="/contact.html">免费诊断</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn--primary" href="/contact.html">免费 AI 能见度诊断</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+
+<article class="section" id="organization-schema-entity" data-kw="33">
+  <div class="container" style="max-width:820px">
+    <div class="reveal">
+      <p class="post-meta" style="margin-bottom:8px"><a href="/news.html">← 返回动态</a></p>
+      <div class="post-meta"><span class="post-tag">实操技巧</span><time datetime="2026-11-29">2026-11-29</time><span class="post-author">作者 <a href="/about.html#founder" rel="author">蒋军</a></span></div>
+      <h1 style="font-size:clamp(1.6rem,3vw,2.2rem)">Organization 结构化数据：让 AI 认准你的公司实体</h1>
+<p>Organization 结构化数据，是在官网首页或「关于我们」页用 JSON-LD 声明「这家公司是谁」的一段机器可读代码：正式名称、法定名称、网址、Logo、地址、联系方式、成立日期、税号，以及它在 LinkedIn 等平台上的官方账号。它解决的不是排名问题，而是「认错人」问题。中文名、英文名、拼音名、展会简称混用的出口工厂，很容易被搜索引擎和 AI 当成几家互不相干的公司，或者和同名企业混在一起。把 Organization 写对、写全，并让各处说法一致，AI 才有可能把散落在网上的信息归到同一个实体名下。</p>
+
+<div class="post-src"><strong>要点速览</strong><ul>
+<li>Google 的 Organization 文档没有必填属性，但列出了 name、legalName、url、logo、address、sameAs、taxID 等二十多个推荐属性，建议尽量填全。</li>
+<li>标记放在首页或单独的「关于我们」页即可，Google 明确表示不需要每一页都加。</li>
+<li>Logo 至少 112×112 像素，图片网址必须可抓取、可编入索引。</li>
+<li>最容易出错的不是代码，而是名称不一致：官网、营业执照英文名、B2B 平台、LinkedIn 各写各的。</li>
+<li>结构化数据不保证任何展示或推荐，它的作用是降低机器「猜」的成分。</li>
+</ul></div>
+
+<h2>AI 为什么会认错我的公司？</h2>
+<p>先看一个出口工厂很常见的情况：营业执照上的英文名是「Ningbo XX Seal Technology Co., Ltd.」，官网 Logo 旁写的是简称「XX Seals」，阿里巴巴国际站店铺名又是另一个拼法，展会会刊里还有一个更早的旧名。对人来说这显然是同一家；对程序来说，这是四个字符串，能不能合并取决于有没有足够的证据把它们连起来。</p>
+<p>AI 回答「有哪些可靠的中国 O 型圈供应商」这类问题时，需要把不同来源的信息拼成对一家公司的完整描述：在哪、做什么、成立多久、有没有认证。如果名称对不上，你的认证信息可能挂在一个名字下，产品参数挂在另一个名字下，哪一边都不够完整，自然就不容易被点名。更糟的情况是和同名、近似名企业混淆，把别人的信息算到你头上，或者反过来。</p>
+<p>Organization 结构化数据就是你在自己官网上给出的「官方身份卡」：用固定字段告诉程序，这些名称都指向同一个主体，这个主体的网址、地址、税号、官方账号分别是什么。这正是我们在<a href="/method.html">GEO 方法论</a>里把「语义重塑」放在第一步的原因：先让机器认准你，再谈推荐你。</p>
+
+<h2>Google 推荐填写哪些属性？</h2>
+<p>根据 Google 搜索中心的 Organization 结构化数据文档（中文版最近一次更新于 2026 年 9 月），这种标记没有必填属性，但推荐属性很多。下表按出口工厂的实际情况挑出最该填的几项，并说明常见写法：</p>
+<div class="table-wrap"><table>
+<thead><tr><th>属性</th><th>含义</th><th>出口工厂的写法建议</th><th>优先级</th></tr></thead>
+<tbody>
+<tr><td>name</td><td>对外常用名称</td><td>与官网 Logo、页面标题保持一致的英文品牌名</td><td>必填级</td></tr>
+<tr><td>legalName</td><td>法定注册名称</td><td>营业执照或出口单证上的英文全称，逐字一致</td><td>必填级</td></tr>
+<tr><td>alternateName</td><td>别名</td><td>中文名、旧名、常见简称，都放进数组</td><td>高</td></tr>
+<tr><td>url</td><td>官网网址</td><td>带协议的首页网址；Google 称其有助于唯一识别组织</td><td>必填级</td></tr>
+<tr><td>logo</td><td>标志图片</td><td>≥112×112 像素，可抓取，在白底上清晰可见</td><td>高</td></tr>
+<tr><td>address</td><td>地址</td><td>拆成街道、城市、省份、邮编、国家代码（CN）</td><td>高</td></tr>
+<tr><td>contactPoint / email / telephone</td><td>联系方式</td><td>电话带国家码和区号，写主要对外号码</td><td>高</td></tr>
+<tr><td>sameAs</td><td>其他平台官方主页</td><td>LinkedIn 公司页、YouTube 频道、行业协会会员页等</td><td>高</td></tr>
+<tr><td>foundingDate</td><td>成立日期</td><td>与营业执照一致，ISO 格式如 2009-05-18</td><td>中</td></tr>
+<tr><td>taxID / vatID</td><td>税号</td><td>中国企业可填统一社会信用代码；须与 address 国家对应</td><td>中</td></tr>
+<tr><td>iso6523Code / duns / leiCode</td><td>国际机构编码</td><td>有邓白氏编码或 LEI 的再填；Google 建议改用 iso6523Code 加前缀</td><td>有则填</td></tr>
+<tr><td>numberOfEmployees</td><td>员工人数</td><td>如实填写，别和展会资料、平台资料打架</td><td>可选</td></tr>
+</tbody></table></div>
+<p>表里的 iso6523Code 值得多说一句：它由「机构代码 + 冒号 + 编号」组成，例如邓白氏编码前缀为 0060，LEI 前缀为 0199。Google 在文档中建议用这种写法逐步替代单独的 duns 和 leiCode 属性。如果你的工厂没有这些编码，不必为此专门去申请，空着即可。</p>
+<p>另外，Google 建议使用与组织相符的最具体子类型，例如电商网站用 OnlineStore。对大多数以展示产品、获取询盘为主的工厂官网，直接使用 Organization 即可，不需要硬套 LocalBusiness 之类面向门店的类型。</p>
+
+<h2>一段可直接参考的 JSON-LD 长什么样？</h2>
+<p>下面以一家密封件工厂为例，公司名、网址、税号均为演示虚构，请替换成你自己的真实信息：</p>
+<pre style="overflow-x:auto;background:rgba(43,91,255,.06);border:1px solid rgba(43,91,255,.15);padding:16px;border-radius:8px;font-size:.82rem;line-height:1.55;white-space:pre"><code>{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.example-seals.com/#org",
+  "name": "Example Seals",
+  "alternateName": ["示例密封", "Example Seal Tech"],
+  "legalName": "Ningbo Example Seal Technology Co., Ltd.",
+  "url": "https://www.example-seals.com/",
+  "logo": "https://www.example-seals.com/logo-512.png",
+  "description": "Manufacturer of FKM and EPDM O-rings to AS568 and ISO 3601.",
+  "foundingDate": "2009-05-18",
+  "taxID": "91330200XXXXXXXXXX",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "No. 88 Example Road",
+    "addressLocality": "Ningbo",
+    "addressRegion": "Zhejiang",
+    "postalCode": "315000",
+    "addressCountry": "CN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "email": "sales@example-seals.com",
+    "telephone": "+86-574-0000-0000",
+    "availableLanguage": ["en", "zh-CN"]
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/example-seals",
+    "https://www.youtube.com/@exampleseals"
+  ]
+}</code></pre>
+<p>几个容易被忽略的细节：</p>
+<ul>
+<li><strong>用 @id 给实体一个固定编号</strong>：例如「首页网址 + #org」。之后产品页里 Product 的 manufacturer、文章页里的 publisher，都引用这个 @id，全站的数据就指向同一个公司实体，而不是每页各写一遍名字。</li>
+<li><strong>sameAs 只放你能控制的官方主页</strong>：不要放新闻报道、第三方目录的搜索结果页，更不要放别人公司的链接。每一个 sameAs 页面上的公司名称，都应该能和 legalName 或 name 对上。</li>
+<li><strong>写进初始 HTML</strong>：放在 <code>&lt;script type="application/ld+json"&gt;</code> 里随页面一起输出，不要靠前端脚本延迟生成。</li>
+<li><strong>页面可见信息要一致</strong>：标记里写的地址、电话、成立日期，在「关于我们」或页脚里应当能看到相同内容。</li>
+</ul>
+
+<h2>Organization 和 Product、FAQPage 是什么关系？</h2>
+<p>可以把三者理解为一张网。Organization 是中心节点，回答「你是谁」；<a href="/news/product-schema-industrial.html">Product 结构化数据</a>回答「你卖什么、参数是多少」，并通过 manufacturer 或 brand 指回 Organization；<a href="/news/faqpage-schema.html">FAQPage</a> 回答「买家常问什么」。只做 Product 不做 Organization，产品信息就缺了一个可靠的归属；只做 Organization 不做 Product，AI 知道你是谁，却不知道你能解决什么采购问题。</p>
+<p>实际排期上，我们一般建议先做 Organization，因为它只需要写一次、改动小，又是其他标记引用的基础；再按主推产品逐页补 Product 和 FAQPage。</p>
+
+<h2>写完之后怎么检查有没有生效？</h2>
+<p>代码层面，用 Google 的富媒体搜索结果测试工具或 Schema Markup Validator 检查语法和字段是否被识别。但对出口工厂来说，更重要的是「一致性检查」，可以按下面的顺序自查：</p>
+<ul>
+<li>把营业执照英文名、官网 legalName、B2B 平台公司名、LinkedIn 公司页名称放在一起逐字比对，包括 Co., Ltd. 的写法和标点。</li>
+<li>检查 sameAs 里的每个链接是否能打开、是否确实是官方账号、是否反向链接到官网。</li>
+<li>检查地址：官网页脚、标记、平台资料是否同一个地址，搬过厂的要把旧地址更新掉。</li>
+<li>隔一段时间，用英文向 ChatGPT、Perplexity 等工具提问「Who is [你的英文名]?」，看 AI 描述的成立时间、地点、主营产品是否与你一致，有没有和别家混淆。</li>
+</ul>
+<p>需要提醒的是，Google 在文档中说得很明白：使用结构化数据不保证相关功能一定出现在搜索结果里。AI 平台也没有公开承诺会读取哪些字段。Organization 标记的价值在于减少歧义，而不是换取某种保证。任何声称「加了 Schema 就能被 AI 推荐」的说法，都应该打个问号。</p>
+
+<h2>先做哪一步最划算？</h2>
+<p>如果你只有半天时间，建议先做一件事：把公司名称统一。定下一个对外英文品牌名和一个法定英文全称，写进官网标记，再逐个平台去改资料。这一步不需要技术，却往往是 AI 认不准一家工厂最主要的原因。代码本身，半小时就能写完。</p>
+<p>如果想知道 AI 现在是怎么描述你公司的、有没有把你和别人认混，可以<a href="/contact.html">申请一份免费的 AI 能见度诊断</a>，我们会用固定问题实测主流 AI 平台，并列出实体信息不一致的具体位置。</p>
+<h2>常见问题</h2>
+<p><strong>问：Organization 结构化数据要放在每个页面上吗？</strong><br>
+答：不需要。Google 建议放在首页或单独描述公司的页面（如「关于我们」）上，并明确说明无需在每个网页中添加；其他页面用 @id 引用即可。</p>
+<p><strong>问：中国公司的 taxID 应该填什么？</strong><br>
+答：可以填统一社会信用代码。Google 要求税号与 address 中的国家相对应，地址写中国（CN）就填中国的税号，不要混填海外子公司的税号。</p>
+<p><strong>问：没有邓白氏编码或 LEI，会影响效果吗？</strong><br>
+答：不必专门为此申请。这些都是推荐属性而非必填，有就按 iso6523Code 的「前缀:编号」格式填，没有就留空，把名称、网址、地址、sameAs 写准更重要。</p>
+<p><strong>问：加了 Organization 标记，AI 就会推荐我们吗？</strong><br>
+答：不会有这种保证。Google 明确表示不能保证结构化数据相关功能一定展示；它的作用是帮机器认准你是谁，推荐与否还取决于产品参数、第三方证据和内容是否回答了买家问题。</p>
+<p><strong>问：官网中英文名称不一样，标记里该怎么写？</strong><br>
+答：name 写对外英文品牌名，legalName 写执照或出口单证上的英文全称，中文名和旧名放进 alternateName 数组，各平台资料再按这套名称统一。</p>
+<div class="post-src"><strong>参考来源</strong><ul><li><a href="https://developers.google.com/search/docs/appearance/structured-data/organization?hl=zh-cn" target="_blank" rel="noopener">Google 搜索中心：组织 (Organization) 结构化数据</a></li><li><a href="https://developers.google.com/search/blog/2023/11/introducing-organization-markup" target="_blank" rel="noopener">Google Search Central Blog: Expanding markup support for Organization details (2023-11-29)</a></li><li><a href="https://schema.org/Organization" target="_blank" rel="noopener">Schema.org: Organization</a></li></ul></div>
+    </div>
+  </div>
+</article>
+<aside class="inline-cta reveal">
+  <div class="inline-cta-txt"><strong>先看看 AI 现在怎么回答你的品类</strong><p>用海外买家的真实问法实测你的品牌与品类，3 个工作日交付带截图的《AI 能见度诊断报告》，免费。</p></div>
+  <div class="btn-row"><a class="btn btn--primary" href="/contact.html">免费领取诊断报告</a><a class="btn btn--ghost" href="/news.html">更多动态 →</a></div>
+</aside>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/index.html">
+          <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+          <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+        </a>
+        <p style="margin-top:14px;max-width:34ch">为中国出海工厂搭建询盘产线：一条主动线用 Email 找到他，一条被动线用 GEO 让他找到你。覆盖全行业，尤擅技术型与参数密集型产品。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/method.html">GEO 方法论</a></li>
+          <li><a href="/pipeline.html">出海询盘产线</a></li>
+          <li><a href="/pricing.html">服务档位与报价</a></li>
+          <li><a href="/solutions.html">行业方案</a></li>
+          <li><a href="/contact.html">AI 能见度诊断</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>公司</h4>
+        <ul>
+          <li><a href="/about.html">关于立德引擎</a></li>
+          <li><a href="/insights.html">资源中心</a></li>
+          <li><a href="/cases.html">客户实证</a></li>
+          <li><a href="/downloads.html">资料下载</a></li>
+          <li><a href="/checklist.html">GEO 自查工具</a></li>
+          <li><a href="/faq.html">技术问答</a></li>
+          <li><a href="/how-to.html">操作指南</a></li>
+          <li><a href="/quality.html">交付质量控制</a></li>
+          <li><a href="/privacy.html">隐私政策与合规</a></li>
+          <li><a href="/search.html">站内搜索</a></li>
+          <li><a href="/playbook.html">内容运营手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a></li>
+          <li><a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a></li>
+          <li>工作时间：周一至周五 9:00–18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> 立德引擎 Lead Engine 是立德引擎（龙岩市新罗区）科技有限责任公司旗下品牌，创始人蒋军· 统一社会信用代码 91350802MAKK5JW986 · 福建省龙岩市新罗区西陂街道商务板块青年创业大厦 2106</span>
+      <span><a href="/about.html#credentials">营业执照与企业资质</a> · 本站结构化数据与内容策略即为我们交付能力的样板间。</span>
+    </div>
+  </div>
+</footer>
+<!-- 常驻咨询条 -->
+<aside class="rail" aria-label="快捷联系">
+  <div class="rail-item">
+    <a href="tel:+8618950174503">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+      电话咨询
+    </a>
+    <div class="rail-pop"><strong>+86 189 5017 4503</strong><br>+1 619-609-3350</div>
+  </div>
+<div class="rail-item">
+    <button type="button" id="open-chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.9 8.9 0 01-4-.9L3 21l1.9-4.9A8.4 8.4 0 013 11.5a8.4 8.4 0 019-8.4 8.4 8.4 0 019 8.4z"/></svg>
+      在线咨询
+    </button>
+    <div class="rail-pop">留下联系方式，1 个工作日内回复</div>
+  </div>
+  <div class="rail-item">
+    <a href="mailto:sales@ileadengine.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+      邮件咨询
+    </a>
+    <div class="rail-pop">sales@ileadengine.com</div>
+  </div>
+  <div class="rail-item">
+    <a href="/contact.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg>
+      免费诊断
+    </a>
+    <div class="rail-pop">3 个工作日交付《AI 能见度诊断报告》</div>
+  </div>
+  <div class="rail-item">
+    <button type="button" id="to-top" aria-label="回到顶部">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      顶部
+    </button>
+  </div>
+</aside>
+
+<script src="/main.js?v=40"></script>
+</body>
+</html>

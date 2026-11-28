@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 28 Nov 2026 07:03:54 +0800</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 06:07:37 +0800</lastBuildDate>
+<item>
+<title>Organization 结构化数据：让 AI 认准你的公司实体</title>
+<link>https://ileadengine.com/news/organization-schema-entity.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/organization-schema-entity.html</guid>
+<pubDate>Sun, 29 Nov 2026 06:07:37 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>Organization 结构化数据用 JSON-LD 在官网首页或关于页声明公司的名称、法定名称、网址、Logo、地址、税号与官方账号，帮助搜索引擎和 AI 把散落各处的信息归到同一实体。本文给出 Google 推荐属性清单、出口工厂写法、示例代码与一致性自查方法。</description>
+</item>
 <item>
 <title>Gemini 搜索优化：它如何回答采购问题？外贸网站应对要点</title>
 <link>https://ileadengine.com/news/gemini-search-b2b.html</link>
