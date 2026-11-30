@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 01 Dec 2026 06:07:23 +0800</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 07:04:11 +0800</lastBuildDate>
+<item>
+<title>交叉引用对照表怎么做？工业品替代型号页面写法（2026）</title>
+<link>https://ileadengine.com/news/cross-reference-table.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/cross-reference-table.html</guid>
+<pubDate>Tue, 01 Dec 2026 07:04:11 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>交叉引用对照表要把每组「我方牌号 ↔ 他方型号」拆成一行结构化数据：型号写法统一、对应等级分级、关键参数并列、来源与更新日期写明，并以 HTML 表格发布在总表页和单型号页，方便工程师初筛，也让 AI 能读取和核对。</description>
+</item>
 <item>
 <title>中国工厂出海的新获客逻辑：从被搜索到被推荐</title>
 <link>https://ileadengine.com/news/chinese-factories-going-global.html</link>
