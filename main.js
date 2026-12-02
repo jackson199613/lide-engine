@@ -1006,7 +1006,7 @@
   holder.id = 'google_translate_element';
   holder.style.display = 'none';
   document.body.appendChild(holder);
-  var started = false, failed = false, pending = 0, tries = 0, waitTip = null;
+  var started = false, failed = false, tries = 0, waitTip = null;
   function clearTip() { if (waitTip && waitTip.parentNode) waitTip.parentNode.removeChild(waitTip); waitTip = null; }
   window.googleTranslateElementInit = function () {
     /* global google */
@@ -1027,20 +1027,17 @@
     clearTip();
     fail();
   }
-  // 第一个请求可能卡住十几秒（浏览器里残留的坏连接），所以 3.5 秒没好就并行再发一个，
-  // 谁先到用谁；每次带随机参数，避免命中缓存的失败结果。最多 3 次。
+  // 同一时间只发一个请求：并行发多个会让 Google 脚本重复加载、互相覆盖，翻译引擎失灵。
+  // 网络慢时第一个请求可能卡十几秒，这里耐心等；真的报错才换地址重试（最多 3 次）。
+  // 每次带随机参数，避免命中浏览器缓存的失败结果。
   function load() {
-    if (started || failed || tries >= 3) return;
-    tries++; pending++;
+    if (started || failed) return;
+    if (tries >= 3) { giveUp(); return; }
+    tries++;
     var s = document.createElement('script');
     s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit&_=' + Date.now() + tries;
     s.async = true;
-    var t = setTimeout(load, 3500);
-    s.onload = function () { pending--; clearTimeout(t); };
-    s.onerror = function () {
-      pending--; clearTimeout(t);
-      if (tries < 3) load(); else if (pending === 0) giveUp();
-    };
+    s.onerror = function () { if (s.parentNode) s.parentNode.removeChild(s); load(); };
     document.head.appendChild(s);
   }
   load();
