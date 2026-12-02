@@ -842,8 +842,8 @@
   var SRC = 'zh-CN';
   var LANGS = [
     { code: 'zh', label: '中文', title: '中文' },
-    { code: 'en', label: 'EN', title: 'English' },
-    { code: 'ms', label: 'BM', title: 'Bahasa Melayu' }
+    { code: 'en', label: 'English', short: 'EN', title: 'English · 英文' },
+    { code: 'ms', label: 'Melayu', short: 'Melayu', title: 'Bahasa Melayu · 马来语' }
   ];
 
   function current() {
@@ -883,7 +883,7 @@
     LANGS.forEach(function (l) {
       var b = document.createElement('button');
       b.type = 'button';
-      b.textContent = l.label;
+      b.innerHTML = '<span class="ls-full">' + l.label + '</span>' + '<span class="ls-short">' + (l.short || l.label) + '</span>';
       b.title = l.title;
       b.lang = l.code;
       if (l.code === lang) b.setAttribute('aria-pressed', 'true');

@@ -179,6 +179,9 @@ strong { color: var(--ink); font-weight: 600; }
 .lang-switch button:hover { color: var(--blue); }
 .lang-switch button[aria-pressed="true"] { background: var(--ink); color: #fff; }
 .lang-switch button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.lang-switch .ls-short { display: none; }
+@media (max-width: 400px) { .lang-switch .ls-full { display: none; } .lang-switch .ls-short { display: inline; } }
+@media (max-width: 350px) { .brand > span { display: none; } .lang-switch button { min-width: 0; padding: 0 6px; } .nav-cta { gap: 6px; } .nav-toggle { width: 42px; height: 42px; } }
 @media (max-width: 420px) { .lang-switch button { min-width: 32px; padding: 0 7px; font-size: .74rem; } .nav-cta { gap: 8px; } }
 /* 隐藏 Google 翻译自带的顶栏和悬浮提示 */
 .is-translated body { top: 0 !important; position: static !important; }
