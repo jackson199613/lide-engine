@@ -830,3 +830,100 @@
   box.addEventListener('change', calc);
   calc();
 })();
+
+/* Language switcher — 中文 / English / Bahasa Melayu ------------------------
+ * 网站原文是中文；EN / BM 由 Google 网页翻译即时生成。
+ * 只有访客选了外语才会加载 Google 脚本，中文访客（含国内）不受影响。 */
+(function () {
+  'use strict';
+  var SRC = 'zh-CN';
+  var LANGS = [
+    { code: 'zh', label: '中文', title: '中文' },
+    { code: 'en', label: 'EN', title: 'English' },
+    { code: 'ms', label: 'BM', title: 'Bahasa Melayu' }
+  ];
+
+  function current() {
+    var m = document.cookie.match(/(?:^|;\s*)googtrans=([^;]*)/);
+    if (!m) return 'zh';
+    var to = decodeURIComponent(m[1]).split('/').pop();
+    return (to === 'en' || to === 'ms') ? to : 'zh';
+  }
+
+  function setCookie(val) {
+    var host = location.hostname;
+    var root = host.replace(/^www\./, '');
+    var exp = val ? '' : '; expires=Thu, 01 Jan 1970 00:00:00 GMT';
+    var v = 'googtrans=' + (val || '') + exp + '; path=/';
+    document.cookie = v;
+    if (root.indexOf('.') > 0) {
+      document.cookie = v + '; domain=' + root;
+      document.cookie = v + '; domain=.' + root;
+    }
+  }
+
+  function choose(code) {
+    if (code === current()) return;
+    setCookie(code === 'zh' ? '' : '/' + SRC + '/' + code);
+    location.reload();
+  }
+
+  // Switcher UI
+  var cta = document.querySelector('.nav-cta');
+  var lang = current();
+  if (cta) {
+    var box = document.createElement('div');
+    box.className = 'lang-switch notranslate';
+    box.setAttribute('translate', 'no');
+    box.setAttribute('role', 'group');
+    box.setAttribute('aria-label', 'Language');
+    LANGS.forEach(function (l) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = l.label;
+      b.title = l.title;
+      b.lang = l.code;
+      if (l.code === lang) b.setAttribute('aria-pressed', 'true');
+      b.addEventListener('click', function () { choose(l.code); });
+      box.appendChild(b);
+    });
+    // 桌面：放顶部信息条（导航栏放不下）；手机：放菜单按钮旁
+    var bar = document.querySelector('.topbar-contact');
+    var mq = window.matchMedia('(max-width: 860px)');
+    var place = function () {
+      if (mq.matches || !bar) { box.classList.remove('lang-switch--bar'); cta.insertBefore(box, cta.firstChild); }
+      else { box.classList.add('lang-switch--bar'); bar.appendChild(box); }
+    };
+    place();
+    if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place);
+  }
+
+  if (lang === 'zh') return;
+
+  // Load Google translate only when a foreign language is chosen
+  document.documentElement.classList.add('is-translated');
+  var holder = document.createElement('div');
+  holder.id = 'google_translate_element';
+  holder.style.display = 'none';
+  document.body.appendChild(holder);
+  window.googleTranslateElementInit = function () {
+    /* global google */
+    new google.translate.TranslateElement({
+      pageLanguage: SRC,
+      includedLanguages: 'en,ms',
+      autoDisplay: false
+    }, 'google_translate_element');
+  };
+  var s = document.createElement('script');
+  s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+  s.async = true;
+  s.onerror = function () {
+    // 翻译服务连不上（例如国内网络）：退回中文，避免按钮状态和页面不一致
+    setCookie('');
+    var btns = document.querySelectorAll('.lang-switch button');
+    Array.prototype.forEach.call(btns, function (b) {
+      b.setAttribute('aria-pressed', b.lang === 'zh' ? 'true' : 'false');
+    });
+  };
+  document.head.appendChild(s);
+})();

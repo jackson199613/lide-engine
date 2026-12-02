@@ -167,6 +167,24 @@ strong { color: var(--ink); font-weight: 600; }
 .nav-toggle { display: none; background: #fff; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); width: 46px; height: 46px; cursor: pointer; align-items: center; justify-content: center; }
 .nav-toggle svg { stroke: var(--ink); }
 
+/* Language switcher (中文 / EN / BM) */
+.lang-switch { display: inline-flex; align-items: center; padding: 3px; border: 1px solid var(--border-strong); border-radius: 999px; background: #fff; }
+.lang-switch button { white-space: nowrap; }
+.lang-switch.lang-switch--bar { padding: 2px; background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.18); }
+.lang-switch.lang-switch--bar button { color: #D7DEF0; min-height: 26px; min-width: 34px; font-size: .76rem; }
+.lang-switch.lang-switch--bar button:hover { color: var(--cyan); }
+.lang-switch.lang-switch--bar button[aria-pressed="true"] { background: #fff; color: var(--ink); }
+.topbar-contact { align-items: center; }
+.lang-switch button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: .8rem; font-weight: 600; line-height: 1; min-width: 38px; min-height: 34px; padding: 0 10px; border-radius: 999px; cursor: pointer; transition: background .15s, color .15s; }
+.lang-switch button:hover { color: var(--blue); }
+.lang-switch button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.lang-switch button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+@media (max-width: 420px) { .lang-switch button { min-width: 32px; padding: 0 7px; font-size: .74rem; } .nav-cta { gap: 8px; } }
+/* 隐藏 Google 翻译自带的顶栏和悬浮提示 */
+.is-translated body { top: 0 !important; position: static !important; }
+iframe.skiptranslate, .goog-te-banner-frame, body > .skiptranslate, #goog-gt-tt, .goog-te-balloon-frame, .VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf { display: none !important; }
+.goog-text-highlight { background: none !important; box-shadow: none !important; }
+
 /* Hero — Aurora mesh ------------------------------------------------------ */
 .hero {
   position: relative; overflow: hidden;
