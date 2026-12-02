@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 02 Dec 2026 07:08:34 +0800</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 06:06:47 +0800</lastBuildDate>
+<item>
+<title>阿里国际站还是独立站？AI 推荐时代的渠道组合（2026）</title>
+<link>https://ileadengine.com/news/alibaba-vs-own-website.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/alibaba-vs-own-website.html</guid>
+<pubDate>Thu, 03 Dec 2026 06:06:47 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>阿里巴巴国际站和独立站不是二选一：国际站让平台内的 AI 采购助手找到你并完成成交，独立站让 ChatGPT、Perplexity 等通用 AI 读懂并点名你。本文对比两者在 AI 推荐时代的分工、各自短板、组合搭法与预算优先级，关键是两边说同一套事实。</description>
+</item>
 <item>
 <title>AI 搜索优化和传统搜索优化有何不同？6 处实操变化</title>
 <link>https://ileadengine.com/news/ai-search-optimization.html</link>
