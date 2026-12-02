@@ -311,7 +311,9 @@
 
   /* --- 标题逐字入场 --- */
   var h1 = hero.querySelector('h1');
-  if (h1 && !reduced) {
+  // 外语模式不拆字：拆成单字后 Google 会逐字翻译，标题会变乱码
+  var foreign = /(?:^|;\s*)googtrans=\/zh-CN\/(en|ms)/.test(document.cookie);
+  if (h1 && !reduced && !foreign) {
     var walk = function (node) {
       var out = [];
       node.childNodes.forEach(function (n) {
@@ -427,6 +429,7 @@
 (function () {
   if (!document.body || document.body.dataset.intro !== 'on') return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (/(?:^|;\s*)googtrans=\/zh-CN\/(en|ms)/.test(document.cookie)) return; // 外语模式跳过开屏
   try { if (sessionStorage.getItem('le_splash')) return; } catch (e) {}
 
   var ORBS = {
@@ -920,6 +923,7 @@
   s.onerror = function () {
     // 翻译服务连不上（例如国内网络）：退回中文，避免按钮状态和页面不一致
     setCookie('');
+    document.documentElement.classList.remove('is-translated');
     var btns = document.querySelectorAll('.lang-switch button');
     Array.prototype.forEach.call(btns, function (b) {
       b.setAttribute('aria-pressed', b.lang === 'zh' ? 'true' : 'false');

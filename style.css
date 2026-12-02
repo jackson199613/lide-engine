@@ -184,6 +184,16 @@ strong { color: var(--ink); font-weight: 600; }
 .is-translated body { top: 0 !important; position: static !important; }
 iframe.skiptranslate, .goog-te-banner-frame, body > .skiptranslate, #goog-gt-tt, .goog-te-balloon-frame, .VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf { display: none !important; }
 .goog-text-highlight { background: none !important; box-shadow: none !important; }
+/* 外语模式：英文/马来文导航更长，桌面也收进菜单按钮，避免挤成多行 */
+.is-translated .nav-links a, .is-translated .nav-cta .btn, .is-translated .brand > span { white-space: nowrap; }
+@media (max-width: 1500px) {
+  .is-translated .nav-toggle { display: flex; }
+  .is-translated .nav { position: relative; }
+  .is-translated .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: #fff; border-bottom: 1px solid var(--border); padding: 10px 16px 18px; box-shadow: var(--shadow); z-index: 50; }
+  .is-translated .nav-links.is-open { display: flex; }
+  .is-translated .nav-links a { padding: 12px 10px; border-radius: var(--radius-sm); }
+  .is-translated .topbar .container > span { display: none; }
+}
 
 /* Hero — Aurora mesh ------------------------------------------------------ */
 .hero {
