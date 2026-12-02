@@ -956,11 +956,13 @@
   holder.id = 'google_translate_element';
   holder.style.display = 'none';
   document.body.appendChild(holder);
-  var started = false;
+  var started = false, failed = false, pending = 0, tries = 0, waitTip = null;
+  function clearTip() { if (waitTip && waitTip.parentNode) waitTip.parentNode.removeChild(waitTip); waitTip = null; }
   window.googleTranslateElementInit = function () {
     /* global google */
-    if (started) return;
+    if (started || failed) return;
     started = true;
+    clearTip();
     applyManual();
     new google.translate.TranslateElement({
       pageLanguage: SRC,
@@ -968,15 +970,38 @@
       autoDisplay: false
     }, 'google_translate_element');
   };
-  // 每次带随机参数：避免浏览器/CDN 缓存了一次失败结果后一直加载失败；失败自动重试一次
-  function load(attempt) {
+  function giveUp() {
+    if (started || failed) return;
+    failed = true;
+    clearTip();
+    fail();
+  }
+  // 第一个请求可能卡住十几秒（浏览器里残留的坏连接），所以 3.5 秒没好就并行再发一个，
+  // 谁先到用谁；每次带随机参数，避免命中缓存的失败结果。最多 3 次。
+  function load() {
+    if (started || failed || tries >= 3) return;
+    tries++; pending++;
     var s = document.createElement('script');
-    s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit&_=' + Date.now() + attempt;
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit&_=' + Date.now() + tries;
     s.async = true;
-    s.onerror = function () { if (attempt < 1) load(attempt + 1); else fail(); };
+    var t = setTimeout(load, 3500);
+    s.onload = function () { pending--; clearTimeout(t); };
+    s.onerror = function () {
+      pending--; clearTimeout(t);
+      if (tries < 3) load(); else if (pending === 0) giveUp();
+    };
     document.head.appendChild(s);
   }
-  load(0);
-  // 12 秒还没起来（网络被拦截时请求可能一直挂着）也按失败处理
-  setTimeout(function () { if (!started) fail(); }, 12000);
+  load();
+  // 1.5 秒还没好，给访客一个"正在切换"的提示
+  setTimeout(function () {
+    if (started || failed) return;
+    waitTip = document.createElement('div');
+    waitTip.className = 'lang-toast notranslate';
+    waitTip.setAttribute('role', 'status');
+    waitTip.textContent = lang === 'ms' ? 'Menukar bahasa… · 正在切换语言…' : 'Switching language… · 正在切换语言…';
+    document.body.appendChild(waitTip);
+  }, 1500);
+  // 30 秒仍未成功才算失败（国内网络下请求会一直挂着）
+  setTimeout(giveUp, 30000);
 })();
