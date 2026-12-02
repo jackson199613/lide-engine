@@ -187,6 +187,8 @@ strong { color: var(--ink); font-weight: 600; }
 .is-translated body { top: 0 !important; position: static !important; }
 iframe.skiptranslate, .goog-te-banner-frame, body > .skiptranslate, #goog-gt-tt, .goog-te-balloon-frame, .VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf { display: none !important; }
 .goog-text-highlight { background: none !important; box-shadow: none !important; }
+.lang-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 9999; max-width: min(92vw, 520px); padding: 12px 18px; border-radius: 12px; background: var(--ink); color: #fff; font-size: .88rem; line-height: 1.5; box-shadow: 0 10px 30px rgba(11,16,32,.25); transition: opacity .5s; }
+.lang-toast.is-out { opacity: 0; }
 /* 外语模式：英文/马来文导航更长，桌面也收进菜单按钮，避免挤成多行 */
 .is-translated .nav-links a, .is-translated .nav-cta .btn, .is-translated .brand > span { white-space: nowrap; }
 .is-translated .nav-toggle { display: flex; }
