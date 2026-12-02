@@ -45,6 +45,7 @@
         var el = entry.target;
         var target = parseFloat(el.getAttribute('data-count'));
         var suffix = el.getAttribute('data-suffix') || '';
+        if (/(?:^|;\s*)googtrans=\/zh-CN\/(en|ms)/.test(document.cookie)) suffix = suffix.replace(/\s*倍/, '×');
         var prefix = el.getAttribute('data-prefix') || '';
         var decimals = (String(target).split('.')[1] || '').length;
         var start = null, dur = 1100;
@@ -934,7 +935,11 @@
         var word = g[m[0]], before = text.slice(0, m.index);
         // 句首 / 标点后首字母大写
         if (/^\s*$/.test(before) || /[。！？：:·—|｜\n]\s*$/.test(before)) word = word.charAt(0).toUpperCase() + word.slice(1);
-        sp.textContent = word;
+        // 中文没有空格，Google 翻完会把外文词和前后文粘在一起，所以两侧补空格（紧挨标点时不补）
+        var after = text.slice(m.index + m[0].length);
+        var padL = /\S/.test(before) && !/[（(「『“"《\[]\s*$/.test(before) ? ' ' : '';
+        var padR = /\S/.test(after) && !/^\s*[，。、：:；;！!？?）)」』”"》\],.]/.test(after) ? ' ' : '';
+        sp.textContent = padL + word + padR;
         frag.appendChild(sp);
         last = m.index + m[0].length;
       }
@@ -942,6 +947,13 @@
       node.parentNode.replaceChild(frag, node);
     });
     document.title = document.title.replace(/立德引擎/g, 'Lead Engine');
+    // 标题里没法加保护标记，Google 会把 Lead Engine 译成 Enjin Utama 等，翻完再改回来
+    var fixTitle = function () {
+      var t = document.title.replace(/Enjin (Utama|Lide|Petunjuk|Plumbum|Memimpin)|Lide Engine|Leading Engine|Lead engine/gi, 'Lead Engine');
+      if (t !== document.title) document.title = t;
+    };
+    var titleEl = document.querySelector('title');
+    if (titleEl && window.MutationObserver) new MutationObserver(fixTitle).observe(titleEl, { childList: true, characterData: true, subtree: true });
   }
 
   // 品牌名与 SVG 图示改为人工译文——必须等 Google 脚本加载成功后再做，
