@@ -937,7 +937,7 @@
         if (/^\s*$/.test(before) || /[。！？：:·—|｜\n]\s*$/.test(before)) word = word.charAt(0).toUpperCase() + word.slice(1);
         // 中文没有空格，Google 翻完会把外文词和前后文粘在一起，所以两侧补空格（紧挨标点时不补）
         var after = text.slice(m.index + m[0].length);
-        var padL = /\S/.test(before) && !/[（(「『“"《\[]\s*$/.test(before) ? ' ' : '';
+        var padL = /[（(「『“"《\[]\s*$/.test(before) ? '' : ' ';
         // Google 常把紧挨的中文标点吞掉，所以右侧一律补空格（多余空格浏览器会合并）
         var padR = /^\s*[）)」』”"》\]]/.test(after) ? '' : ' ';
         sp.textContent = padL + word + padR;
