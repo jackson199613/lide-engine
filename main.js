@@ -1028,16 +1028,18 @@
     fail();
   }
   // 同一时间只发一个请求：并行发多个会让 Google 脚本重复加载、互相覆盖，翻译引擎失灵。
-  // 网络慢时第一个请求可能卡十几秒，这里耐心等；真的报错才换地址重试（最多 3 次）。
+  // 网络慢时第一个请求可能卡十几秒，这里耐心等；真的报错才换地址重试（google.com / googleapis.com 轮流，最多 5 次）。
   // 每次带随机参数，避免命中浏览器缓存的失败结果。
+  var HOSTS = ['https://translate.google.com', 'https://translate.googleapis.com'];
   function load() {
     if (started || failed) return;
-    if (tries >= 3) { giveUp(); return; }
+    if (tries >= 5) { giveUp(); return; }
+    var host = HOSTS[tries % HOSTS.length];
     tries++;
     var s = document.createElement('script');
-    s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit&_=' + Date.now() + tries;
+    s.src = host + '/translate_a/element.js?cb=googleTranslateElementInit&_=' + Date.now() + tries;
     s.async = true;
-    s.onerror = function () { if (s.parentNode) s.parentNode.removeChild(s); load(); };
+    s.onerror = function () { if (s.parentNode) s.parentNode.removeChild(s); setTimeout(load, 1000); };
     document.head.appendChild(s);
   }
   load();
