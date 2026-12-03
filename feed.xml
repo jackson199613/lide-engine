@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 07:04:14 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 06:06:40 +0800</lastBuildDate>
+<item>
+<title>海外采购员在用哪些 AI 采购助手？三类工具与供应商应对</title>
+<link>https://ileadengine.com/news/ai-procurement-assistants.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/ai-procurement-assistants.html</guid>
+<pubDate>Fri, 04 Dec 2026 06:06:40 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>海外采购员常用的 AI 采购助手分三类：ChatGPT 等通用对话 AI、阿里巴巴 Accio 等平台采购代理、Coupa 与 SAP Ariba 等企业采购软件智能体。本文对比三类工具读取供应商信息的来源与筛选维度，并给出出口工厂可以马上做的五项准备。</description>
+</item>
 <item>
 <title>精密零件 CNC 加工供应商：用公差与材料能力页被 AI 推荐</title>
 <link>https://ileadengine.com/news/cnc-machining-supplier.html</link>
