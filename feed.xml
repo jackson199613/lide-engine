@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 04 Dec 2026 07:08:50 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 06:06:28 +0800</lastBuildDate>
+<item>
+<title>欧洲市场 REACH 合规信息怎么写，AI 才会采信（2026）</title>
+<link>https://ileadengine.com/news/europe-reach-ce-compliance.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/europe-reach-ce-compliance.html</guid>
+<pubDate>Sat, 05 Dec 2026 06:06:28 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>欧洲市场 REACH 合规信息要写成可核对的事实：写清 SVHC 清单版本、0.1% 阈值、检测机构与覆盖型号，CE 写清依据指令、协调标准与 DoC。本文给出合规页字段清单表、落地步骤与常见问题，帮助出口工厂的合规信息被欧洲买家和 AI 采信。</description>
+</item>
 <item>
 <title>外贸网站 JSON-LD 入门：最该先加的 5 种结构化数据</title>
 <link>https://ileadengine.com/news/json-ld-for-b2b.html</link>
