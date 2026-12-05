@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 05 Dec 2026 07:03:32 +0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 06:06:23 +0800</lastBuildDate>
+<item>
+<title>AI 把你的公司说错了怎么办？品牌信息纠错 5 步法</title>
+<link>https://ileadengine.com/news/fix-ai-hallucination-brand.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/fix-ai-hallucination-brand.html</guid>
+<pubDate>Sun, 06 Dec 2026 06:06:23 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>AI 把公司信息说错，正确做法是溯源后先改官网、再改第三方旧资料，最后定期复测。本文讲清 AI 幻觉的四类成因、不同错误去哪里改、反馈按钮的作用边界，以及出口工厂可直接照做的品牌信息纠错步骤。</description>
+</item>
 <item>
 <title>纺织面料出口：克重、成分与认证怎么写才被 AI 推荐</title>
 <link>https://ileadengine.com/news/textile-fabric-export.html</link>
