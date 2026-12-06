@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 06 Dec 2026 07:03:22 +0800</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 06:06:41 +0800</lastBuildDate>
+<item>
+<title>Claude 联网搜索怎么选引用来源？B2B 网站的 5 个启示（2026）</title>
+<link>https://ileadengine.com/news/claude-web-search-citations.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/claude-web-search-citations.html</guid>
+<pubDate>Mon, 07 Dec 2026 06:06:41 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>Claude 联网搜索引用的是它当下检索并读到的网页：先经搜索拿到候选结果，再由模型挑出能直接支撑答案的片段并标注来源。B2B 网站要进入 Claude 的引用，关键是让 Claude 的爬虫能访问、让参数和结论写成可直接摘录的文字，并在多个独立来源保持口径一致。</description>
+</item>
 <item>
 <title>2026 外贸客户开发工具怎么选：找人、背调、发信、跟进</title>
 <link>https://ileadengine.com/news/b2b-prospecting-tools.html</link>
