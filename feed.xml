@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 08 Dec 2026 06:07:13 +0800</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 07:08:35 +0800</lastBuildDate>
+<item>
+<title>工业品技术白皮书怎么写才能被 AI 引用（2026）</title>
+<link>https://ileadengine.com/news/technical-whitepaper.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/technical-whitepaper.html</guid>
+<pubDate>Tue, 08 Dec 2026 07:08:35 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>工业品技术白皮书要被 AI 引用，需用买家问题组织章节、每个结论附参数与测试条件，并以 HTML 网页加 PDF 双版本发布、同步到第三方渠道。本文给出章节模板、数据写法与发布检查清单。</description>
+</item>
 <item>
 <title>GEO 效果怎么衡量？4 个指标与月度复测方法（2026）</title>
 <link>https://ileadengine.com/news/measure-geo-results.html</link>

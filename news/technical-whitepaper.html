@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工业品技术白皮书怎么写才能被 AI 引用（2026） | 立德引擎</title>
+<meta name="description" content="工业品技术白皮书要被 AI 引用，需用买家问题组织章节、每个结论附参数与测试条件，并以 HTML 网页加 PDF 双版本发布、同步到第三方渠道。本文给出章节模板、数据写法与发布检查清单。">
+<meta name="keywords" content="技术白皮书,工业品白皮书,白皮书写作,AI 引用,GEO,TechArticle,权威语料,出口工厂">
+<link rel="canonical" href="https://ileadengine.com/news/technical-whitepaper.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="工业品技术白皮书怎么写才能被 AI 引用（2026）">
+<meta property="og:description" content="工业品技术白皮书要被 AI 引用，需用买家问题组织章节、每个结论附参数与测试条件，并以 HTML 网页加 PDF 双版本发布、同步到第三方渠道。本文给出章节模板、数据写法与发布检查清单。">
+<meta property="og:url" content="https://ileadengine.com/news/technical-whitepaper.html">
+<meta property="og:site_name" content="立德引擎 Lead Engine">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ileadengine.com/og-cover.jpg">
+<meta property="article:published_time" content="2026-12-08T07:08:35+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="工业品技术白皮书怎么写才能被 AI 引用（2026）">
+<meta name="twitter:description" content="工业品技术白皮书要被 AI 引用，需用买家问题组织章节、每个结论附参数与测试条件，并以 HTML 网页加 PDF 双版本发布、同步到第三方渠道。本文给出章节模板、数据写法与发布检查清单。">
+<meta name="twitter:image" content="https://ileadengine.com/og-cover.jpg">
+<meta name="theme-color" content="#2B5BFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=46">
+<style>
+.post-meta{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--mono);font-size:.76rem;color:var(--ink-3)}
+.post-tag{background:var(--grad-soft);color:var(--blue);padding:4px 11px;border-radius:999px;font-weight:500;letter-spacing:.06em}
+.post-src{margin-top:28px;padding:18px 20px;background:var(--surface-2);border-radius:var(--radius);border-left:3px solid var(--blue)}
+.post-src strong{font-size:.82rem;font-family:var(--mono);letter-spacing:.08em;color:var(--ink-2);text-transform:uppercase}
+.post-src ul{margin:8px 0 0;padding-left:1.1em}
+.post-src li{font-size:.88rem;margin-bottom:4px}
+.log{list-style:none;margin:0;padding:0;position:relative}
+.log::before{content:'';position:absolute;left:6px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(180deg,var(--blue),var(--violet),transparent)}
+.log li{display:flex;gap:22px;padding:0 0 26px 26px;position:relative;margin:0}
+.log li::before{content:'';position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--grad);border:3px solid var(--bg-soft)}
+.log time{flex:none;width:88px;font-family:var(--mono);font-size:.78rem;color:var(--ink-3);padding-top:5px}
+.log h3{font-size:1rem;margin:0 0 4px}
+.log p{font-size:.9rem;color:var(--ink-3);margin:0}
+@media (max-width:640px){.log li{flex-direction:column;gap:4px}.log time{width:auto}}
+article.section p code,article.section li code{font-family:var(--mono);font-size:.84em;background:var(--surface-2);color:var(--ink-2);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ileadengine.com/news/technical-whitepaper.html",
+      "mainEntityOfPage": "https://ileadengine.com/news/technical-whitepaper.html",
+      "headline": "工业品技术白皮书怎么写才能被 AI 引用（2026）",
+      "description": "工业品技术白皮书要被 AI 引用，需用买家问题组织章节、每个结论附参数与测试条件，并以 HTML 网页加 PDF 双版本发布、同步到第三方渠道。本文给出章节模板、数据写法与发布检查清单。",
+      "keywords": [
+        "技术白皮书",
+        "工业品白皮书",
+        "白皮书写作",
+        "AI 引用",
+        "GEO",
+        "TechArticle",
+        "权威语料",
+        "出口工厂"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-08T07:08:35+08:00",
+      "dateModified": "2026-12-08T07:08:35+08:00",
+      "image": "https://ileadengine.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ileadengine.com/about.html#founder",
+        "name": "蒋军",
+        "url": "https://ileadengine.com/about.html#founder"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "立德引擎",
+        "url": "https://ileadengine.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ileadengine.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://ileadengine.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "动态与行业观察",
+          "item": "https://ileadengine.com/news.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "工业品技术白皮书怎么写才能被 AI 引用（2026）",
+          "item": "https://ileadengine.com/news/technical-whitepaper.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "技术白皮书写多长合适？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "以把一个选型问题讲清楚为准，不必追求页数。摘要控制在 200–300 字，正文每章都能独立成段被摘取，比堆砌篇幅更重要。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "白皮书放在注册墙后面，AI 还能引用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "基本不能。需要登录或填表才能看到的正文，AI 爬虫通常读不到。建议正文公开，只对 PDF 下载或配套工具设置表单。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "只有 PDF 版白皮书，需要重新做吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不必重写，但建议补一个 HTML 全文页。Google 能索引文字型 PDF，但网页的标题层级和表格更容易被准确读取；扫描版 PDF 尤其需要转成网页。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "白皮书里能写和竞品的对比吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，但只用公开可查的数据，在相同测试条件下对比，并写明来源。不要点名贬低竞争对手，中立的对比更容易被 AI 当作参考资料引用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "白皮书多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "标准、法规或产品参数变化时就要更新，没有变化也建议每年复核一次。更新时保留原 URL，标注新版本号、日期和修订记录。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="立德引擎 动态与研究报告" href="https://ileadengine.com/feed.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <span>立德引擎 · 出海询盘产线：主动线 Email 开发 + 被动线 GEO 获客</span>
+      <div class="topbar-contact">
+        <a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a>
+        <a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="/index.html">
+        <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+        <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/index.html">首页</a></li>
+        <li><a href="/solutions.html">行业方案</a></li>
+        <li><a href="/method.html">方法论</a></li>
+        <li><a href="/pipeline.html">询盘产线</a></li>
+        <li><a href="/pricing.html">服务档位</a></li>
+        <li><a href="/insights.html">资源中心</a></li>
+        <li><a href="/cases.html">客户实证</a></li>
+        <li><a href="/about.html">关于我们</a></li>
+        <li><a href="/contact.html">免费诊断</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn--primary" href="/contact.html">免费 AI 能见度诊断</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+
+<article class="section" id="technical-whitepaper" data-kw="52">
+  <div class="container" style="max-width:820px">
+    <div class="reveal">
+      <p class="post-meta" style="margin-bottom:8px"><a href="/news.html">← 返回动态</a></p>
+      <div class="post-meta"><span class="post-tag">实操技巧</span><time datetime="2026-12-08">2026-12-08</time><span class="post-author">作者 <a href="/about.html#founder" rel="author">蒋军</a></span></div>
+      <h1 style="font-size:clamp(1.6rem,3vw,2.2rem)">工业品技术白皮书怎么写才能被 AI 引用（2026）</h1>
+<p>工业品技术白皮书想被 AI 引用，关键不在篇幅和排版，而在三件事：用买家的问题组织章节、每个结论都附可核实的参数与测试条件、以可抓取的 HTML 网页（而不只是 PDF）发布并保持口径一致。ChatGPT、Perplexity、Gemini 回答「某种工况下该选什么材料／哪家工厂能做」这类问题时，会优先采用能直接摘取、能被别处印证的事实段落；一份把结论藏在第 30 页、只有扫描版 PDF 的白皮书，很难进入它的答案。</p>
+
+<div class="post-src"><strong>要点速览</strong><ul>
+<li>白皮书的读者有两个：采购工程师和 AI。前者要选型依据，后者要可摘取、可核实的事实块。</li>
+<li>选题从买家的真实问法出发，一份白皮书只回答一个核心选型问题，不写公司宣传册。</li>
+<li>每个技术结论都写明数值、单位、测试标准与测试条件，并说明适用边界。</li>
+<li>发布用「HTML 全文页 + PDF 下载」双版本，加 TechArticle 等结构化数据，标注版本号与更新日期。</li>
+<li>再把核心结论同步到行业媒体、文档平台等第三方渠道，形成互证，而不是只放在官网。</li>
+</ul></div>
+
+<h2>AI 为什么会引用一份白皮书？</h2>
+<p>AI 生成答案时，需要的是「能直接放进回答里、又不怕被追问」的事实。白皮书天然具备两个优势：一是信息密度高，通常包含测试数据、对比分析和选型建议；二是语气中立，比产品页更像参考资料。普林斯顿大学等机构在 KDD 2024 发表的 GEO 论文实验发现，在内容中加入引用来源、统计数据等做法，能让内容在生成式引擎答案中的可见度最高提升约 40%。这是实验环境下的结论，不代表具体品牌的效果，但方向很清楚：<strong>有出处、有数据的内容更容易被 AI 采用。</strong></p>
+<p>反过来看，大多数工厂的白皮书没有被引用，原因也很集中：通篇是企业介绍和形容词；关键数据没有测试条件；只提供 PDF，且是图片扫描版；文件名叫「白皮书-终版2」，没有日期和版本。AI 能读到的有效事实太少，自然不会提到你。</p>
+
+<h2>白皮书选题怎么定，才对得上买家的提问？</h2>
+<p>选题的起点是买家会怎么问 AI，而不是你想讲什么。几个实用的方法：</p>
+<ul>
+<li><strong>从询盘和技术答疑里找：</strong>把过去一年海外客户问得最多的技术问题列出来，例如「高温高湿环境下该选哪种密封材料」「某类涂层在盐雾测试中能保持多久」。</li>
+<li><strong>从选型分歧里找：</strong>买家在两种工艺、两类材料之间犹豫的地方，最需要一份中立的对比文档。</li>
+<li><strong>从标准变化里找：</strong>目标市场的标准或法规更新后，买家需要知道「对我的选型有什么影响」，这类内容时效性强、引用价值高。</li>
+</ul>
+<p>一份白皮书只回答一个核心问题。标题直接用问题句式或「选型指南」句式，如「高温工况下 O 型圈材料怎么选：FKM、HNBR、FFKM 对比」，让 AI 一眼就能判断这份文档能回答什么。</p>
+
+<h2>一份能被 AI 引用的白皮书，结构应该长什么样？</h2>
+<p>建议采用「结论先行、证据随后」的结构，每一章都能单独被摘取。下表是我们在交付中常用的章节模板：</p>
+<div class="table-wrap"><table>
+<thead><tr><th>章节</th><th>写什么</th><th>为什么对 AI 有用</th><th>常见错误</th></tr></thead>
+<tbody>
+<tr><td>摘要（200–300 字）</td><td>直接回答核心问题，列出 3–5 条关键结论</td><td>AI 最常截取开头段落作答</td><td>开头先讲公司历史</td></tr>
+<tr><td>适用范围</td><td>适用的工况、行业、产品规格，以及不适用的情况</td><td>帮 AI 判断结论能用在哪些提问上</td><td>只写优点，不写边界</td></tr>
+<tr><td>测试方法</td><td>依据的标准号、样品数量、设备与环境条件</td><td>让数据可复核，提升可信度</td><td>只写「经严格测试」</td></tr>
+<tr><td>数据与对比</td><td>用 HTML 表格列出参数、单位、对比对象</td><td>表格是最容易被结构化提取的形式</td><td>数据做成图片，无法读取</td></tr>
+<tr><td>选型建议</td><td>按场景给出「如果……建议……」的判断规则</td><td>贴近买家问法，可直接被复述</td><td>只推荐自家产品</td></tr>
+<tr><td>术语与型号对照</td><td>行业通用名、标准名称、常见替代型号</td><td>覆盖买家不同的表述方式</td><td>只用内部型号</td></tr>
+<tr><td>版本与作者</td><td>版本号、发布日期、修订记录、作者与公司全称</td><td>体现时效与责任主体</td><td>无日期、无署名</td></tr>
+</tbody></table></div>
+<p>其中「适用范围」和「选型建议」最容易被忽略，却是 AI 回答采购问题时最需要的部分。买家问的往往是「我的情况该怎么选」，你写清楚了判断规则，AI 才有东西可以转述。</p>
+
+<h2>数据怎么写，才能经得起 AI 和买家的核对？</h2>
+<p>白皮书的可信度全部来自数据写法。几条硬要求：</p>
+<ol>
+<li><strong>数值带单位和条件：</strong>不写「耐高温」，而写「在规定温度下按某标准老化若干小时后的性能保持率」，温度、时长、标准号都要具体。</li>
+<li><strong>写清测试来源：</strong>是自有实验室、第三方检测机构还是客户现场数据，要分开标注。第三方报告可以注明报告编号，方便核验。</li>
+<li><strong>给出对比基准：</strong>和什么比、在相同条件下比，否则「提升」没有意义。对比竞品时只用公开可查的数据，不点名贬低。</li>
+<li><strong>承认局限：</strong>写明样品数量和不覆盖的工况。说明局限的内容反而更像参考资料，也减少被买家质疑的风险。</li>
+<li><strong>全渠道口径一致：</strong>白皮书里的参数要与官网产品页、TDS 完全一致。参数从 PDF 搬到网页的具体做法，可以参考《<a href="/news/tds-to-html.html">TDS 在线化：把 PDF 搬进 HTML，让 AI 读懂参数</a>》。</li>
+</ol>
+
+<h2>白皮书该用 PDF 还是网页发布？</h2>
+<p>答案是两者都要，但以网页为主。Google 官方文档把 PDF 列为可编入索引的文件类型，但同时将其归为需要专门解析器提取文字的「编码文件」；扫描件、复杂排版、图片里的表格，都可能让解析结果打折。而一个规范的 HTML 页面，标题层级、表格、段落都能被直接读取，也方便按章节定位引用。</p>
+<p>推荐的发布方式：</p>
+<ul>
+<li><strong>HTML 全文页：</strong>完整正文放在官网独立 URL 上，用 H2/H3 划分章节，参数用表格，不设置注册墙。需要收集线索的话，可以只对 PDF 下载或配套计算表设置表单，正文保持公开。</li>
+<li><strong>结构化数据：</strong>用 Schema.org 的 TechArticle 类型（Article 的子类型）标注标题、作者、发布与修改日期，并可用 proficiencyLevel 等属性说明读者门槛；章节中的问答部分可另加 FAQPage。</li>
+<li><strong>PDF 版本：</strong>导出文字型 PDF（非扫描），文件名包含主题与日期，文档属性里填写标题和作者，并在 HTML 页提供下载链接。</li>
+<li><strong>版本管理：</strong>页面上标注版本号与更新日期，修订时保留修订记录，不要换 URL。</li>
+</ul>
+
+<h2>发布之后，怎么让 AI 在更多地方看到它？</h2>
+<p>只放在官网，白皮书仍然是「当事人陈述」。要让 AI 敢引用，还需要独立来源的印证：</p>
+<ul>
+<li><strong>文档与学术平台：</strong>例如 Zenodo 这类开放存储平台，发布的记录默认会注册 DOI，适合托管测试报告或技术文档，形成长期可引用的地址。</li>
+<li><strong>行业技术媒体：</strong>把白皮书的核心结论改写成应用文章投稿，链接回官网全文页。</li>
+<li><strong>专业社区与 LinkedIn：</strong>以工程师身份回答相关技术问题，引用白皮书中的具体数据。</li>
+</ul>
+<p>这些渠道的选择逻辑和红线，在《<a href="/news/authoritative-corpus.html">什么是权威语料喂养？</a>》里有详细说明。立德引擎的领航版服务包含技术白皮书撰写与注入，具体内容可以在<a href="/pricing.html">服务档位</a>页查看。</p>
+
+<h2>写好后怎么检查效果？</h2>
+<p>发布一到两个月后，用固定的问题清单在 ChatGPT、Perplexity、Gemini 等平台复测：白皮书对应的选型问题，AI 的回答是否引用了你的页面、是否提到了你的品牌、复述的参数是否准确。如果 AI 复述有偏差，通常说明某处口径不一致或数据写法有歧义，应回头修订原文。</p>
+<p>如果你还不清楚自己的品牌在 AI 答案里处于什么位置，可以先申请一份免费的《AI 能见度诊断报告》，我们会用买家真实问法测出现状，再判断白皮书该从哪个选题写起：<a href="/contact.html">申请免费诊断</a>。</p>
+<h2>常见问题</h2>
+<p><strong>问：技术白皮书写多长合适？</strong><br>
+答：以把一个选型问题讲清楚为准，不必追求页数。摘要控制在 200–300 字，正文每章都能独立成段被摘取，比堆砌篇幅更重要。</p>
+<p><strong>问：白皮书放在注册墙后面，AI 还能引用吗？</strong><br>
+答：基本不能。需要登录或填表才能看到的正文，AI 爬虫通常读不到。建议正文公开，只对 PDF 下载或配套工具设置表单。</p>
+<p><strong>问：只有 PDF 版白皮书，需要重新做吗？</strong><br>
+答：不必重写，但建议补一个 HTML 全文页。Google 能索引文字型 PDF，但网页的标题层级和表格更容易被准确读取；扫描版 PDF 尤其需要转成网页。</p>
+<p><strong>问：白皮书里能写和竞品的对比吗？</strong><br>
+答：可以，但只用公开可查的数据，在相同测试条件下对比，并写明来源。不要点名贬低竞争对手，中立的对比更容易被 AI 当作参考资料引用。</p>
+<p><strong>问：白皮书多久更新一次？</strong><br>
+答：标准、法规或产品参数变化时就要更新，没有变化也建议每年复核一次。更新时保留原 URL，标注新版本号、日期和修订记录。</p>
+<div class="post-src"><strong>参考来源</strong><ul><li><a href="https://arxiv.org/abs/2311.09735" target="_blank" rel="noopener">GEO: Generative Engine Optimization（Aggarwal 等，KDD 2024，arXiv:2311.09735）</a></li><li><a href="https://developers.google.com/search/docs/crawling-indexing/indexable-file-types" target="_blank" rel="noopener">Google 搜索中心：Google 可编入索引的文件类型</a></li><li><a href="https://developers.google.com/gmail/markup/reference/types/TechArticle" target="_blank" rel="noopener">Google 开发者文档：TechArticle 类型参考</a></li><li><a href="https://help.zenodo.org/docs/deposit/describe-records/reserve-doi" target="_blank" rel="noopener">Zenodo 帮助中心：Digital Object Identifier (DOI)</a></li></ul></div>
+    </div>
+  </div>
+</article>
+<aside class="inline-cta reveal">
+  <div class="inline-cta-txt"><strong>先看看 AI 现在怎么回答你的品类</strong><p>用海外买家的真实问法实测你的品牌与品类，3 个工作日交付带截图的《AI 能见度诊断报告》，免费。</p></div>
+  <div class="btn-row"><a class="btn btn--primary" href="/contact.html">免费领取诊断报告</a><a class="btn btn--ghost" href="/news.html">更多动态 →</a></div>
+</aside>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/index.html">
+          <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+          <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+        </a>
+        <p style="margin-top:14px;max-width:34ch">为中国出海工厂搭建询盘产线：一条主动线用 Email 找到他，一条被动线用 GEO 让他找到你。覆盖全行业，尤擅技术型与参数密集型产品。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/method.html">GEO 方法论</a></li>
+          <li><a href="/pipeline.html">出海询盘产线</a></li>
+          <li><a href="/pricing.html">服务档位与报价</a></li>
+          <li><a href="/solutions.html">行业方案</a></li>
+          <li><a href="/contact.html">AI 能见度诊断</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>公司</h4>
+        <ul>
+          <li><a href="/about.html">关于立德引擎</a></li>
+          <li><a href="/insights.html">资源中心</a></li>
+          <li><a href="/cases.html">客户实证</a></li>
+          <li><a href="/downloads.html">资料下载</a></li>
+          <li><a href="/checklist.html">GEO 自查工具</a></li>
+          <li><a href="/faq.html">技术问答</a></li>
+          <li><a href="/how-to.html">操作指南</a></li>
+          <li><a href="/quality.html">交付质量控制</a></li>
+          <li><a href="/privacy.html">隐私政策与合规</a></li>
+          <li><a href="/search.html">站内搜索</a></li>
+          <li><a href="/playbook.html">内容运营手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a></li>
+          <li><a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a></li>
+          <li>工作时间：周一至周五 9:00–18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> 立德引擎 Lead Engine 是立德引擎（龙岩市新罗区）科技有限责任公司旗下品牌，创始人蒋军· 统一社会信用代码 91350802MAKK5JW986 · 福建省龙岩市新罗区西陂街道商务板块青年创业大厦 2106</span>
+      <span><a href="/about.html#credentials">营业执照与企业资质</a> · 本站结构化数据与内容策略即为我们交付能力的样板间。</span>
+    </div>
+  </div>
+</footer>
+<!-- 常驻咨询条 -->
+<aside class="rail" aria-label="快捷联系">
+  <div class="rail-item">
+    <a href="tel:+8618950174503">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+      电话咨询
+    </a>
+    <div class="rail-pop"><strong>+86 189 5017 4503</strong><br>+1 619-609-3350</div>
+  </div>
+<div class="rail-item">
+    <button type="button" id="open-chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.9 8.9 0 01-4-.9L3 21l1.9-4.9A8.4 8.4 0 013 11.5a8.4 8.4 0 019-8.4 8.4 8.4 0 019 8.4z"/></svg>
+      在线咨询
+    </button>
+    <div class="rail-pop">留下联系方式，1 个工作日内回复</div>
+  </div>
+  <div class="rail-item">
+    <a href="mailto:sales@ileadengine.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+      邮件咨询
+    </a>
+    <div class="rail-pop">sales@ileadengine.com</div>
+  </div>
+  <div class="rail-item">
+    <a href="/contact.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg>
+      免费诊断
+    </a>
+    <div class="rail-pop">3 个工作日交付《AI 能见度诊断报告》</div>
+  </div>
+  <div class="rail-item">
+    <button type="button" id="to-top" aria-label="回到顶部">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      顶部
+    </button>
+  </div>
+</aside>
+
+<script src="/main.js?v=54"></script>
+</body>
+</html>
