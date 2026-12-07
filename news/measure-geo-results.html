@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GEO 效果怎么衡量？4 个指标与月度复测方法（2026） | 立德引擎</title>
+<meta name="description" content="GEO 效果衡量要看两层：可见度层用提及率、推荐位次、被引用来源、参数准确度 4 个指标，按固定问题集每月复测；结果层再用 AI 引荐流量和询盘来源做验证。本文给出复测流程、波动判断方法和月报模板。">
+<meta name="keywords" content="GEO 效果衡量,GEO 效果评估,AI 提及率,月度复测,AI 引荐流量,Search Console 生成式 AI 报告,GA4 AI 流量,GEO 月报">
+<link rel="canonical" href="https://ileadengine.com/news/measure-geo-results.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GEO 效果怎么衡量？4 个指标与月度复测方法（2026）">
+<meta property="og:description" content="GEO 效果衡量要看两层：可见度层用提及率、推荐位次、被引用来源、参数准确度 4 个指标，按固定问题集每月复测；结果层再用 AI 引荐流量和询盘来源做验证。本文给出复测流程、波动判断方法和月报模板。">
+<meta property="og:url" content="https://ileadengine.com/news/measure-geo-results.html">
+<meta property="og:site_name" content="立德引擎 Lead Engine">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ileadengine.com/og-cover.jpg">
+<meta property="article:published_time" content="2026-12-08T06:07:13+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GEO 效果怎么衡量？4 个指标与月度复测方法（2026）">
+<meta name="twitter:description" content="GEO 效果衡量要看两层：可见度层用提及率、推荐位次、被引用来源、参数准确度 4 个指标，按固定问题集每月复测；结果层再用 AI 引荐流量和询盘来源做验证。本文给出复测流程、波动判断方法和月报模板。">
+<meta name="twitter:image" content="https://ileadengine.com/og-cover.jpg">
+<meta name="theme-color" content="#2B5BFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=46">
+<style>
+.post-meta{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--mono);font-size:.76rem;color:var(--ink-3)}
+.post-tag{background:var(--grad-soft);color:var(--blue);padding:4px 11px;border-radius:999px;font-weight:500;letter-spacing:.06em}
+.post-src{margin-top:28px;padding:18px 20px;background:var(--surface-2);border-radius:var(--radius);border-left:3px solid var(--blue)}
+.post-src strong{font-size:.82rem;font-family:var(--mono);letter-spacing:.08em;color:var(--ink-2);text-transform:uppercase}
+.post-src ul{margin:8px 0 0;padding-left:1.1em}
+.post-src li{font-size:.88rem;margin-bottom:4px}
+.log{list-style:none;margin:0;padding:0;position:relative}
+.log::before{content:'';position:absolute;left:6px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(180deg,var(--blue),var(--violet),transparent)}
+.log li{display:flex;gap:22px;padding:0 0 26px 26px;position:relative;margin:0}
+.log li::before{content:'';position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--grad);border:3px solid var(--bg-soft)}
+.log time{flex:none;width:88px;font-family:var(--mono);font-size:.78rem;color:var(--ink-3);padding-top:5px}
+.log h3{font-size:1rem;margin:0 0 4px}
+.log p{font-size:.9rem;color:var(--ink-3);margin:0}
+@media (max-width:640px){.log li{flex-direction:column;gap:4px}.log time{width:auto}}
+article.section p code,article.section li code{font-family:var(--mono);font-size:.84em;background:var(--surface-2);color:var(--ink-2);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ileadengine.com/news/measure-geo-results.html",
+      "mainEntityOfPage": "https://ileadengine.com/news/measure-geo-results.html",
+      "headline": "GEO 效果怎么衡量？4 个指标与月度复测方法（2026）",
+      "description": "GEO 效果衡量要看两层：可见度层用提及率、推荐位次、被引用来源、参数准确度 4 个指标，按固定问题集每月复测；结果层再用 AI 引荐流量和询盘来源做验证。本文给出复测流程、波动判断方法和月报模板。",
+      "keywords": [
+        "GEO 效果衡量",
+        "GEO 效果评估",
+        "AI 提及率",
+        "月度复测",
+        "AI 引荐流量",
+        "Search Console 生成式 AI 报告",
+        "GA4 AI 流量",
+        "GEO 月报"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-08T06:07:13+08:00",
+      "dateModified": "2026-12-08T06:07:13+08:00",
+      "image": "https://ileadengine.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ileadengine.com/about.html#founder",
+        "name": "蒋军",
+        "url": "https://ileadengine.com/about.html#founder"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "立德引擎",
+        "url": "https://ileadengine.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ileadengine.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://ileadengine.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "动态与行业观察",
+          "item": "https://ileadengine.com/news.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "GEO 效果怎么衡量？4 个指标与月度复测方法（2026）",
+          "item": "https://ileadengine.com/news/measure-geo-results.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "GEO 效果多久能看出来？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "参数准确度和被引用来源通常先变，提及率要看第 2–4 个月的趋势。按立德引擎服务口径，结构化改造上线后 2–6 周可观察到参数复述准确度改善，提及率的显著变化通常出现在第 2–4 个月，具体取决于品类竞争度和既有语料基础。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GEO 效果衡量需要买专门的工具吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "起步阶段不需要，一张表格加固定的问题集就够。工具的价值在于提高重复提问的次数和记录效率；不管用不用工具，问题集、平台、重复次数和日期都要固定，结果才可比。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "提及率下降了，是不是 GEO 失效了？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先别急着下结论，单月下降可能只是噪声或平台更新。先看样本量是否足够、问题类型拆分后是哪一组在降、被引用来源有没有变化；连续两到三个月同方向下降，再回头检查内容和外部语料。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI 带来的询盘怎么统计？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "最可靠的方法是在询盘表单和销售首次回复里直接问买家从哪里了解到你。分析工具里的 AI 引荐流量可以作为补充，但部分买家看到 AI 推荐后会直接搜索公司名访问，这部分只能靠来源登记识别。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "复测频率是每月还是每季度？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有持续投放动作时建议每月复测，节奏稳定后可以改为每季度。立德引擎成长版及以上档位提供提及率月报，基础版为季度复测，详见服务档位页面。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="立德引擎 动态与研究报告" href="https://ileadengine.com/feed.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <span>立德引擎 · 出海询盘产线：主动线 Email 开发 + 被动线 GEO 获客</span>
+      <div class="topbar-contact">
+        <a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a>
+        <a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="/index.html">
+        <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+        <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/index.html">首页</a></li>
+        <li><a href="/solutions.html">行业方案</a></li>
+        <li><a href="/method.html">方法论</a></li>
+        <li><a href="/pipeline.html">询盘产线</a></li>
+        <li><a href="/pricing.html">服务档位</a></li>
+        <li><a href="/insights.html">资源中心</a></li>
+        <li><a href="/cases.html">客户实证</a></li>
+        <li><a href="/about.html">关于我们</a></li>
+        <li><a href="/contact.html">免费诊断</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn--primary" href="/contact.html">免费 AI 能见度诊断</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+
+<article class="section" id="measure-geo-results" data-kw="51">
+  <div class="container" style="max-width:820px">
+    <div class="reveal">
+      <p class="post-meta" style="margin-bottom:8px"><a href="/news.html">← 返回动态</a></p>
+      <div class="post-meta"><span class="post-tag">实操技巧</span><time datetime="2026-12-08">2026-12-08</time><span class="post-author">作者 <a href="/about.html#founder" rel="author">蒋军</a></span></div>
+      <h1 style="font-size:clamp(1.6rem,3vw,2.2rem)">GEO 效果怎么衡量？4 个指标与月度复测方法（2026）</h1>
+<p>GEO 效果衡量，核心是用一套固定的买家问题，每月在同样的 AI 平台上复测 4 个指标：<strong>提及率、推荐位次、被引用来源、参数准确度</strong>，看它们在三个月以上的趋势，而不是看某一次截图。这 4 个指标回答的是「AI 有没有推荐你、说得对不对」；在此之上，再用网站分析里的 AI 引荐流量和询盘来源登记，验证这些变化有没有转化成生意。两层都有数据，GEO 的投入才算说得清楚。</p>
+<div class="post-src"><strong>要点速览</strong><ul><li>可见度层看 4 个指标：提及率是主指标，位次只作参考，被引用来源和参数准确度用来找改进方向。</li><li>复测要「四个固定」：固定问题集、固定平台、固定重复次数、固定日期，否则前后不可比。</li><li>AI 回答天然有波动，样本量小时，月度十几个百分点的起落可能只是噪声，要看连续趋势。</li><li>结果层看 AI 引荐流量和询盘来源：Google 已在 Search Console 提供生成式 AI 效果报告，ChatGPT 等平台的点击可在分析工具里按来源识别。</li><li>没有人能保证 AI 一定推荐你；衡量的意义是把「感觉」变成每月可复现、可对比的数字。</li></ul></div>
+<h2>GEO 效果到底该看哪几个数？</h2>
+<p>很多老板做了 GEO 之后，衡量方式就是自己打开 ChatGPT 问一句。这能看个大概，但既不稳定，也说不清哪里变好了。立德引擎在<a href="/method.html">方法论</a>里把可见度层拆成 4 个指标，每一项客户都可以自己在模型里复现：</p>
+<div class="table-wrap"><table><thead><tr><th>指标</th><th>怎么算</th><th>回答什么问题</th><th>使用方式</th></tr></thead><tbody><tr><td>提及率</td><td>点名你的回答数 ÷ 有效回答总数</td><td>AI 给候选名单时，你在不在上面</td><td>主指标，看月度趋势</td></tr><tr><td>推荐位次</td><td>被点名时在名单中排第几</td><td>出现时靠前还是靠后</td><td>参考指标，波动大，不单独下结论</td></tr><tr><td>被引用来源</td><td>AI 标注的链接按官网、B2B 平台、行业媒体、竞对归类</td><td>AI 读的是谁的说法</td><td>诊断指标，决定下月补哪类语料</td></tr><tr><td>参数准确度</td><td>AI 复述的参数与真实值一致的比例</td><td>被提到时说得对不对</td><td>纠错指标，错一项就要追溯来源</td></tr></tbody></table></div>
+<p>提及率的定义和基础测法，我们在《<a href="/news/ai-mention-rate.html">AI 提及率是什么？怎么测、怎么提升</a>》里单独讲过；第一次怎么搭问题集和记录表，可以看《<a href="/news/ai-visibility-audit.html">AI 能见度诊断怎么做？</a>》。本文重点讲之后的事：做了 GEO 以后，每个月怎么复测、怎么判断变化是真是假、怎么和询盘挂钩。</p>
+<h2>月度复测怎么做，结果才可比？</h2>
+<p>复测最大的敌人不是工作量，而是口径漂移：这个月换了几个问题，下个月多测了一个平台，三个月后数字已经没法比。建议守住「四个固定」：</p>
+<ul><li><strong>固定问题集。</strong>首次诊断确定的问题原文存档，复测时一字不改。业务确实变了要加新问题，就单列为「新增组」，不并入老问题的趋势线。</li><li><strong>固定平台。</strong>比如 ChatGPT、Perplexity、Claude、Gemini 四个，每个平台单独计算，不混算平均。平台大版本更新要在记录里注明，方便解释突变。</li><li><strong>固定重复次数。</strong>每题每平台至少问 3 次，每次开新对话、使用干净的账号或临时会话，避免历史记忆影响回答。</li><li><strong>固定日期。</strong>每月同一周完成，例如每月第一周，并保存截图和问题原文。</li></ul>
+<p>每次复测产出的不只是一个总数，而是按「平台 × 问题类型」拆开的小表：品类问法、参数问法、型号替代问法、认证问法各算一遍。GEO 的动作是有针对性的，比如做了型号对标库，最先变化的应该是替代问法；只看总数，很容易把局部的进展淹没掉。</p>
+<h2>数字涨了 10 个点，是真的变好了吗？</h2>
+<p>不一定。AI 回答本身是随机的，样本又不大，月与月之间的起落有相当一部分是噪声。可以用一个简单的统计估算来建立直觉：假设某平台本月测了 45 个回答（15 个问题 × 3 次），提及率 20%，按二项分布近似，95% 置信区间大约是正负 12 个百分点；样本增加到 120 个回答，区间收窄到约正负 7 个百分点。同一问题的几次回答彼此相关，实际不确定性还会更大一些。</p>
+<p>所以判断变化真假，建议用三条规则：</p>
+<ul><li><strong>看连续趋势，不看单月。</strong>连续三个月同方向变化，比某个月突然跳升更可信。</li><li><strong>看分组是否一致。</strong>如果做了参数结构化，参数问法的提及率和参数准确度应同步改善；只有一个数字动了，要多一分怀疑。</li><li><strong>看来源有没有变。</strong>被引用来源里开始出现你的官网参数页或新发布的外部文章，是比提及率更直接的证据，说明 AI 确实读到了你新做的内容。</li></ul>
+<p>按立德引擎的服务口径，结构化改造上线后 2–6 周可观察到参数复述准确度的改善，提及率的显著变化通常出现在第 2–4 个月，取决于品类竞争度和既有语料基础。前两个月提及率不动，不代表没效果，先看来源和准确度。</p>
+<h2>怎么证明 AI 带来了流量和询盘？</h2>
+<p>可见度是过程指标，老板最终关心的是询盘。结果层的数据可以从三处拿：</p>
+<p><strong>第一，Google Search Console 的生成式 AI 效果报告。</strong>Google 在 2026 年 6 月发布了这个报告，帮助页面显示截至 8 月 31 日已向全球所有资源开放。它统计 AI 概览和 AI 模式中指向你网站的展示次数、点击次数和点击率，可按页面、国家、设备、日期拆分；数据量太少的网站可能看不到这个报告。对外贸网站来说，按页面看哪些参数页、对标页在 AI 概览里被展示，非常有用。</p>
+<p><strong>第二，网站分析里的 AI 引荐流量。</strong>来自 chatgpt.com、perplexity.ai、claude.ai、gemini.google.com 等域名的访问，可以在 GA4 等工具里单独建一个分组持续统计。要注意这类数据并不完整：2026 年 10 月就曾出现 ChatGPT 链接一度丢失 UTM 标记和来源信息、流量被记成「直接访问」的情况，后来据报道是程序错误并已恢复。因此月报里如果 AI 流量突降，先查同期直接访问是否异常上升，再下结论。</p>
+<p><strong>第三，询盘来源登记。</strong>这是最朴素也最可靠的一招：在询盘表单里加一个「您是从哪里了解到我们的」选项，把 ChatGPT、Perplexity 等列进去；销售首次回复时也顺口问一句。很多买家在 AI 里看到你的名字后会直接搜公司名访问，分析工具里只显示为搜索或直接访问，只有问出来才知道。</p>
+<h2>一份 GEO 月报应该包含什么？</h2>
+<p>月报不在于页数，而在于每一项都能回答「下个月做什么」。可以参考这个结构：</p>
+<div class="table-wrap"><table><thead><tr><th>模块</th><th>内容</th><th>对应的下月动作</th></tr></thead><tbody><tr><td>可见度总览</td><td>各平台提及率、与上月及基线对比、问题类型拆分</td><td>确定下月重点补哪类问法</td></tr><tr><td>竞对动态</td><td>AI 点名的主要竞对及其出现频率变化</td><td>研究竞对被引用的页面类型</td></tr><tr><td>来源分析</td><td>被引用来源分类占比，新出现的来源网址</td><td>决定外部语料投放渠道</td></tr><tr><td>参数纠错</td><td>AI 复述错误的参数清单及疑似出处</td><td>统一官网、平台、目录口径</td></tr><tr><td>结果层数据</td><td>AI 概览展示与点击、AI 引荐访问、登记为 AI 来源的询盘数</td><td>评估投入产出，调整预算</td></tr><tr><td>本月已执行动作</td><td>上线的结构化数据、发布的内容与链接</td><td>为后续变化提供归因依据</td></tr></tbody></table></div>
+<p>最后一项常被忽略，但很关键：只有把每月做了什么和数字变化放在一起，三个月后才能说清楚哪个动作起了作用。</p>
+<h2>衡量 GEO 效果最常见的 4 个误区</h2>
+<ul><li><strong>拿品牌名去问 AI。</strong>「某某公司怎么样」只能测 AI 认不认识你，测不出买家按品类、参数提问时你在不在名单上。</li><li><strong>只盯推荐位次。</strong>位次波动比是否出现大得多，把它当主指标，容易被噪声牵着走。</li><li><strong>只看一个平台。</strong>不同平台检索方式和引用偏好不同，一个平台涨、另一个平台跌很常见，要分开看。</li><li><strong>期待线性增长。</strong>AI 平台会更新模型和检索策略，曲线有台阶、有回调是常态。立德引擎对外公开的服务口径是 AI 提及率提升 30%–70%，这是基于服务客户的统计口径，具体到你的品类以实测为准。</li></ul>
+<h2>结语：先有基线，才谈得上效果</h2>
+<p>衡量 GEO 效果的前提，是在开始优化之前就留下一份基线：同样的问题、同样的平台、同样的记录方式。没有基线，三个月后再好的数字也说不清是不是你的功劳。如果还没有做过基线测试，可以申请立德引擎的<a href="/contact.html">免费 AI 能见度诊断</a>，我们用海外买家的真实问法在 ChatGPT、Perplexity、Claude、Gemini 中实测你和主要竞对，3 个工作日内交付带截图的报告，这份报告就可以作为后续月度复测的起点。</p>
+<h2>常见问题</h2>
+<p><strong>问：GEO 效果多久能看出来？</strong><br>
+答：参数准确度和被引用来源通常先变，提及率要看第 2–4 个月的趋势。按立德引擎服务口径，结构化改造上线后 2–6 周可观察到参数复述准确度改善，提及率的显著变化通常出现在第 2–4 个月，具体取决于品类竞争度和既有语料基础。</p>
+<p><strong>问：GEO 效果衡量需要买专门的工具吗？</strong><br>
+答：起步阶段不需要，一张表格加固定的问题集就够。工具的价值在于提高重复提问的次数和记录效率；不管用不用工具，问题集、平台、重复次数和日期都要固定，结果才可比。</p>
+<p><strong>问：提及率下降了，是不是 GEO 失效了？</strong><br>
+答：先别急着下结论，单月下降可能只是噪声或平台更新。先看样本量是否足够、问题类型拆分后是哪一组在降、被引用来源有没有变化；连续两到三个月同方向下降，再回头检查内容和外部语料。</p>
+<p><strong>问：AI 带来的询盘怎么统计？</strong><br>
+答：最可靠的方法是在询盘表单和销售首次回复里直接问买家从哪里了解到你。分析工具里的 AI 引荐流量可以作为补充，但部分买家看到 AI 推荐后会直接搜索公司名访问，这部分只能靠来源登记识别。</p>
+<p><strong>问：复测频率是每月还是每季度？</strong><br>
+答：有持续投放动作时建议每月复测，节奏稳定后可以改为每季度。立德引擎成长版及以上档位提供提及率月报，基础版为季度复测，详见服务档位页面。</p>
+<div class="post-src"><strong>参考来源</strong><ul><li><a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" target="_blank" rel="noopener">Google Search Central：Introducing Search Generative AI performance reports in Search Console（2026-06）</a></li><li><a href="https://support.google.com/webmasters/answer/16984139?hl=en" target="_blank" rel="noopener">Search Console 帮助：Generative AI performance report (Search)</a></li><li><a href="https://www.seroundtable.com/utm-parameters-missing-chatgpt-42299.html" target="_blank" rel="noopener">Search Engine Roundtable：OpenAI Drops UTM Parameters From ChatGPT Results（2026-10，含后续更新）</a></li><li><a href="https://www.seerinteractive.com/insights/are-ai-sites-like-chatgpt-sending-your-website-traffic" target="_blank" rel="noopener">Seer Interactive：Your AI Traffic Is Hiding — Tracking ChatGPT, Claude, and More</a></li></ul></div>
+    </div>
+  </div>
+</article>
+<aside class="inline-cta reveal">
+  <div class="inline-cta-txt"><strong>先看看 AI 现在怎么回答你的品类</strong><p>用海外买家的真实问法实测你的品牌与品类，3 个工作日交付带截图的《AI 能见度诊断报告》，免费。</p></div>
+  <div class="btn-row"><a class="btn btn--primary" href="/contact.html">免费领取诊断报告</a><a class="btn btn--ghost" href="/news.html">更多动态 →</a></div>
+</aside>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/index.html">
+          <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+          <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+        </a>
+        <p style="margin-top:14px;max-width:34ch">为中国出海工厂搭建询盘产线：一条主动线用 Email 找到他，一条被动线用 GEO 让他找到你。覆盖全行业，尤擅技术型与参数密集型产品。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/method.html">GEO 方法论</a></li>
+          <li><a href="/pipeline.html">出海询盘产线</a></li>
+          <li><a href="/pricing.html">服务档位与报价</a></li>
+          <li><a href="/solutions.html">行业方案</a></li>
+          <li><a href="/contact.html">AI 能见度诊断</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>公司</h4>
+        <ul>
+          <li><a href="/about.html">关于立德引擎</a></li>
+          <li><a href="/insights.html">资源中心</a></li>
+          <li><a href="/cases.html">客户实证</a></li>
+          <li><a href="/downloads.html">资料下载</a></li>
+          <li><a href="/checklist.html">GEO 自查工具</a></li>
+          <li><a href="/faq.html">技术问答</a></li>
+          <li><a href="/how-to.html">操作指南</a></li>
+          <li><a href="/quality.html">交付质量控制</a></li>
+          <li><a href="/privacy.html">隐私政策与合规</a></li>
+          <li><a href="/search.html">站内搜索</a></li>
+          <li><a href="/playbook.html">内容运营手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a></li>
+          <li><a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a></li>
+          <li>工作时间：周一至周五 9:00–18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> 立德引擎 Lead Engine 是立德引擎（龙岩市新罗区）科技有限责任公司旗下品牌，创始人蒋军· 统一社会信用代码 91350802MAKK5JW986 · 福建省龙岩市新罗区西陂街道商务板块青年创业大厦 2106</span>
+      <span><a href="/about.html#credentials">营业执照与企业资质</a> · 本站结构化数据与内容策略即为我们交付能力的样板间。</span>
+    </div>
+  </div>
+</footer>
+<!-- 常驻咨询条 -->
+<aside class="rail" aria-label="快捷联系">
+  <div class="rail-item">
+    <a href="tel:+8618950174503">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+      电话咨询
+    </a>
+    <div class="rail-pop"><strong>+86 189 5017 4503</strong><br>+1 619-609-3350</div>
+  </div>
+<div class="rail-item">
+    <button type="button" id="open-chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.9 8.9 0 01-4-.9L3 21l1.9-4.9A8.4 8.4 0 013 11.5a8.4 8.4 0 019-8.4 8.4 8.4 0 019 8.4z"/></svg>
+      在线咨询
+    </button>
+    <div class="rail-pop">留下联系方式，1 个工作日内回复</div>
+  </div>
+  <div class="rail-item">
+    <a href="mailto:sales@ileadengine.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+      邮件咨询
+    </a>
+    <div class="rail-pop">sales@ileadengine.com</div>
+  </div>
+  <div class="rail-item">
+    <a href="/contact.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg>
+      免费诊断
+    </a>
+    <div class="rail-pop">3 个工作日交付《AI 能见度诊断报告》</div>
+  </div>
+  <div class="rail-item">
+    <button type="button" id="to-top" aria-label="回到顶部">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      顶部
+    </button>
+  </div>
+</aside>
+
+<script src="/main.js?v=54"></script>
+</body>
+</html>
