@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 08 Dec 2026 07:08:35 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 06:11:40 +0800</lastBuildDate>
+<item>
+<title>美国 B2B 买家如何找供应商？AI 时代的入场方式（2026）</title>
+<link>https://ileadengine.com/news/us-b2b-sourcing.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/us-b2b-sourcing.html</guid>
+<pubDate>Wed, 09 Dec 2026 06:11:40 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>美国 B2B 买家找供应商正转向「先问 AI、再自助核实、最后联系销售」。Gartner 调研显示 67% 的买家偏好无销售代表的采购体验。中国工厂进入美国市场，应先把英制规格、美标、UL/FCC 认证、Prop 65 与 UFLPA 溯源信息写成 AI 可读、可核对的网页，再放大主动开发。</description>
+</item>
 <item>
 <title>工业品技术白皮书怎么写才能被 AI 引用（2026）</title>
 <link>https://ileadengine.com/news/technical-whitepaper.html</link>
