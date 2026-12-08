@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 09 Dec 2026 06:11:40 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 07:04:33 +0800</lastBuildDate>
+<item>
+<title>改性塑料供应商如何用牌号对标进入 AI 候选名单（2026）</title>
+<link>https://ileadengine.com/news/engineering-plastics-export.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/engineering-plastics-export.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:04:33 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>改性塑料供应商要被 AI 列入候选，关键是做牌号对标：把每个工程塑料牌号的基材、玻纤含量、阻燃等级和 ISO 物性数据写成网页字段，并与买家熟悉的国际牌号逐项对照。本文给出买家关心的参数表、对标表做法与落地步骤。</description>
+</item>
 <item>
 <title>美国 B2B 买家如何找供应商？AI 时代的入场方式（2026）</title>
 <link>https://ileadengine.com/news/us-b2b-sourcing.html</link>
