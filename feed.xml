@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 09 Dec 2026 07:04:33 +0800</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 06:12:23 +0800</lastBuildDate>
+<item>
+<title>多语种网站怎么做 GEO？hreflang 与本地化要点（2026）</title>
+<link>https://ileadengine.com/news/multilingual-geo.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/multilingual-geo.html</guid>
+<pubDate>Thu, 10 Dec 2026 06:12:23 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>多语种外贸网站做 GEO，关键是每个语种用独立 URL、用 hreflang 双向关联各语种版本，并把参数单位、认证名称、术语和 FAQ 按目标市场真正本地化，让搜索引擎与 AI 在买家用母语提问时能检索并引用到对应语种页面。本文给出 URL 结构对比、hreflang 写法与常见错误、本地化清单和上线检查步骤。</description>
+</item>
 <item>
 <title>改性塑料供应商如何用牌号对标进入 AI 候选名单（2026）</title>
 <link>https://ileadengine.com/news/engineering-plastics-export.html</link>
