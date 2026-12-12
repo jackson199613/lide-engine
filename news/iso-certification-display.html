@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISO 认证放在网站哪里、怎么写，AI 才读得到（2026） | 立德引擎</title>
+<meta name="description" content="ISO 认证要让 AI 读得到，关键是把证书拆成网页文字：标准全称与版本、认证范围、编号、发证机构和有效期，集中放在质量与认证页，并用 hasCertification 结构化数据标注。本文给出页面布局表、字段清单、JSON-LD 示例与宣传红线。">
+<meta name="keywords" content="ISO 认证展示,ISO 9001,hasCertification,结构化数据,外贸网站,GEO,AI 推荐,质量认证页">
+<link rel="canonical" href="https://ileadengine.com/news/iso-certification-display.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ISO 认证放在网站哪里、怎么写，AI 才读得到（2026）">
+<meta property="og:description" content="ISO 认证要让 AI 读得到，关键是把证书拆成网页文字：标准全称与版本、认证范围、编号、发证机构和有效期，集中放在质量与认证页，并用 hasCertification 结构化数据标注。本文给出页面布局表、字段清单、JSON-LD 示例与宣传红线。">
+<meta property="og:url" content="https://ileadengine.com/news/iso-certification-display.html">
+<meta property="og:site_name" content="立德引擎 Lead Engine">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ileadengine.com/og-cover.jpg">
+<meta property="article:published_time" content="2026-12-13T06:07:14+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ISO 认证放在网站哪里、怎么写，AI 才读得到（2026）">
+<meta name="twitter:description" content="ISO 认证要让 AI 读得到，关键是把证书拆成网页文字：标准全称与版本、认证范围、编号、发证机构和有效期，集中放在质量与认证页，并用 hasCertification 结构化数据标注。本文给出页面布局表、字段清单、JSON-LD 示例与宣传红线。">
+<meta name="twitter:image" content="https://ileadengine.com/og-cover.jpg">
+<meta name="theme-color" content="#2B5BFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=46">
+<style>
+.post-meta{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--mono);font-size:.76rem;color:var(--ink-3)}
+.post-tag{background:var(--grad-soft);color:var(--blue);padding:4px 11px;border-radius:999px;font-weight:500;letter-spacing:.06em}
+.post-src{margin-top:28px;padding:18px 20px;background:var(--surface-2);border-radius:var(--radius);border-left:3px solid var(--blue)}
+.post-src strong{font-size:.82rem;font-family:var(--mono);letter-spacing:.08em;color:var(--ink-2);text-transform:uppercase}
+.post-src ul{margin:8px 0 0;padding-left:1.1em}
+.post-src li{font-size:.88rem;margin-bottom:4px}
+.log{list-style:none;margin:0;padding:0;position:relative}
+.log::before{content:'';position:absolute;left:6px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(180deg,var(--blue),var(--violet),transparent)}
+.log li{display:flex;gap:22px;padding:0 0 26px 26px;position:relative;margin:0}
+.log li::before{content:'';position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--grad);border:3px solid var(--bg-soft)}
+.log time{flex:none;width:88px;font-family:var(--mono);font-size:.78rem;color:var(--ink-3);padding-top:5px}
+.log h3{font-size:1rem;margin:0 0 4px}
+.log p{font-size:.9rem;color:var(--ink-3);margin:0}
+@media (max-width:640px){.log li{flex-direction:column;gap:4px}.log time{width:auto}}
+article.section p code,article.section li code{font-family:var(--mono);font-size:.84em;background:var(--surface-2);color:var(--ink-2);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ileadengine.com/news/iso-certification-display.html",
+      "mainEntityOfPage": "https://ileadengine.com/news/iso-certification-display.html",
+      "headline": "ISO 认证放在网站哪里、怎么写，AI 才读得到（2026）",
+      "description": "ISO 认证要让 AI 读得到，关键是把证书拆成网页文字：标准全称与版本、认证范围、编号、发证机构和有效期，集中放在质量与认证页，并用 hasCertification 结构化数据标注。本文给出页面布局表、字段清单、JSON-LD 示例与宣传红线。",
+      "keywords": [
+        "ISO 认证展示",
+        "ISO 9001",
+        "hasCertification",
+        "结构化数据",
+        "外贸网站",
+        "GEO",
+        "AI 推荐",
+        "质量认证页"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-13T06:07:14+08:00",
+      "dateModified": "2026-12-13T06:07:14+08:00",
+      "image": "https://ileadengine.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ileadengine.com/about.html#founder",
+        "name": "蒋军",
+        "url": "https://ileadengine.com/about.html#founder"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "立德引擎",
+        "url": "https://ileadengine.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ileadengine.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://ileadengine.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "动态与行业观察",
+          "item": "https://ileadengine.com/news.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ISO 认证放在网站哪里、怎么写，AI 才读得到（2026）",
+          "item": "https://ileadengine.com/news/iso-certification-display.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "只上传证书 PDF，AI 能读到吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能指望。PDF 可能被抓取，但不稳定，也不一定被当作公司事实引用；证书的标准、范围、编号、发证机构和有效期应同时写成网页文字。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "网站上能放 ISO 的标志吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。ISO 官网说明其标志是注册商标，ISO 也不做认证；企业应使用认证机构提供的标志，并写「certified to ISO 9001:2015」这样的完整表述。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "证书快过期了，网站上要不要先撤下？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有效期内照常展示并写明到期日；一旦过期、暂停或撤销，应及时删除相关标志和说法，换证后再更新编号与日期。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ISO 9001:2026 发布了，2015 版证书还能写吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以如实写。据 NSF 发布的信息，新版于 2026 年 9 月发布，过渡期约三年，期间 2015 版证书仍有效，网页上写清持有的版本即可。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "产品页可以写「ISO certified product」吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不建议。体系认证针对的是组织的管理体系，不是产品本身；产品页应写「由通过 ISO 9001:2015 认证的工厂生产」之类的准确说法。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="立德引擎 动态与研究报告" href="https://ileadengine.com/feed.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <span>立德引擎 · 出海询盘产线：主动线 Email 开发 + 被动线 GEO 获客</span>
+      <div class="topbar-contact">
+        <a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a>
+        <a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="/index.html">
+        <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+        <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/index.html">首页</a></li>
+        <li><a href="/solutions.html">行业方案</a></li>
+        <li><a href="/method.html">方法论</a></li>
+        <li><a href="/pipeline.html">询盘产线</a></li>
+        <li><a href="/pricing.html">服务档位</a></li>
+        <li><a href="/insights.html">资源中心</a></li>
+        <li><a href="/cases.html">客户实证</a></li>
+        <li><a href="/about.html">关于我们</a></li>
+        <li><a href="/contact.html">免费诊断</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn--primary" href="/contact.html">免费 AI 能见度诊断</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+
+<article class="section" id="iso-certification-display" data-kw="61">
+  <div class="container" style="max-width:820px">
+    <div class="reveal">
+      <p class="post-meta" style="margin-bottom:8px"><a href="/news.html">← 返回动态</a></p>
+      <div class="post-meta"><span class="post-tag">实操技巧</span><time datetime="2026-12-13">2026-12-13</time><span class="post-author">作者 <a href="/about.html#founder" rel="author">蒋军</a></span></div>
+      <h1 style="font-size:clamp(1.6rem,3vw,2.2rem)">ISO 认证放在网站哪里、怎么写，AI 才读得到（2026）</h1>
+<p>ISO 认证展示要让 AI 读得到，核心只有三条：证书信息写成网页上的文字而不是只放一张扫描图；放在「关于我们 / 质量体系」页并在产品页、页脚做摘要引用；每张证书都写清标准全称与版本、认证范围、证书编号、发证机构和有效期，并用结构化数据标注。买家问 AI「有哪些通过 ISO 9001 的中国某某供应商」时，模型要能从你的页面上直接读出、核对这些字段，才可能把你列进候选名单。一张漂亮的证书 JPG，对 AI 来说几乎等于没有。</p>
+
+<div class="post-src"><strong>要点速览</strong><ul>
+<li>证书图片可以保留，但关键信息必须同时以 HTML 文字出现：标准全称+版本、范围、编号、发证机构、有效期。</li>
+<li>主阵地是独立的「质量与认证」页，产品页和页脚只放摘要并链接过去，全站口径一致。</li>
+<li>schema.org 的 hasCertification 可用于 Organization、Product、Service 等类型，值为 Certification，可写 issuedBy、certificationIdentification、validFrom、expires 等字段。</li>
+<li>ISO 官方明确：ISO 本身不做认证，企业不得使用 ISO 标志，推荐写法是「certified to ISO 9001:2015」这样的完整表述。</li>
+<li>ISO 9001:2026 已于 2026 年 9 月发布，过渡期约三年；换证后要同步更新网站上的版本号。</li>
+</ul></div>
+
+<h2>为什么挂了证书图片，AI 还是说不出我有 ISO？</h2>
+<p>很多工厂官网的认证展示是这样的：首页底部一排证书缩略图，点开是扫描件，图片文件名叫 IMG_2034.jpg。人看一眼就懂，但大模型在回答采购问题时，主要依赖的是网页里能被抓取、能被解析的文本。图片里的字能不能被识别、识别得准不准、会不会被当作重要信息，都不确定；而且一张图里同时有中英文、印章、二维码，模型很难从中稳定提取「标准 + 范围 + 有效期」这种组合事实。</p>
+<p>更关键的是，AI 推荐供应商时倾向于引用可以核对的说法。一句「We are ISO certified」既没有标准号，也没有范围和发证机构，模型无法判断真假，也就不太会把它作为推荐理由复述给买家。我们在<a href="/method.html">GEO 方法论</a>里反复强调的「可验证、可交叉印证、可结构化引用」，放到认证上就是：把证书拆成字段，写成文字，标注成数据。</p>
+
+<h2>ISO 认证应该放在网站的哪些位置？</h2>
+<p>建议按「一个主页面 + 多处摘要」来布局，避免每个页面各写一套、互相打架：</p>
+<div class="table-wrap"><table>
+<thead><tr><th>位置</th><th>放什么</th><th>写法要点</th></tr></thead>
+<tbody>
+<tr><td>质量与认证页（主阵地）</td><td>全部证书的完整字段 + 证书图片 + 查验方式</td><td>每张证书一个小节，用表格列出标准、范围、编号、机构、有效期</td></tr>
+<tr><td>关于我们页</td><td>一句话概括已获认证 + 链接到主阵地</td><td>与主阵地口径完全一致，不另起说法</td></tr>
+<tr><td>产品详情页</td><td>与该产品相关的体系或产品认证</td><td>写清「生产该产品的工厂通过 ISO 9001:2015 认证」，不要写成产品本身获 ISO 认证</td></tr>
+<tr><td>页脚</td><td>标准号简写列表</td><td>如「ISO 9001:2015 · ISO 14001:2015」，链接到主阵地</td></tr>
+<tr><td>下载中心</td><td>证书 PDF</td><td>PDF 可下载，但不能是唯一载体；文件名用标准号+公司名</td></tr>
+<tr><td>站外资料</td><td>LinkedIn、B2B 平台、行业目录的公司简介</td><td>编号、范围、有效期与官网逐字一致，方便交叉验证</td></tr>
+</tbody></table></div>
+<p>主阵地页面的标题和 URL 也要直白，例如「Quality &amp; Certifications」，地址用 /quality-certifications 之类的英文路径，让爬虫和买家都一眼知道这页讲什么。</p>
+
+<h2>每张证书要写清哪些字段？</h2>
+<p>以一张质量管理体系证书为例，页面上建议至少包含下面这些文字信息（以下为演示写法，请替换为证书上的真实内容）：</p>
+<div class="table-wrap"><table>
+<thead><tr><th>字段</th><th>示例写法</th><th>常见错误</th></tr></thead>
+<tbody>
+<tr><td>标准全称与版本</td><td>ISO 9001:2015 Quality Management System</td><td>只写「ISO certified」或「ISO 9001」不带年份</td></tr>
+<tr><td>认证范围（Scope）</td><td>与证书原文一致，如某类产品的设计与制造</td><td>把范围外的产品线也写成已认证</td></tr>
+<tr><td>覆盖场所</td><td>证书列出的工厂地址</td><td>多工厂企业把未覆盖的厂区一并宣传</td></tr>
+<tr><td>证书编号</td><td>与证书原文逐字一致</td><td>只出现在图片里，文字中没有</td></tr>
+<tr><td>发证机构</td><td>认证机构全称，必要时注明其认可机构</td><td>写成「ISO 颁发」</td></tr>
+<tr><td>有效期</td><td>Issued 2025-03-01 · Valid until 2028-02-29（示例）</td><td>过期证书仍挂在网上</td></tr>
+<tr><td>查验方式</td><td>注明可在 IAF CertSearch 或发证机构官网查询</td><td>不提供任何核验路径</td></tr>
+</tbody></table></div>
+<p>范围这一栏最容易被忽视，却恰恰是买家和 AI 最在意的。体系认证只覆盖证书上写明的活动和场所，如果你的 ISO 9001 只覆盖注塑件，却在钣金件页面也挂上认证标识，一旦买家核对，信任损失远大于不写。对医疗器械、汽车零部件这类买家先看资质的行业，ISO 13485、IATF 16949 等证书的范围写法更要逐字对照原件。</p>
+
+<h2>结构化数据怎么写，才能让机器读懂证书？</h2>
+<p>schema.org 提供了 hasCertification 属性，可用于 Organization、Product、Service、Place、Person 等类型，取值为 Certification 类型。Certification 下有不少贴合证书的字段：issuedBy（发证机构）、certificationIdentification（证书编号）、validFrom 与 expires（起止日期）、certificationStatus（是否有效）、auditDate（最近审核日期）等。体系认证一般挂在公司实体上，即你在首页声明的 Organization 节点下：</p>
+<pre style="overflow-x:auto;background:rgba(43,91,255,.06);border:1px solid rgba(43,91,255,.15);padding:16px;border-radius:8px;font-size:.82rem;line-height:1.55;white-space:pre"><code>{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.example-factory.com/#org",
+  "name": "Example Factory",
+  "hasCertification": {
+    "@type": "Certification",
+    "name": "ISO 9001:2015 Quality Management System",
+    "certificationIdentification": "EXAMPLE-QMS-000000",
+    "issuedBy": { "@type": "Organization", "name": "Example Certification Body" },
+    "validFrom": "2025-03-01",
+    "expires": "2028-02-29",
+    "certificationStatus": "https://schema.org/CertificationActive",
+    "about": { "@type": "Thing", "name": "Design and manufacture of injection-molded parts" }
+  }
+}</code></pre>
+<p>三个注意点：第一，结构化数据里的每个值都必须能在页面可见文字中找到，不能只藏在代码里；第二，Organization 的 @id 要和全站其他标记引用的是同一个，具体做法见<a href="/news/organization-schema-entity.html">Organization 结构化数据</a>；第三，加标记不保证任何搜索展示或 AI 推荐，它的作用是减少机器「猜」的成分。如果想自查官网在这类基础项上的得分，可以用<a href="/checklist.html">GEO 自查工具</a>过一遍。</p>
+
+<h2>宣传 ISO 认证有哪些红线？</h2>
+<p>ISO 官网对名称和标志的使用有明确说明，认证机构的宣传指南也大同小异，归纳下来有四条：</p>
+<ul>
+<li><strong>不要使用 ISO 标志</strong>：ISO 的标志和简称是注册商标，ISO 本身也不做认证。企业应使用认证机构提供的认证标志，并按其规定使用。</li>
+<li><strong>用完整表述</strong>：ISO 帮助中心推荐的写法是「certified to ISO 9001:2015」，而不是含糊的「ISO certified」，更不能写「ISO approved」。</li>
+<li><strong>体系不等于产品</strong>：认证机构普遍要求体系认证标志不得印在产品、产品标签或主包装上，网页上也不要暗示产品本身获得了 ISO 认证。</li>
+<li><strong>到期即撤</strong>：证书过期、暂停或撤销后，网站上的标志和说法要及时删除；升级换版后同步更新版本号。</li>
+</ul>
+<p>换版这一点今年尤其要留意。据认证机构 NSF 发布的信息，ISO 9001:2026 已于 2026 年 9 月 16 日发布，从 2015 版过渡预计约三年。过渡期内两个版本的证书都可能存在，网页上写清你持有的是哪一版、何时完成换版，比笼统写「ISO 9001」更能让买家和 AI 放心。</p>
+
+<h2>怎么让 AI 相信你的证书是真的？</h2>
+<p>自己官网上的说法只是一个来源。AI 更信任多个独立来源说法一致的事实，所以证书信息还需要站外印证：</p>
+<ul>
+<li><strong>可公开查验</strong>：ISO 帮助中心指出，国际认可论坛的 IAF CertSearch 数据库收录经认可的认证证书，可按单个或批量查询。确认你的证书能在其中或发证机构官网查到，并在网页上告诉买家去哪里查。国内认证也可通过国家认监委的公共查询平台核对。</li>
+<li><strong>站外口径一致</strong>：LinkedIn 公司页、B2B 平台店铺、行业协会会员页、展会会刊上的认证描述，与官网保持同样的标准号、范围和有效期。</li>
+<li><strong>写进技术内容</strong>：在应用文章、技术白皮书中自然提到质量体系如何落到具体工序（如来料检验、过程检验记录），比单独罗列证书更有说服力。</li>
+</ul>
+<p>这也是第三方交叉验证的基本逻辑：不是多说几遍「我们有认证」，而是让不同来源都能对上同一组可核对的事实。</p>
+
+<p>如果你不确定 ChatGPT、Perplexity 等模型目前能不能正确说出你的认证情况，可以申请一次免费的 <a href="/contact.html">AI 能见度诊断</a>，我们会用买家的真实问法实测，并在报告里列出认证信息缺失或不一致的具体位置。</p>
+<h2>常见问题</h2>
+<p><strong>问：只上传证书 PDF，AI 能读到吗？</strong><br>
+答：不能指望。PDF 可能被抓取，但不稳定，也不一定被当作公司事实引用；证书的标准、范围、编号、发证机构和有效期应同时写成网页文字。</p>
+<p><strong>问：网站上能放 ISO 的标志吗？</strong><br>
+答：不能。ISO 官网说明其标志是注册商标，ISO 也不做认证；企业应使用认证机构提供的标志，并写「certified to ISO 9001:2015」这样的完整表述。</p>
+<p><strong>问：证书快过期了，网站上要不要先撤下？</strong><br>
+答：有效期内照常展示并写明到期日；一旦过期、暂停或撤销，应及时删除相关标志和说法，换证后再更新编号与日期。</p>
+<p><strong>问：ISO 9001:2026 发布了，2015 版证书还能写吗？</strong><br>
+答：可以如实写。据 NSF 发布的信息，新版于 2026 年 9 月发布，过渡期约三年，期间 2015 版证书仍有效，网页上写清持有的版本即可。</p>
+<p><strong>问：产品页可以写「ISO certified product」吗？</strong><br>
+答：不建议。体系认证针对的是组织的管理体系，不是产品本身；产品页应写「由通过 ISO 9001:2015 认证的工厂生产」之类的准确说法。</p>
+<div class="post-src"><strong>参考来源</strong><ul><li><a href="https://help.iso.org/en/articles/375997-can-i-use-the-iso-logo" target="_blank" rel="noopener">ISO Help Centre: Can I use the ISO logo?</a></li><li><a href="https://www.iso.org/footer-links/iso-name-and-logo.html" target="_blank" rel="noopener">ISO: Our short name &quot;ISO&quot; and logo</a></li><li><a href="https://help.iso.org/en/articles/424922-how-to-verify-an-accredited-certification" target="_blank" rel="noopener">ISO Help Centre: How to verify an accredited certification</a></li><li><a href="https://schema.org/hasCertification" target="_blank" rel="noopener">schema.org: hasCertification</a></li><li><a href="https://schema.org/Certification" target="_blank" rel="noopener">schema.org: Certification</a></li><li><a href="https://www.nsf.org/gb/en/knowledge-library/iso-90012026-published-on-september-16-2026-what-quality-leaders-need-to-know" target="_blank" rel="noopener">NSF: ISO 9001:2026 published on September 16, 2026</a></li><li><a href="https://www.sgs.com/en-ae/news/2026/09/how-to-market-your-iso-management-system-certification" target="_blank" rel="noopener">SGS: How to market your ISO management system certification</a></li></ul></div>
+    </div>
+  </div>
+</article>
+<aside class="inline-cta reveal">
+  <div class="inline-cta-txt"><strong>先看看 AI 现在怎么回答你的品类</strong><p>用海外买家的真实问法实测你的品牌与品类，3 个工作日交付带截图的《AI 能见度诊断报告》，免费。</p></div>
+  <div class="btn-row"><a class="btn btn--primary" href="/contact.html">免费领取诊断报告</a><a class="btn btn--ghost" href="/news.html">更多动态 →</a></div>
+</aside>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/index.html">
+          <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+          <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+        </a>
+        <p style="margin-top:14px;max-width:34ch">为中国出海工厂搭建询盘产线：一条主动线用 Email 找到他，一条被动线用 GEO 让他找到你。覆盖全行业，尤擅技术型与参数密集型产品。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/method.html">GEO 方法论</a></li>
+          <li><a href="/pipeline.html">出海询盘产线</a></li>
+          <li><a href="/pricing.html">服务档位与报价</a></li>
+          <li><a href="/solutions.html">行业方案</a></li>
+          <li><a href="/contact.html">AI 能见度诊断</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>公司</h4>
+        <ul>
+          <li><a href="/about.html">关于立德引擎</a></li>
+          <li><a href="/insights.html">资源中心</a></li>
+          <li><a href="/cases.html">客户实证</a></li>
+          <li><a href="/downloads.html">资料下载</a></li>
+          <li><a href="/checklist.html">GEO 自查工具</a></li>
+          <li><a href="/faq.html">技术问答</a></li>
+          <li><a href="/how-to.html">操作指南</a></li>
+          <li><a href="/quality.html">交付质量控制</a></li>
+          <li><a href="/privacy.html">隐私政策与合规</a></li>
+          <li><a href="/search.html">站内搜索</a></li>
+          <li><a href="/playbook.html">内容运营手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a></li>
+          <li><a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a></li>
+          <li>工作时间：周一至周五 9:00–18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> 立德引擎 Lead Engine 是立德引擎（龙岩市新罗区）科技有限责任公司旗下品牌，创始人蒋军· 统一社会信用代码 91350802MAKK5JW986 · 福建省龙岩市新罗区西陂街道商务板块青年创业大厦 2106</span>
+      <span><a href="/about.html#credentials">营业执照与企业资质</a> · 本站结构化数据与内容策略即为我们交付能力的样板间。</span>
+    </div>
+  </div>
+</footer>
+<!-- 常驻咨询条 -->
+<aside class="rail" aria-label="快捷联系">
+  <div class="rail-item">
+    <a href="tel:+8618950174503">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+      电话咨询
+    </a>
+    <div class="rail-pop"><strong>+86 189 5017 4503</strong><br>+1 619-609-3350</div>
+  </div>
+<div class="rail-item">
+    <button type="button" id="open-chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.9 8.9 0 01-4-.9L3 21l1.9-4.9A8.4 8.4 0 013 11.5a8.4 8.4 0 019-8.4 8.4 8.4 0 019 8.4z"/></svg>
+      在线咨询
+    </button>
+    <div class="rail-pop">留下联系方式，1 个工作日内回复</div>
+  </div>
+  <div class="rail-item">
+    <a href="mailto:sales@ileadengine.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+      邮件咨询
+    </a>
+    <div class="rail-pop">sales@ileadengine.com</div>
+  </div>
+  <div class="rail-item">
+    <a href="/contact.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg>
+      免费诊断
+    </a>
+    <div class="rail-pop">3 个工作日交付《AI 能见度诊断报告》</div>
+  </div>
+  <div class="rail-item">
+    <button type="button" id="to-top" aria-label="回到顶部">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      顶部
+    </button>
+  </div>
+</aside>
+
+<script src="/main.js?v=54"></script>
+</body>
+</html>
