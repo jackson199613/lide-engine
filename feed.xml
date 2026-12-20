@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 07:03:41 +0800</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 06:06:23 +0800</lastBuildDate>
+<item>
+<title>五金工具出口：规格、材质与场景内容怎么组织（2026）</title>
+<link>https://ileadengine.com/news/hardware-tools-export.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/hardware-tools-export.html</guid>
+<pubDate>Mon, 21 Dec 2026 06:06:23 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>五金工具出口要被 AI 在采购回答里点名，关键是把规格、材质、执行标准与使用场景写成可读、可核对的网页事实。本文按套筒、扳手、扭力扳手、绝缘工具、批头、电动工具列出字段与标准，并给出四层内容组织方法。</description>
+</item>
 <item>
 <title>COA 怎么在线展示？兼顾保密与 AI 可读的做法（2026）</title>
 <link>https://ileadengine.com/news/coa-online-display.html</link>
