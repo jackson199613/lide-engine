@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 06:06:23 +0800</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 07:08:37 +0800</lastBuildDate>
+<item>
+<title>做了谷歌 SEO 还需要 GEO 吗？两者如何互补（2026）</title>
+<link>https://ileadengine.com/news/google-seo-and-geo.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/google-seo-and-geo.html</guid>
+<pubDate>Mon, 21 Dec 2026 07:08:37 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>做了谷歌 SEO 仍需要 GEO，但不是另起炉灶：收录、内容和外链这些谷歌 SEO 资产可以直接复用，需要补的是 Bing 等其他检索入口、参数可摘取、外部说法一致和 AI 答案复测。本文给出资产复用表、Search Console 数据反推买家问题的方法和每月互补节奏。</description>
+</item>
 <item>
 <title>五金工具出口：规格、材质与场景内容怎么组织（2026）</title>
 <link>https://ileadengine.com/news/hardware-tools-export.html</link>
