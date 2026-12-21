@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 06:11:50 +0800</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 07:09:01 +0800</lastBuildDate>
+<item>
+<title>RoHS、REACH 声明页面怎么写，买家和 AI 都看得懂（2026）</title>
+<link>https://ileadengine.com/news/rohs-reach-declaration-page.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/rohs-reach-declaration-page.html</guid>
+<pubDate>Tue, 22 Dec 2026 07:09:01 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>RoHS 认证展示的关键，是把声明写成按型号可查、带依据和日期的 HTML 页面，而不是一张证书图片。本文给出 RoHS 十项限用物质与限值、RoHS 与 REACH 声明的区别、声明页模板结构、常见错误和让 AI 读懂的做法。</description>
+</item>
 <item>
 <title>东南亚 B2B 获客：语言、渠道与 AI 使用习惯（2026）</title>
 <link>https://ileadengine.com/news/southeast-asia-b2b.html</link>

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoHS、REACH 声明页面怎么写，买家和 AI 都看得懂（2026） | 立德引擎</title>
+<meta name="description" content="RoHS 认证展示的关键，是把声明写成按型号可查、带依据和日期的 HTML 页面，而不是一张证书图片。本文给出 RoHS 十项限用物质与限值、RoHS 与 REACH 声明的区别、声明页模板结构、常见错误和让 AI 读懂的做法。">
+<meta name="keywords" content="RoHS 认证展示,RoHS 声明,REACH 声明,符合性声明,SVHC,IEC 63000,合规页面,GEO">
+<link rel="canonical" href="https://ileadengine.com/news/rohs-reach-declaration-page.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="RoHS、REACH 声明页面怎么写，买家和 AI 都看得懂（2026）">
+<meta property="og:description" content="RoHS 认证展示的关键，是把声明写成按型号可查、带依据和日期的 HTML 页面，而不是一张证书图片。本文给出 RoHS 十项限用物质与限值、RoHS 与 REACH 声明的区别、声明页模板结构、常见错误和让 AI 读懂的做法。">
+<meta property="og:url" content="https://ileadengine.com/news/rohs-reach-declaration-page.html">
+<meta property="og:site_name" content="立德引擎 Lead Engine">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ileadengine.com/og-cover.jpg">
+<meta property="article:published_time" content="2026-12-22T07:09:01+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RoHS、REACH 声明页面怎么写，买家和 AI 都看得懂（2026）">
+<meta name="twitter:description" content="RoHS 认证展示的关键，是把声明写成按型号可查、带依据和日期的 HTML 页面，而不是一张证书图片。本文给出 RoHS 十项限用物质与限值、RoHS 与 REACH 声明的区别、声明页模板结构、常见错误和让 AI 读懂的做法。">
+<meta name="twitter:image" content="https://ileadengine.com/og-cover.jpg">
+<meta name="theme-color" content="#2B5BFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=46">
+<style>
+.post-meta{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--mono);font-size:.76rem;color:var(--ink-3)}
+.post-tag{background:var(--grad-soft);color:var(--blue);padding:4px 11px;border-radius:999px;font-weight:500;letter-spacing:.06em}
+.post-src{margin-top:28px;padding:18px 20px;background:var(--surface-2);border-radius:var(--radius);border-left:3px solid var(--blue)}
+.post-src strong{font-size:.82rem;font-family:var(--mono);letter-spacing:.08em;color:var(--ink-2);text-transform:uppercase}
+.post-src ul{margin:8px 0 0;padding-left:1.1em}
+.post-src li{font-size:.88rem;margin-bottom:4px}
+.log{list-style:none;margin:0;padding:0;position:relative}
+.log::before{content:'';position:absolute;left:6px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(180deg,var(--blue),var(--violet),transparent)}
+.log li{display:flex;gap:22px;padding:0 0 26px 26px;position:relative;margin:0}
+.log li::before{content:'';position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--grad);border:3px solid var(--bg-soft)}
+.log time{flex:none;width:88px;font-family:var(--mono);font-size:.78rem;color:var(--ink-3);padding-top:5px}
+.log h3{font-size:1rem;margin:0 0 4px}
+.log p{font-size:.9rem;color:var(--ink-3);margin:0}
+@media (max-width:640px){.log li{flex-direction:column;gap:4px}.log time{width:auto}}
+article.section p code,article.section li code{font-family:var(--mono);font-size:.84em;background:var(--surface-2);color:var(--ink-2);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ileadengine.com/news/rohs-reach-declaration-page.html",
+      "mainEntityOfPage": "https://ileadengine.com/news/rohs-reach-declaration-page.html",
+      "headline": "RoHS、REACH 声明页面怎么写，买家和 AI 都看得懂（2026）",
+      "description": "RoHS 认证展示的关键，是把声明写成按型号可查、带依据和日期的 HTML 页面，而不是一张证书图片。本文给出 RoHS 十项限用物质与限值、RoHS 与 REACH 声明的区别、声明页模板结构、常见错误和让 AI 读懂的做法。",
+      "keywords": [
+        "RoHS 认证展示",
+        "RoHS 声明",
+        "REACH 声明",
+        "符合性声明",
+        "SVHC",
+        "IEC 63000",
+        "合规页面",
+        "GEO"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-22T07:09:01+08:00",
+      "dateModified": "2026-12-22T07:09:01+08:00",
+      "image": "https://ileadengine.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ileadengine.com/about.html#founder",
+        "name": "蒋军",
+        "url": "https://ileadengine.com/about.html#founder"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "立德引擎",
+        "url": "https://ileadengine.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ileadengine.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://ileadengine.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "动态与行业观察",
+          "item": "https://ileadengine.com/news.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "RoHS、REACH 声明页面怎么写，买家和 AI 都看得懂（2026）",
+          "item": "https://ileadengine.com/news/rohs-reach-declaration-page.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "RoHS 有证书吗？官网上该怎么称呼？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RoHS 没有统一的第三方证书。它是制造商依据 2011/65/EU 作出的符合性声明，检测报告和技术文件是支撑证据。官网建议写「RoHS Declaration of Conformity」和「Test Report」，不要写「RoHS Certificate」。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "RoHS 报告能代替 REACH 报告吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。RoHS 只管 10 项限用物质，按均质材料计算；REACH SVHC 管候选清单上的物质，按物品计算，清单还会定期更新。两份报告要分开列出，SVHC 报告要写清清单日期。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "产品用了 RoHS 豁免条款，要在官网写出来吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "要写。写出附件 III 或附件 IV 的条款号即可，这是正常做法。豁免有有效期，页面上要标注更新日期，到期前根据最新条款复核。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "合规声明放 PDF 下载，AI 能读到吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不稳定。PDF 和扫描件里的信息，AI 未必能可靠提取并对应到型号。型号、法规版本、日期等关键字段应写成网页上的 HTML 表格，PDF 只作补充下载。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "声明页写好了，能保证 AI 推荐我们吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能保证。声明页能做的是让真实的合规事实更容易被 AI 读取和交叉验证，提高在相关采购问题中被提及的机会，任何承诺「保证推荐」的说法都不可信。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="立德引擎 动态与研究报告" href="https://ileadengine.com/feed.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <span>立德引擎 · 出海询盘产线：主动线 Email 开发 + 被动线 GEO 获客</span>
+      <div class="topbar-contact">
+        <a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a>
+        <a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="/index.html">
+        <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+        <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/index.html">首页</a></li>
+        <li><a href="/solutions.html">行业方案</a></li>
+        <li><a href="/method.html">方法论</a></li>
+        <li><a href="/pipeline.html">询盘产线</a></li>
+        <li><a href="/pricing.html">服务档位</a></li>
+        <li><a href="/insights.html">资源中心</a></li>
+        <li><a href="/cases.html">客户实证</a></li>
+        <li><a href="/about.html">关于我们</a></li>
+        <li><a href="/contact.html">免费诊断</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn--primary" href="/contact.html">免费 AI 能见度诊断</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+
+<article class="section" id="rohs-reach-declaration-page" data-kw="72">
+  <div class="container" style="max-width:820px">
+    <div class="reveal">
+      <p class="post-meta" style="margin-bottom:8px"><a href="/news.html">← 返回动态</a></p>
+      <div class="post-meta"><span class="post-tag">实操技巧</span><time datetime="2026-12-22">2026-12-22</time><span class="post-author">作者 <a href="/about.html#founder" rel="author">蒋军</a></span></div>
+      <h1 style="font-size:clamp(1.6rem,3vw,2.2rem)">RoHS、REACH 声明页面怎么写，买家和 AI 都看得懂（2026）</h1>
+<p>RoHS 认证展示要做的，不是在官网挂一张「RoHS 证书」图片，而是做一个按型号可查的声明页面：写清依据的法规版本、十项限用物质与限值、是否使用豁免条款、检测或评估依据、文件日期，再把 REACH 的 SVHC 声明并列放在同一页。欧洲买家的合规专员要的是能核对的字段，ChatGPT、Perplexity 这类工具回答「RoHS compliant supplier」时，也只能复述网页上读得到、说得清的事实。</p>
+<p>很多电子电气、线缆、连接器、五金和塑料件工厂其实手里有齐全的检测报告，但官网上只有一行「All products are RoHS &amp; REACH compliant」。这句话对买家没用，对 AI 也没有分量。下面按买家实际核对的顺序，讲声明页该怎么写。</p>
+<div class="post-src"><strong>要点速览</strong><ul>
+<li>RoHS 限用 10 项物质：铅、汞、六价铬、多溴联苯、多溴二苯醚和四种邻苯二甲酸酯限值均为 0.1%，镉为 0.01%，按「均质材料」计算。</li>
+<li>RoHS 和 REACH 是两套要求：RoHS 管电子电气产品里的 10 项物质，REACH SVHC 管物品中候选清单物质是否超过 0.1%，清单会定期更新，声明必须写清单日期。</li>
+<li>声明页的核心是一张按型号列出的 HTML 表格：型号、适用法规、豁免条款、依据文件、日期，图片和 PDF 只做附件。</li>
+<li>不要写「RoHS 证书」「100% 合规」这类说法：RoHS 是制造商的符合性声明，检测报告是支撑证据。</li>
+<li>声明页加 FAQ 与结构化数据，并和产品页、B2B 平台、目录口径一致，AI 才能交叉验证后引用。</li>
+</ul></div>
+<h2>买家和 AI 在声明页上到底找什么？</h2>
+<p>欧洲买家的合规问题通常很具体：这个型号是否符合 RoHS 2011/65/EU 及 (EU) 2015/863 修订？有没有用到豁免条款，哪一条？有没有最新一版 SVHC 检测？能不能提供符合性声明（DoC）？他们拿到答案后要放进自己的供应商档案，所以要的是型号、日期、依据，而不是形容词。</p>
+<p>AI 的逻辑与此相似。当海外采购员问「RoHS and REACH compliant connector manufacturer in China」时，AI 会去找能支撑这个条件的页面。如果你的合规信息只在一张扫描件里，或只是一句口号，它既无法确认，也无法引用，你就很难进入候选名单。我们在<a href="/method.html">方法论</a>里把这一步叫语义重塑：把散落在图片和 PDF 里的事实，改写成机器能逐字段读取的文本。</p>
+<h2>RoHS 声明要写清哪些字段？</h2>
+<p>RoHS 指令 2011/65/EU 附件 II 经 (EU) 2015/863 修订后，限用物质为 10 项。四种邻苯二甲酸酯自 2019 年 7 月 22 日起适用，医疗器械和监控仪器类产品自 2021 年 7 月 22 日起适用。声明页可以直接用下表作为物质清单部分：</p>
+<div class="table-wrap"><table>
+<thead><tr><th>限用物质</th><th>最大允许浓度（均质材料中按重量计）</th><th>声明页建议写法</th></tr></thead>
+<tbody>
+<tr><td>铅（Pb）</td><td>0.1%</td><td>写检测结果或「未检出」及检出限；如用豁免，写条款号</td></tr>
+<tr><td>汞（Hg）</td><td>0.1%</td><td>同上</td></tr>
+<tr><td>镉（Cd）</td><td>0.01%</td><td>单独标出，限值比其他项严格十倍</td></tr>
+<tr><td>六价铬（Cr VI）</td><td>0.1%</td><td>电镀、钝化件写清表面处理工艺</td></tr>
+<tr><td>多溴联苯（PBB）</td><td>0.1%</td><td>塑料件、线材写阻燃剂体系</td></tr>
+<tr><td>多溴二苯醚（PBDE）</td><td>0.1%</td><td>同上</td></tr>
+<tr><td>DEHP、BBP、DBP、DIBP（邻苯二甲酸酯）</td><td>各 0.1%</td><td>线缆护套、软质 PVC 部件重点说明</td></tr>
+</tbody></table></div>
+<p>除了物质清单，RoHS 声明还应写清四件事：</p>
+<ul>
+<li><strong>适用范围</strong>：声明覆盖哪些型号或系列，是整机还是零部件。</li>
+<li><strong>豁免</strong>：是否使用附件 III 或附件 IV 的豁免条款，写出条款号。豁免有有效期，到期后要更新，所以页面上要标日期。</li>
+<li><strong>依据</strong>：RoHS 技术文件的协调标准是 EN IEC 63000:2018，它取代了此前的 EN 50581:2012。写明按此标准建立技术文件，比单纯贴一份检测报告更有说服力。</li>
+<li><strong>DoC</strong>：RoHS 合规是 CE 标志的一部分，制造商需出具欧盟符合性声明。页面写明 DoC 是否可按型号提供、怎么索取。</li>
+</ul>
+<p>如果你同时做国内市场，中国的《电子电气产品有害物质限制使用管理办法》（俗称中国 RoHS）是另一套要求，标识方式也不同。两者不要混写在一个「RoHS」字样下，分开列出更清楚。</p>
+<h2>REACH 声明和 RoHS 声明有什么区别，能放一页吗？</h2>
+<p>可以放在同一页，但要分成两个区块，因为它们的计算口径和更新节奏不同。买家最常见的误解就是把一份 RoHS 报告当成 REACH 报告用，反之亦然。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>对比项</th><th>RoHS（2011/65/EU 及修订）</th><th>REACH SVHC（第 33 条）</th></tr></thead>
+<tbody>
+<tr><td>管什么</td><td>电子电气产品中的 10 项限用物质</td><td>物品中候选清单物质的含量与信息传递</td></tr>
+<tr><td>阈值口径</td><td>按均质材料计，0.1%（镉 0.01%）</td><td>按物品计，超过 0.1%（质量比）需传递信息</td></tr>
+<tr><td>清单是否变化</td><td>相对稳定，豁免条款有有效期</td><td>候选清单定期更新，2026 年 2 月更新后为 253 项</td></tr>
+<tr><td>声明必须写清</td><td>型号、法规版本、豁免条款、DoC</td><td>清单日期或项数、检测机构、报告日期、覆盖型号</td></tr>
+<tr><td>和 CE 的关系</td><td>属于 CE 符合性的一部分</td><td>不属于 CE，独立义务</td></tr>
+</tbody></table></div>
+<p>REACH 的细节，包括 SCIP 通报、唯一代表和 Annex XVII 限制，我们在<a href="/news/europe-reach-ce-compliance.html">欧洲市场 REACH 合规信息怎么写</a>里讲过，这里不重复。声明页上只需记住一点：SVHC 声明必须带清单日期，没有日期的「REACH compliant」，买家无法判断是否过期。</p>
+<h2>一个声明页的模板长什么样？</h2>
+<p>建议做一个独立的英文页面，例如 /compliance/rohs-reach，每个产品页都链接过来。页面按以下顺序组织：</p>
+<ol>
+<li><strong>一句话结论</strong>：页面首段写「以下型号按 RoHS 2011/65/EU 及 (EU) 2015/863 评估，SVHC 按 ECHA 候选清单某年某月版本检测」，并写最后更新日期。</li>
+<li><strong>按型号的声明表</strong>：列出型号、RoHS 状态、使用的豁免条款、SVHC 检测结果（是否有物质超过 0.1%）、检测机构、报告日期、DoC 是否可提供。</li>
+<li><strong>文件下载区</strong>：检测报告、DoC、材料声明（如买家要求 IPC-1752A 等格式）作为附件，文件名带型号与日期。</li>
+<li><strong>FAQ</strong>：用买家原话写 4–6 条问答。</li>
+<li><strong>联系方式</strong>：合规文件索取的邮箱和响应时间。</li>
+</ol>
+<p>关键字段一定要是网页上的文字和表格。PDF 和图片里的信息，AI 未必能可靠提取，也难以和具体型号对应。整理方法与<a href="/news/tds-to-html.html">把 TDS 参数表改成 HTML</a>相同。</p>
+<h2>写声明时最容易踩哪些坑？</h2>
+<ul>
+<li><strong>写「RoHS 证书」</strong>：RoHS 没有统一的第三方「证书」，正确说法是检测报告加制造商声明。写成证书反而让专业买家起疑。</li>
+<li><strong>一份报告覆盖全部产品</strong>：报告通常只对应送检的样品或材料，声明范围要和报告范围一致。</li>
+<li><strong>SVHC 不写日期</strong>：候选清单会持续增加，旧报告需要标明版本，必要时补测。</li>
+<li><strong>隐瞒豁免</strong>：用了豁免条款不是问题，不写才是问题。买家迟早会在材料声明里发现。</li>
+<li><strong>各平台口径不一</strong>：官网写 2025 年报告，B2B 店铺写 2023 年，目录又是另一个日期，AI 会降低信任。</li>
+</ul>
+<p>需要说明的是，具体产品是否合规，应以检测机构报告和专业合规顾问的意见为准；官网的作用是把你已有的真实结论讲清楚。</p>
+<h2>怎么让 AI 读懂并愿意引用？</h2>
+<p>第一，在声明页加 FAQPage 结构化数据，问题用买家的英文原话，答案首句给结论，写法可参考<a href="/news/faqpage-schema.html">FAQPage 结构化数据怎么写</a>。第二，在产品页的参数表里加一行「RoHS / REACH SVHC」并链接到声明页，让型号和合规信息在两个页面互相印证。第三，同步更新 B2B 平台、产品目录和 LinkedIn 公司页上的同一组信息。第四，每次更新声明页，修改页面上的日期，并按月用固定问题测试 AI 如何描述你的合规情况。</p>
+<p>如果想先知道 AI 现在怎么回答「你的品类 + RoHS compliant」这类问题，看看是查不到、说错了还是被同行占了位置，可以<a href="/contact.html">申请一次免费的 AI 能见度诊断</a>，我们用海外买家的真实问法实测，3 个工作日交付带截图的报告。</p>
+<h2>常见问题</h2>
+<p><strong>问：RoHS 有证书吗？官网上该怎么称呼？</strong><br>
+答：RoHS 没有统一的第三方证书。它是制造商依据 2011/65/EU 作出的符合性声明，检测报告和技术文件是支撑证据。官网建议写「RoHS Declaration of Conformity」和「Test Report」，不要写「RoHS Certificate」。</p>
+<p><strong>问：RoHS 报告能代替 REACH 报告吗？</strong><br>
+答：不能。RoHS 只管 10 项限用物质，按均质材料计算；REACH SVHC 管候选清单上的物质，按物品计算，清单还会定期更新。两份报告要分开列出，SVHC 报告要写清清单日期。</p>
+<p><strong>问：产品用了 RoHS 豁免条款，要在官网写出来吗？</strong><br>
+答：要写。写出附件 III 或附件 IV 的条款号即可，这是正常做法。豁免有有效期，页面上要标注更新日期，到期前根据最新条款复核。</p>
+<p><strong>问：合规声明放 PDF 下载，AI 能读到吗？</strong><br>
+答：不稳定。PDF 和扫描件里的信息，AI 未必能可靠提取并对应到型号。型号、法规版本、日期等关键字段应写成网页上的 HTML 表格，PDF 只作补充下载。</p>
+<p><strong>问：声明页写好了，能保证 AI 推荐我们吗？</strong><br>
+答：不能保证。声明页能做的是让真实的合规事实更容易被 AI 读取和交叉验证，提高在相关采购问题中被提及的机会，任何承诺「保证推荐」的说法都不可信。</p>
+<div class="post-src"><strong>参考来源</strong><ul><li><a href="https://eur-lex.europa.eu/eli/dir/2015/863" target="_blank" rel="noopener">EUR-Lex：Commission Delegated Directive (EU) 2015/863（修订 RoHS 附件 II）</a></li><li><a href="https://www.sgs.com/en/news/2020/06/safeguards-08720-new-harmonized-standard-en-iec-63000-2018-announced-by-eu-commission" target="_blank" rel="noopener">SGS：New Harmonized Standard EN IEC 63000:2018 Announced by EU Commission</a></li><li><a href="https://www.tuvsud.com/en/knowledge-hub/technical-updates/consumer-products-and-retail-essentials/eu-reach---candidate-list-includes-253-svhcs-now" target="_blank" rel="noopener">TÜV SÜD：EU REACH Candidate List includes 253 SVHCs now</a></li><li><a href="https://www.eurofins.com/consumer-product-testing/media-centre/news/new-update-to-candidate-list-of-svhcs/" target="_blank" rel="noopener">Eurofins：New update to Candidate List of SVHCs（2026-02）</a></li></ul></div>
+    </div>
+  </div>
+</article>
+<aside class="inline-cta reveal">
+  <div class="inline-cta-txt"><strong>先看看 AI 现在怎么回答你的品类</strong><p>用海外买家的真实问法实测你的品牌与品类，3 个工作日交付带截图的《AI 能见度诊断报告》，免费。</p></div>
+  <div class="btn-row"><a class="btn btn--primary" href="/contact.html">免费领取诊断报告</a><a class="btn btn--ghost" href="/news.html">更多动态 →</a></div>
+</aside>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/index.html">
+          <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+          <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+        </a>
+        <p style="margin-top:14px;max-width:34ch">为中国出海工厂搭建询盘产线：一条主动线用 Email 找到他，一条被动线用 GEO 让他找到你。覆盖全行业，尤擅技术型与参数密集型产品。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/method.html">GEO 方法论</a></li>
+          <li><a href="/pipeline.html">出海询盘产线</a></li>
+          <li><a href="/pricing.html">服务档位与报价</a></li>
+          <li><a href="/solutions.html">行业方案</a></li>
+          <li><a href="/contact.html">AI 能见度诊断</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>公司</h4>
+        <ul>
+          <li><a href="/about.html">关于立德引擎</a></li>
+          <li><a href="/insights.html">资源中心</a></li>
+          <li><a href="/cases.html">客户实证</a></li>
+          <li><a href="/downloads.html">资料下载</a></li>
+          <li><a href="/checklist.html">GEO 自查工具</a></li>
+          <li><a href="/faq.html">技术问答</a></li>
+          <li><a href="/how-to.html">操作指南</a></li>
+          <li><a href="/quality.html">交付质量控制</a></li>
+          <li><a href="/privacy.html">隐私政策与合规</a></li>
+          <li><a href="/search.html">站内搜索</a></li>
+          <li><a href="/playbook.html">内容运营手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a></li>
+          <li><a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a></li>
+          <li>工作时间：周一至周五 9:00–18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> 立德引擎 Lead Engine 是立德引擎（龙岩市新罗区）科技有限责任公司旗下品牌，创始人蒋军· 统一社会信用代码 91350802MAKK5JW986 · 福建省龙岩市新罗区西陂街道商务板块青年创业大厦 2106</span>
+      <span><a href="/about.html#credentials">营业执照与企业资质</a> · 本站结构化数据与内容策略即为我们交付能力的样板间。</span>
+    </div>
+  </div>
+</footer>
+<!-- 常驻咨询条 -->
+<aside class="rail" aria-label="快捷联系">
+  <div class="rail-item">
+    <a href="tel:+8618950174503">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+      电话咨询
+    </a>
+    <div class="rail-pop"><strong>+86 189 5017 4503</strong><br>+1 619-609-3350</div>
+  </div>
+<div class="rail-item">
+    <button type="button" id="open-chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.9 8.9 0 01-4-.9L3 21l1.9-4.9A8.4 8.4 0 013 11.5a8.4 8.4 0 019-8.4 8.4 8.4 0 019 8.4z"/></svg>
+      在线咨询
+    </button>
+    <div class="rail-pop">留下联系方式，1 个工作日内回复</div>
+  </div>
+  <div class="rail-item">
+    <a href="mailto:sales@ileadengine.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+      邮件咨询
+    </a>
+    <div class="rail-pop">sales@ileadengine.com</div>
+  </div>
+  <div class="rail-item">
+    <a href="/contact.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg>
+      免费诊断
+    </a>
+    <div class="rail-pop">3 个工作日交付《AI 能见度诊断报告》</div>
+  </div>
+  <div class="rail-item">
+    <button type="button" id="to-top" aria-label="回到顶部">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      顶部
+    </button>
+  </div>
+</aside>
+
+<script src="/main.js?v=54"></script>
+</body>
+</html>
