@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 23 Dec 2026 07:09:36 +0800</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:12:11 +0800</lastBuildDate>
+<item>
+<title>Copilot 在 B2B 采购中的角色与优化要点（2026）</title>
+<link>https://ileadengine.com/news/copilot-b2b-sourcing.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/copilot-b2b-sourcing.html</guid>
+<pubDate>Thu, 24 Dec 2026 06:12:11 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>Microsoft Copilot 回答采购问题时，会把买家的提问改写成简短查询发给 Bing，再根据检索到的网页组织答案并标注来源。所以外贸网站要被 Copilot 引用，前提是被 Bing 正常收录，再把参数、认证和产能写成可直接摘录的文字与表格，并用 Bing Webmaster Tools 的 AI Performance 报告跟踪被引用情况。</description>
+</item>
 <item>
 <title>AI 写的外贸内容会被降权吗？质量与合规的边界（2026）</title>
 <link>https://ileadengine.com/news/ai-content-quality.html</link>
