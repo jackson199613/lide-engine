@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 25 Dec 2026 07:03:29 +0800</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:07:08 +0800</lastBuildDate>
+<item>
+<title>AI 爬虫怎么抓取你的网站？日志里看这 5 个信号（2026）</title>
+<link>https://ileadengine.com/news/ai-crawlers-logs.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/ai-crawlers-logs.html</guid>
+<pubDate>Sat, 26 Dec 2026 06:07:08 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>AI 爬虫抓取网站的方式，可以直接在服务器访问日志里看到：按 User-agent 认出 GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等爬虫，再看它们访问了哪些页面、返回了什么状态码、多久来一次。本文给出外贸工厂可照做的日志检查方法、对照表和常见异常排查。</description>
+</item>
 <item>
 <title>南美市场开发：西语/葡语内容与 AI 可见度（2026）</title>
 <link>https://ileadengine.com/news/latin-america-b2b.html</link>
