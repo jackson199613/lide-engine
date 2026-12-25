@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 06:07:08 +0800</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 07:03:49 +0800</lastBuildDate>
+<item>
+<title>家居消费品出口：AI 购物推荐与 B2B 采购两条线（2026）</title>
+<link>https://ileadengine.com/news/home-goods-export.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/home-goods-export.html</guid>
+<pubDate>Sat, 26 Dec 2026 07:03:49 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>家居消费品出口要同时经营两条线：C 端 AI 购物推荐看尺寸、材质、承重、价格与口碑等商品数据，B 端采购寻源看工厂产能、MOQ、认证与测试报告。本文对比两条线的问法与信源，梳理 ASTM F2057-23、TSCA Title VI、欧盟 GPSR 等合规信息写法，并给出 ODM/OEM 工厂的优先级建议。</description>
+</item>
 <item>
 <title>AI 爬虫怎么抓取你的网站？日志里看这 5 个信号（2026）</title>
 <link>https://ileadengine.com/news/ai-crawlers-logs.html</link>
