@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UL 认证信息怎么展示，北美买家与 AI 才能核验（2026） | 立德引擎</title>
+<meta name="description" content="UL 认证要让北美买家和 AI 都能核验，需要把认证类型、文件号、CCN、覆盖型号和国别写成网页文字，并给出 UL Product iQ 查验路径。本文讲清 Listed 与 Recognized 的写法区别、字段清单、结构化数据与宣传红线。">
+<meta name="keywords" content="UL 认证,UL Listed,UL Recognized Component,UL Product iQ,北美市场,认证展示,hasCertification,GEO">
+<link rel="canonical" href="https://ileadengine.com/news/ul-certification-display.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="UL 认证信息怎么展示，北美买家与 AI 才能核验（2026）">
+<meta property="og:description" content="UL 认证要让北美买家和 AI 都能核验，需要把认证类型、文件号、CCN、覆盖型号和国别写成网页文字，并给出 UL Product iQ 查验路径。本文讲清 Listed 与 Recognized 的写法区别、字段清单、结构化数据与宣传红线。">
+<meta property="og:url" content="https://ileadengine.com/news/ul-certification-display.html">
+<meta property="og:site_name" content="立德引擎 Lead Engine">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ileadengine.com/og-cover.jpg">
+<meta property="article:published_time" content="2026-12-27T07:09:00+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UL 认证信息怎么展示，北美买家与 AI 才能核验（2026）">
+<meta name="twitter:description" content="UL 认证要让北美买家和 AI 都能核验，需要把认证类型、文件号、CCN、覆盖型号和国别写成网页文字，并给出 UL Product iQ 查验路径。本文讲清 Listed 与 Recognized 的写法区别、字段清单、结构化数据与宣传红线。">
+<meta name="twitter:image" content="https://ileadengine.com/og-cover.jpg">
+<meta name="theme-color" content="#2B5BFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=46">
+<style>
+.post-meta{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--mono);font-size:.76rem;color:var(--ink-3)}
+.post-tag{background:var(--grad-soft);color:var(--blue);padding:4px 11px;border-radius:999px;font-weight:500;letter-spacing:.06em}
+.post-src{margin-top:28px;padding:18px 20px;background:var(--surface-2);border-radius:var(--radius);border-left:3px solid var(--blue)}
+.post-src strong{font-size:.82rem;font-family:var(--mono);letter-spacing:.08em;color:var(--ink-2);text-transform:uppercase}
+.post-src ul{margin:8px 0 0;padding-left:1.1em}
+.post-src li{font-size:.88rem;margin-bottom:4px}
+.log{list-style:none;margin:0;padding:0;position:relative}
+.log::before{content:'';position:absolute;left:6px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(180deg,var(--blue),var(--violet),transparent)}
+.log li{display:flex;gap:22px;padding:0 0 26px 26px;position:relative;margin:0}
+.log li::before{content:'';position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--grad);border:3px solid var(--bg-soft)}
+.log time{flex:none;width:88px;font-family:var(--mono);font-size:.78rem;color:var(--ink-3);padding-top:5px}
+.log h3{font-size:1rem;margin:0 0 4px}
+.log p{font-size:.9rem;color:var(--ink-3);margin:0}
+@media (max-width:640px){.log li{flex-direction:column;gap:4px}.log time{width:auto}}
+article.section p code,article.section li code{font-family:var(--mono);font-size:.84em;background:var(--surface-2);color:var(--ink-2);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ileadengine.com/news/ul-certification-display.html",
+      "mainEntityOfPage": "https://ileadengine.com/news/ul-certification-display.html",
+      "headline": "UL 认证信息怎么展示，北美买家与 AI 才能核验（2026）",
+      "description": "UL 认证要让北美买家和 AI 都能核验，需要把认证类型、文件号、CCN、覆盖型号和国别写成网页文字，并给出 UL Product iQ 查验路径。本文讲清 Listed 与 Recognized 的写法区别、字段清单、结构化数据与宣传红线。",
+      "keywords": [
+        "UL 认证",
+        "UL Listed",
+        "UL Recognized Component",
+        "UL Product iQ",
+        "北美市场",
+        "认证展示",
+        "hasCertification",
+        "GEO"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-27T07:09:00+08:00",
+      "dateModified": "2026-12-27T07:09:00+08:00",
+      "image": "https://ileadengine.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ileadengine.com/about.html#founder",
+        "name": "蒋军",
+        "url": "https://ileadengine.com/about.html#founder"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "立德引擎",
+        "url": "https://ileadengine.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ileadengine.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://ileadengine.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "动态与行业观察",
+          "item": "https://ileadengine.com/news.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "UL 认证信息怎么展示，北美买家与 AI 才能核验（2026）",
+          "item": "https://ileadengine.com/news/ul-certification-display.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "官网只放 UL 证书图片，AI 能识别吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能指望。图片里的文字不一定被稳定识别和引用，认证类型、文件号、CCN、覆盖型号和国别应同时写成网页文字，并给出 Product iQ 的查验方式。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我们是零部件厂，能写「UL Listed」吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "要看证书原文。装入终端产品的零部件通常获得的是 UL Recognized Component，应如实写「Recognized」，并提醒买家按 Product iQ 中的可接受条件使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "买家怎么查我们的 UL 认证是不是真的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在 UL Solutions 的 Product iQ 中查询即可，可按公司名、型号、CCN 或文件号检索，有免费账户，也可不登录使用简版检索。网页上直接写出文件号，买家查起来最快。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用了 UL 认证的零部件，整机能说有 UL 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。零部件的认证只覆盖零部件本身，整机需要单独取得认证后才能这样宣传。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "老版 UL 标志还要换成新版吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不必急着换。UL 官网说明现有各类 Listing 与 Classification 标志仍然有效；网页上关键是把文件号等信息写成文字。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="立德引擎 动态与研究报告" href="https://ileadengine.com/feed.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <span>立德引擎 · 出海询盘产线：主动线 Email 开发 + 被动线 GEO 获客</span>
+      <div class="topbar-contact">
+        <a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a>
+        <a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="/index.html">
+        <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+        <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/index.html">首页</a></li>
+        <li><a href="/solutions.html">行业方案</a></li>
+        <li><a href="/method.html">方法论</a></li>
+        <li><a href="/pipeline.html">询盘产线</a></li>
+        <li><a href="/pricing.html">服务档位</a></li>
+        <li><a href="/insights.html">资源中心</a></li>
+        <li><a href="/cases.html">客户实证</a></li>
+        <li><a href="/about.html">关于我们</a></li>
+        <li><a href="/contact.html">免费诊断</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn--primary" href="/contact.html">免费 AI 能见度诊断</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+
+<article class="section" id="ul-certification-display" data-kw="82">
+  <div class="container" style="max-width:820px">
+    <div class="reveal">
+      <p class="post-meta" style="margin-bottom:8px"><a href="/news.html">← 返回动态</a></p>
+      <div class="post-meta"><span class="post-tag">实操技巧</span><time datetime="2026-12-27">2026-12-27</time><span class="post-author">作者 <a href="/about.html#founder" rel="author">蒋军</a></span></div>
+      <h1 style="font-size:clamp(1.6rem,3vw,2.2rem)">UL 认证信息怎么展示，北美买家与 AI 才能核验（2026）</h1>
+
+<p>UL 认证信息要让北美买家和 AI 都能核验，关键是把证书从「一个标志图片」变成「一组可查的文字事实」：在网页上写清认证类型（Listed、Recognized Component 还是 Classified）、UL Solutions 文件号（File Number）、类别代码（CCN）、覆盖的具体型号和适用国别（US / CA），并告诉买家去 UL Product iQ 数据库输入文件号自行查验。买家问 ChatGPT 或 Perplexity「有哪些带 UL 认证的中国某某产品供应商」时，模型要能从你的页面读出并核对这些字段，才有可能把你列进候选名单；只挂一个 UL 圆标，既不可核验，也容易让人起疑。</p>
+
+<div class="post-src"><strong>要点速览</strong><ul>
+<li>先分清认证类型：Listed 针对可独立使用的整机产品，Recognized Component 针对要装进最终产品里的零部件，两者不能混写。</li>
+<li>每项认证至少用文字写出：认证类型、文件号、CCN 类别、覆盖型号、国别标识、所依据的标准号。</li>
+<li>UL Solutions 的 Product iQ 提供免费账户，可按公司名、型号、CCN 或文件号查询，不登录也能用简版检索。</li>
+<li>Recognized Component 带有「可接受条件」，零部件页面要提醒买家按条件使用，超出条件可能使认证失效。</li>
+<li>结构化数据可用 schema.org 的 hasCertification 标注在 Product 上，但所有值都必须在页面可见文字中出现。</li>
+</ul></div>
+
+<h2>为什么北美买家看到 UL 标志还要再查一遍？</h2>
+<p>对出口北美的电气、电子、照明、储能、电线电缆等产品来说，UL 往往是买家筛选供应商的第一道门槛。但采购工程师都知道一个事实：标志可以被印上去，证书信息却只能在认证机构的数据库里查到。所以买家看到「UL certified」时，通常的动作是记下文件号去数据库核对，看公司名、型号和类别是否对得上。</p>
+<p>AI 的逻辑与此类似。大模型回答采购问题时，更倾向于复述能被多个来源印证的具体事实。一句笼统的「Our products are UL approved」没有文件号、没有型号范围，模型无法判断真假，自然很难把它当作推荐理由。反过来，如果你的页面写着「LED driver models XX-100 to XX-150, UL Recognized Component, File E000000（示例）」，并且这组信息能在 UL Product iQ 里查到，买家和 AI 拿到的就是一条可核验的证据。这正是我们在 <a href="/news/iso-certification-display.html">ISO 认证展示方法</a>里讲过的思路，放到 UL 上要多处理几个北美特有的字段。</p>
+
+<h2>Listed、Recognized、Classified 有什么区别，网页上该怎么写？</h2>
+<p>这是工厂官网最常见的错误来源。UL Solutions 的说明中，Recognized Component 认证针对的是要装进更大的、已获认证（Listed）终端产品里的零部件和子组件，并不是对完整独立产品的认证；它的标志是反写的 R 和 U，不带圆圈，与 UL Listed 标志不同。UL 也说明，「Certified」是一个总称，涵盖 Listed 和 Classified。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>认证类型</th><th>适用对象</th><th>网页推荐写法</th><th>常见错误</th></tr></thead>
+<tbody>
+<tr><td>UL Listed</td><td>可独立使用的完整产品</td><td>「Model XX-200 is UL Listed, File E000000（示例）」</td><td>把未列名的型号一并写成 Listed</td></tr>
+<tr><td>UL Recognized Component</td><td>装入终端产品的零部件、子组件</td><td>「UL Recognized Component（ RU ），File E000000」，并说明用于 OEM 集成</td><td>写成「UL Listed」，或在面向消费者的页面暗示可单独使用</td></tr>
+<tr><td>UL Classified</td><td>按特定性能、特定风险或特定用途评估的产品</td><td>写明评估的具体性质或用途，与证书原文一致</td><td>省略评估范围，写成泛泛的「UL certified」</td></tr>
+<tr><td>其他 NRTL 认证</td><td>同属北美认可测试机构体系的认证</td><td>如实写出机构名称与标准号，不借用 UL 名义</td><td>把其他机构的证书描述成 UL 认证</td></tr>
+</tbody></table></div>
+<p>零部件厂尤其要注意：如果你做的是连接器、电源模块、线材、塑料粒子这类会被装进别人整机里的产品，大概率持有的是 Recognized Component。页面上如实写「Recognized」，比硬写「Listed」更能取得工程师的信任。</p>
+
+<h2>每项 UL 认证要在网页上写清哪些字段？</h2>
+<p>建议在「质量与认证」页给每份 UL 文件单独一个小节，用表格或定义列表写出下面这些信息（以下为演示写法，请按你的证书与 Product iQ 记录逐字替换）：</p>
+<div class="table-wrap"><table>
+<thead><tr><th>字段</th><th>示例写法</th><th>为什么重要</th></tr></thead>
+<tbody>
+<tr><td>认证类型</td><td>UL Listed / UL Recognized Component</td><td>决定产品能否单独使用，工程师首先看这个</td></tr>
+<tr><td>文件号</td><td>File E000000（示例）</td><td>买家在 Product iQ 中查验的主要入口</td></tr>
+<tr><td>类别代码（CCN）</td><td>与 Product iQ 记录中的类别代码一致</td><td>说明产品属于哪一类别，避免类别张冠李戴</td></tr>
+<tr><td>覆盖型号</td><td>逐一列出，或写清型号命名规则</td><td>认证只覆盖记录中列出的型号</td></tr>
+<tr><td>国别标识</td><td>US、CA，或两者兼有</td><td>同一产品可能只认证了美国或只认证了加拿大</td></tr>
+<tr><td>依据标准</td><td>所依据的 UL 标准号及名称</td><td>采购规格书常按标准号写要求</td></tr>
+<tr><td>持证主体与工厂</td><td>与 Product iQ 中的公司名完全一致</td><td>公司英文名不一致，AI 和买家都会对不上</td></tr>
+<tr><td>查验方式</td><td>在 UL Product iQ 输入文件号查询</td><td>主动给出核验路径，是最直接的信任信号</td></tr>
+</tbody></table></div>
+<p>其中「持证主体」最容易被忽视。很多工厂的英文名在官网、阿里国际站、证书上有好几种写法，AI 在交叉验证时就可能把它们当成不同公司。把官网的公司英文名统一成证书上的写法，是成本最低、收益最直接的一步。</p>
+
+<h2>UL 新版认证标志带来了哪些可读信息？</h2>
+<p>据 UL 官网的问答，UL 自 2013 年起推出增强版认证标志（Enhanced Mark），由圆圈内的 UL 字样和「CERTIFIED」组成，可附带属性模块（如安全、能效、性能等）、国别代码，以及唯一标识或文件号；智能版（Smart Mark）还可以带一个二维码，扫码可查看认证信息。UL 同时说明，现有各类 Listing 与 Classification 标志仍然有效。</p>
+<p>对网页展示来说，这意味着两件事：第一，标志图片可以放，但图上的文件号、国别代码、属性必须同时以 HTML 文字出现在旁边，图片 alt 文本也写清「UL Listed mark, File E000000, US/CA」之类的描述；第二，UL 官网说明，标志上的标识符或文件号可以在 Product iQ 的关键词搜索框中输入核验，所以网页上直接写出这串字符，就等于把核验入口交给了买家。</p>
+
+<h2>结构化数据怎么写，才能让 AI 把认证和型号对应起来？</h2>
+<p>UL 是产品层面的认证，所以与 ISO 体系认证挂在公司实体上不同，它更适合标注在具体的 Product 节点上。schema.org 的 hasCertification 属性可用于 Product，取值为 Certification 类型：</p>
+<pre><code>{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "XX-200 LED Driver",
+  "model": "XX-200",
+  "hasCertification": {
+    "@type": "Certification",
+    "name": "UL Recognized Component",
+    "certificationIdentification": "E000000",
+    "issuedBy": { "@type": "Organization", "name": "UL Solutions" },
+    "certificationStatus": "https://schema.org/CertificationActive"
+  }
+}</code></pre>
+<p>三个注意点：结构化数据里的每个值都要能在页面可见文字中找到；型号要与认证记录完全一致，不要为了覆盖面把相似型号也写进去；标记本身不保证任何搜索展示或 AI 推荐，它的作用是减少机器「猜」。参数页的完整写法可参考 <a href="/news/product-schema-industrial.html">Product 结构化数据示例</a>。</p>
+
+<h2>宣传 UL 认证有哪些红线？</h2>
+<ul>
+<li><strong>型号不越界：</strong>只写认证记录中列出的型号；新开发的型号在完成认证前，不要沿用老型号的标志或文件号。</li>
+<li><strong>零部件不冒充整机：</strong>Recognized Component 带有「可接受条件」。UL 说明，超出这些条件使用零部件可能使认证失效，零部件页面应提醒买家查看 Product iQ 中的具体条件。</li>
+<li><strong>不借名：</strong>代理商、上游供应商的 UL 证书不能写成你自己的；用了已认证的零部件，也不等于整机获得了认证。</li>
+<li><strong>状态要同步：</strong>证书变更、撤销或型号停产后，网页上的说法和标志要及时更新。</li>
+</ul>
+<p>写清这些边界看起来是「自曝其短」，实际上是北美买家最看重的专业表现。对于面向美国市场的整体内容布局，可以参考 <a href="/news/us-b2b-sourcing.html">美国 B2B 买家如何找供应商</a>。</p>
+
+<h2>怎么让站外信息与官网的 UL 口径一致？</h2>
+<p>AI 更信任多个独立来源一致的事实。Product iQ 本身就是最权威的站外来源，你要做的是让其他渠道与它对得上：B2B 平台店铺、LinkedIn 公司页、行业目录里的认证描述，统一使用同样的公司英文名、文件号和型号范围；产品规格书 PDF 也同步放出同样的字段，并在 HTML 页面中保留一份文字版本。持有其他 NRTL 认证（例如 Intertek 的 ETL、CSA）的，同样按机构名称、标准号、文件号如实列出，不要混在 UL 一栏里。</p>
+<p>如果不确定 ChatGPT、Perplexity 等模型目前能否正确说出你的 UL 认证情况，可以 <a href="/contact.html">申请一次免费的 AI 能见度诊断</a>，我们会用北美买家的真实问法实测，并在报告中列出认证信息缺失或不一致的具体位置。</p>
+
+<h2>常见问题</h2>
+<p><strong>问：官网只放 UL 证书图片，AI 能识别吗？</strong><br>
+答：不能指望。图片里的文字不一定被稳定识别和引用，认证类型、文件号、CCN、覆盖型号和国别应同时写成网页文字，并给出 Product iQ 的查验方式。</p>
+<p><strong>问：我们是零部件厂，能写「UL Listed」吗？</strong><br>
+答：要看证书原文。装入终端产品的零部件通常获得的是 UL Recognized Component，应如实写「Recognized」，并提醒买家按 Product iQ 中的可接受条件使用。</p>
+<p><strong>问：买家怎么查我们的 UL 认证是不是真的？</strong><br>
+答：在 UL Solutions 的 Product iQ 中查询即可，可按公司名、型号、CCN 或文件号检索，有免费账户，也可不登录使用简版检索。网页上直接写出文件号，买家查起来最快。</p>
+<p><strong>问：用了 UL 认证的零部件，整机能说有 UL 吗？</strong><br>
+答：不能。零部件的认证只覆盖零部件本身，整机需要单独取得认证后才能这样宣传。</p>
+<p><strong>问：老版 UL 标志还要换成新版吗？</strong><br>
+答：不必急着换。UL 官网说明现有各类 Listing 与 Classification 标志仍然有效；网页上关键是把文件号等信息写成文字。</p>
+<div class="post-src"><strong>参考来源</strong><ul><li><a href="https://www.ul.com/thecodeauthority/knowledge/ul-component-recognition-classification" target="_blank" rel="noopener">UL Solutions: Component Recognition and Classification</a></li><li><a href="https://www.ul.com/thecodeauthority/knowledge/faq-enhanced-and-smart-ul-certification-mark" target="_blank" rel="noopener">UL Solutions: FAQ on the Enhanced and Smart UL Certification Mark</a></li><li><a href="https://productiq.ulprospector.com" target="_blank" rel="noopener">UL Solutions: Product iQ</a></li><li><a href="https://www.osha.gov/nationally-recognized-testing-laboratory-program/nrtl-list" target="_blank" rel="noopener">OSHA: Nationally Recognized Testing Laboratory (NRTL) list</a></li><li><a href="https://schema.org/hasCertification" target="_blank" rel="noopener">schema.org: hasCertification</a></li></ul></div>
+    </div>
+  </div>
+</article>
+<aside class="inline-cta reveal">
+  <div class="inline-cta-txt"><strong>先看看 AI 现在怎么回答你的品类</strong><p>用海外买家的真实问法实测你的品牌与品类，3 个工作日交付带截图的《AI 能见度诊断报告》，免费。</p></div>
+  <div class="btn-row"><a class="btn btn--primary" href="/contact.html">免费领取诊断报告</a><a class="btn btn--ghost" href="/news.html">更多动态 →</a></div>
+</aside>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/index.html">
+          <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+          <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+        </a>
+        <p style="margin-top:14px;max-width:34ch">为中国出海工厂搭建询盘产线：一条主动线用 Email 找到他，一条被动线用 GEO 让他找到你。覆盖全行业，尤擅技术型与参数密集型产品。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/method.html">GEO 方法论</a></li>
+          <li><a href="/pipeline.html">出海询盘产线</a></li>
+          <li><a href="/pricing.html">服务档位与报价</a></li>
+          <li><a href="/solutions.html">行业方案</a></li>
+          <li><a href="/contact.html">AI 能见度诊断</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>公司</h4>
+        <ul>
+          <li><a href="/about.html">关于立德引擎</a></li>
+          <li><a href="/insights.html">资源中心</a></li>
+          <li><a href="/cases.html">客户实证</a></li>
+          <li><a href="/downloads.html">资料下载</a></li>
+          <li><a href="/checklist.html">GEO 自查工具</a></li>
+          <li><a href="/faq.html">技术问答</a></li>
+          <li><a href="/how-to.html">操作指南</a></li>
+          <li><a href="/quality.html">交付质量控制</a></li>
+          <li><a href="/privacy.html">隐私政策与合规</a></li>
+          <li><a href="/search.html">站内搜索</a></li>
+          <li><a href="/playbook.html">内容运营手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a></li>
+          <li><a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a></li>
+          <li>工作时间：周一至周五 9:00–18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> 立德引擎 Lead Engine 是立德引擎（龙岩市新罗区）科技有限责任公司旗下品牌，创始人蒋军· 统一社会信用代码 91350802MAKK5JW986 · 福建省龙岩市新罗区西陂街道商务板块青年创业大厦 2106</span>
+      <span><a href="/about.html#credentials">营业执照与企业资质</a> · 本站结构化数据与内容策略即为我们交付能力的样板间。</span>
+    </div>
+  </div>
+</footer>
+<!-- 常驻咨询条 -->
+<aside class="rail" aria-label="快捷联系">
+  <div class="rail-item">
+    <a href="tel:+8618950174503">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+      电话咨询
+    </a>
+    <div class="rail-pop"><strong>+86 189 5017 4503</strong><br>+1 619-609-3350</div>
+  </div>
+<div class="rail-item">
+    <button type="button" id="open-chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.9 8.9 0 01-4-.9L3 21l1.9-4.9A8.4 8.4 0 013 11.5a8.4 8.4 0 019-8.4 8.4 8.4 0 019 8.4z"/></svg>
+      在线咨询
+    </button>
+    <div class="rail-pop">留下联系方式，1 个工作日内回复</div>
+  </div>
+  <div class="rail-item">
+    <a href="mailto:sales@ileadengine.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+      邮件咨询
+    </a>
+    <div class="rail-pop">sales@ileadengine.com</div>
+  </div>
+  <div class="rail-item">
+    <a href="/contact.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg>
+      免费诊断
+    </a>
+    <div class="rail-pop">3 个工作日交付《AI 能见度诊断报告》</div>
+  </div>
+  <div class="rail-item">
+    <button type="button" id="to-top" aria-label="回到顶部">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      顶部
+    </button>
+  </div>
+</aside>
+
+<script src="/main.js?v=54"></script>
+</body>
+</html>

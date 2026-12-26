@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 06:07:26 +0800</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 07:09:00 +0800</lastBuildDate>
+<item>
+<title>UL 认证信息怎么展示，北美买家与 AI 才能核验（2026）</title>
+<link>https://ileadengine.com/news/ul-certification-display.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/ul-certification-display.html</guid>
+<pubDate>Sun, 27 Dec 2026 07:09:00 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>UL 认证要让北美买家和 AI 都能核验，需要把认证类型、文件号、CCN、覆盖型号和国别写成网页文字，并给出 UL Product iQ 查验路径。本文讲清 Listed 与 Recognized 的写法区别、字段清单、结构化数据与宣传红线。</description>
+</item>
 <item>
 <title>B2B 客户案例怎么写才可信？匿名案例的 6 段写法（2026）</title>
 <link>https://ileadengine.com/news/b2b-case-study-writing.html</link>
