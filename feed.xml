@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 07:09:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 06:11:50 +0800</lastBuildDate>
+<item>
+<title>企业实体一致性：Wikidata、地图与工商信息对齐（2026）</title>
+<link>https://ileadengine.com/news/entity-consistency-wikidata.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/entity-consistency-wikidata.html</guid>
+<pubDate>Mon, 28 Dec 2026 06:11:50 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>企业实体一致性，是让官网、工商登记、Wikidata、地图商家资料和 B2B 平台对同一家公司给出相同的名称、地址、成立日期和官方网址。AI 拼凑供应商画像时依赖这些字段互相印证，口径越统一越不容易认错。本文给出对齐顺序、字段对照表与常见坑。</description>
+</item>
 <item>
 <title>UL 认证信息怎么展示，北美买家与 AI 才能核验（2026）</title>
 <link>https://ileadengine.com/news/ul-certification-display.html</link>
