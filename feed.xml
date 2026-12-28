@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 28 Dec 2026 07:04:11 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 06:07:12 +0800</lastBuildDate>
+<item>
+<title>品牌词搜索量为什么是 GEO 的领先指标（2026）</title>
+<link>https://ileadengine.com/news/branded-search-geo.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/branded-search-geo.html</guid>
+<pubDate>Tue, 29 Dec 2026 06:07:12 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>品牌词搜索量是 GEO 的领先指标：买家在 AI 答案里看到陌生工厂名后会去搜索核实，品牌词搜索因此早于询盘变化。本文解读 Ahrefs 7.5 万品牌相关性数据，并给出出口工厂用 Search Console 免费追踪与解读品牌词的方法。</description>
+</item>
 <item>
 <title>GA4 怎么识别 ChatGPT 与 Perplexity 流量</title>
 <link>https://ileadengine.com/news/ga4-ai-referral-traffic.html</link>
