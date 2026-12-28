@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 29 Dec 2026 06:07:12 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:08:43 +0800</lastBuildDate>
+<item>
+<title>外贸博客怎么写？一篇能被 AI 引用的文章结构（2026）</title>
+<link>https://ileadengine.com/news/b2b-blog-writing.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/b2b-blog-writing.html</guid>
+<pubDate>Tue, 29 Dec 2026 07:08:43 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>外贸博客要被 AI 引用，关键在结构：首段直接回答买家问题，H2 小节首句即答案，参数放进 HTML 表格，写明来源，文末配 FAQ。本文给出出口工厂可直接套用的文章骨架、选题方法、可摘取写法与效果衡量方式。</description>
+</item>
 <item>
 <title>品牌词搜索量为什么是 GEO 的领先指标（2026）</title>
 <link>https://ileadengine.com/news/branded-search-geo.html</link>
