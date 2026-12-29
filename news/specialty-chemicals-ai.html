@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>特种化学品 AI 推荐：CAS 号、牌号与应用数据怎么组织 | 立德引擎</title>
+<meta name="description" content="特种化学品要被 AI 推荐，关键是把 CAS 号、牌号和应用数据分层组织：CAS 号说明是什么物质，牌号说明是哪款产品，应用数据说明在什么体系里怎么用。本文给出页面结构、字段清单、复配产品写法与结构化数据建议。">
+<meta name="keywords" content="特种化学品 AI 推荐,CAS 号,化工牌号,特种化学品出口,TDS 在线化,SDS,GEO,化工网站优化">
+<link rel="canonical" href="https://ileadengine.com/news/specialty-chemicals-ai.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="特种化学品 AI 推荐：CAS 号、牌号与应用数据怎么组织">
+<meta property="og:description" content="特种化学品要被 AI 推荐，关键是把 CAS 号、牌号和应用数据分层组织：CAS 号说明是什么物质，牌号说明是哪款产品，应用数据说明在什么体系里怎么用。本文给出页面结构、字段清单、复配产品写法与结构化数据建议。">
+<meta property="og:url" content="https://ileadengine.com/news/specialty-chemicals-ai.html">
+<meta property="og:site_name" content="立德引擎 Lead Engine">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ileadengine.com/og-cover.jpg">
+<meta property="article:published_time" content="2026-12-30T06:12:03+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="特种化学品 AI 推荐：CAS 号、牌号与应用数据怎么组织">
+<meta name="twitter:description" content="特种化学品要被 AI 推荐，关键是把 CAS 号、牌号和应用数据分层组织：CAS 号说明是什么物质，牌号说明是哪款产品，应用数据说明在什么体系里怎么用。本文给出页面结构、字段清单、复配产品写法与结构化数据建议。">
+<meta name="twitter:image" content="https://ileadengine.com/og-cover.jpg">
+<meta name="theme-color" content="#2B5BFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=46">
+<style>
+.post-meta{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--mono);font-size:.76rem;color:var(--ink-3)}
+.post-tag{background:var(--grad-soft);color:var(--blue);padding:4px 11px;border-radius:999px;font-weight:500;letter-spacing:.06em}
+.post-src{margin-top:28px;padding:18px 20px;background:var(--surface-2);border-radius:var(--radius);border-left:3px solid var(--blue)}
+.post-src strong{font-size:.82rem;font-family:var(--mono);letter-spacing:.08em;color:var(--ink-2);text-transform:uppercase}
+.post-src ul{margin:8px 0 0;padding-left:1.1em}
+.post-src li{font-size:.88rem;margin-bottom:4px}
+.log{list-style:none;margin:0;padding:0;position:relative}
+.log::before{content:'';position:absolute;left:6px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(180deg,var(--blue),var(--violet),transparent)}
+.log li{display:flex;gap:22px;padding:0 0 26px 26px;position:relative;margin:0}
+.log li::before{content:'';position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--grad);border:3px solid var(--bg-soft)}
+.log time{flex:none;width:88px;font-family:var(--mono);font-size:.78rem;color:var(--ink-3);padding-top:5px}
+.log h3{font-size:1rem;margin:0 0 4px}
+.log p{font-size:.9rem;color:var(--ink-3);margin:0}
+@media (max-width:640px){.log li{flex-direction:column;gap:4px}.log time{width:auto}}
+article.section p code,article.section li code{font-family:var(--mono);font-size:.84em;background:var(--surface-2);color:var(--ink-2);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ileadengine.com/news/specialty-chemicals-ai.html",
+      "mainEntityOfPage": "https://ileadengine.com/news/specialty-chemicals-ai.html",
+      "headline": "特种化学品 AI 推荐：CAS 号、牌号与应用数据怎么组织",
+      "description": "特种化学品要被 AI 推荐，关键是把 CAS 号、牌号和应用数据分层组织：CAS 号说明是什么物质，牌号说明是哪款产品，应用数据说明在什么体系里怎么用。本文给出页面结构、字段清单、复配产品写法与结构化数据建议。",
+      "keywords": [
+        "特种化学品 AI 推荐",
+        "CAS 号",
+        "化工牌号",
+        "特种化学品出口",
+        "TDS 在线化",
+        "SDS",
+        "GEO",
+        "化工网站优化"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-30T06:12:03+08:00",
+      "dateModified": "2026-12-30T06:12:03+08:00",
+      "image": "https://ileadengine.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ileadengine.com/about.html#founder",
+        "name": "蒋军",
+        "url": "https://ileadengine.com/about.html#founder"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "立德引擎",
+        "url": "https://ileadengine.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ileadengine.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://ileadengine.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "动态与行业观察",
+          "item": "https://ileadengine.com/news.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "特种化学品 AI 推荐：CAS 号、牌号与应用数据怎么组织",
+          "item": "https://ileadengine.com/news/specialty-chemicals-ai.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "官网上公开 CAS 号会不会泄露配方？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "单一物质公开 CAS 号通常不会泄露配方，因为它只说明是什么物质；真正需要保护的是复配比例与工艺。复配产品可以只公开主要组分类别，保密部分不写。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我们的产品是复配物，没有 CAS 号，还能被 AI 推荐吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。复配物应写清产品类型、有效成分含量、适用体系和应用数据，并说明主要组分见 SDS 第 3 部分；AI 可以按应用场景和参数把你匹配进去。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "同一个 CAS 号下有十几个牌号，每个都要单独做页面吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议主力牌号单独做页面，其余牌号至少在物质汇总页的对比表里列出区分字段。先挑出货量最大、对标关系最明确的 3–5 个牌号做深。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "页面参数和 TDS PDF 不一致怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "以最新检测结果为准，统一修改网页、TDS 和 SDS 第 9 部分，并在页面注明更新日期。多处数字不一致会降低买家和 AI 对你资料的信任。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "做完多久能看到 AI 推荐效果？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有固定时间，也没有人能保证一定被推荐。按立德引擎的服务口径，结构化改造上线后 2–6 周可观察到参数复述准确度改善，提及率的明显变化通常出现在第 2–4 个月。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="立德引擎 动态与研究报告" href="https://ileadengine.com/feed.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <span>立德引擎 · 出海询盘产线：主动线 Email 开发 + 被动线 GEO 获客</span>
+      <div class="topbar-contact">
+        <a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a>
+        <a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="/index.html">
+        <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+        <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/index.html">首页</a></li>
+        <li><a href="/solutions.html">行业方案</a></li>
+        <li><a href="/method.html">方法论</a></li>
+        <li><a href="/pipeline.html">询盘产线</a></li>
+        <li><a href="/pricing.html">服务档位</a></li>
+        <li><a href="/insights.html">资源中心</a></li>
+        <li><a href="/cases.html">客户实证</a></li>
+        <li><a href="/about.html">关于我们</a></li>
+        <li><a href="/contact.html">免费诊断</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn--primary" href="/contact.html">免费 AI 能见度诊断</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+
+<article class="section" id="specialty-chemicals-ai" data-kw="87">
+  <div class="container" style="max-width:820px">
+    <div class="reveal">
+      <p class="post-meta" style="margin-bottom:8px"><a href="/news.html">← 返回动态</a></p>
+      <div class="post-meta"><span class="post-tag">行业方案</span><time datetime="2026-12-30">2026-12-30</time><span class="post-author">作者 <a href="/about.html#founder" rel="author">蒋军</a></span></div>
+      <h1 style="font-size:clamp(1.6rem,3vw,2.2rem)">特种化学品 AI 推荐：CAS 号、牌号与应用数据怎么组织</h1>
+<p>做好特种化学品 AI 推荐，核心是把三类信息组织成机器能对上号的结构：CAS 号说明「这是什么物质」，牌号说明「这是你家的哪一款产品」，应用数据说明「它在什么体系里、加多少、效果如何」。海外配方师和采购向 ChatGPT、Perplexity、Claude、Gemini 提问时，往往带着一个 CAS 号、一个大牌型号或一个具体工况；你的官网如果只有产品名和一份扫描版 PDF，AI 就无法把问题和你的牌号连起来，自然不会点名你。</p>
+
+<div class="post-src"><strong>要点速览</strong><ul>
+<li>CAS 号、牌号、应用数据是三层不同的信息：CAS 号对应物质，牌号对应产品规格，应用数据对应使用场景，不能混写在一段文字里。</li>
+<li>同一个 CAS 号下可能有多个牌号，差别在纯度、粒径、含量、载体等规格；页面要把「一个物质、多个牌号」的关系写清楚。</li>
+<li>复配产品通常没有单一 CAS 号，应按 SDS 第 3 部分的口径披露主要组分，不要硬套一个号码。</li>
+<li>每个牌号一个独立 HTML 页面，参数表注明测试方法，TDS、SDS、COA 作为下载件补充。</li>
+<li>效果用固定问题按月复测提及率和参数复述准确度，没有人能保证 AI 一定推荐你。</li>
+</ul></div>
+
+<h2>海外买家问 AI 找特种化学品时，会带上哪些信息？</h2>
+<p>特种化学品的采购问题很少是「推荐一家中国化工厂」这么宽泛。常见的问法有三类：第一类以物质为入口，比如报出一个 CAS 号，问有哪些供应商能提供某纯度等级；第二类以型号为入口，比如在用某国际品牌的某个牌号，想找参数接近的替代品；第三类以应用为入口，比如某种胶种、树脂或配方体系里，要达到某个性能该选什么助剂、加多少。</p>
+<p>三类问题对应三种信息，任何一层缺失，AI 都很难把你放进候选名单。立德引擎在<a href="/news/equivalent-model-strategy.html">Equivalent 策略</a>一文里讲过型号入口的做法，本文重点讲如何把三层信息在官网上组织成一套互相关联的数据。</p>
+
+<h2>CAS 号、牌号和应用数据，分别解决什么问题？</h2>
+<p>CAS 登记号由美国化学文摘社（CAS）分配，按 CAS 官方说明，它最多 10 位数字，用连字符分成三段，最后一位是校验位；一个 CAS 号只指向一种物质，无论这种物质有多少种名称。正因为如此，CAS 号是 AI 判断「两份资料说的是不是同一种东西」最可靠的锚点：中文俗名、英文商品名、IUPAC 名称各不相同时，CAS 号能把它们对齐。</p>
+<p>但 CAS 号只解决「是什么物质」，不解决「是哪一款产品」。同一个 CAS 号下，不同工厂、甚至同一工厂会有多个牌号，区别在纯度、含量、粒径、形态、包覆处理或载体。买家最终下单的是牌号，比较的是牌号之间的规格差异。应用数据则回答第三个问题：这个牌号在什么体系里用过、推荐添加量多少、测得什么结果。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>信息层</th><th>回答的问题</th><th>建议包含的字段</th><th>常见错误写法</th></tr></thead>
+<tbody>
+<tr><td>物质层</td><td>这是什么化学品？</td><td>CAS 号、EC 号（如有）、化学名 / IUPAC 名、分子式、分子量、常用别名</td><td>只写中文俗名或自造的商品名，不写 CAS 号</td></tr>
+<tr><td>牌号层</td><td>这是哪一款产品？</td><td>牌号、外观 / 形态、纯度或有效含量、粒径或细度、熔点 / 初熔点、水分、灰分、包装规格</td><td>多个牌号共用一个页面，参数混在一张表里</td></tr>
+<tr><td>应用层</td><td>它适合怎么用？</td><td>适用体系、推荐添加量、测试配方说明、测得的性能结果、注意事项</td><td>只写「性能优异」「用途广泛」等无法验证的形容词</td></tr>
+<tr><td>文件层</td><td>能拿到什么证明？</td><td>TDS、SDS 语种版本、COA 样例、注册与合规文件的状态说明</td><td>只放扫描图片，或写「资料齐全，欢迎索取」</td></tr>
+</tbody></table></div>
+
+<h2>同一个 CAS 号有多个牌号时，页面怎么组织？</h2>
+<p>推荐的结构是「物质汇总页 + 牌号详情页」两级。物质汇总页以 CAS 号和化学名为标题，简要说明这种物质的用途范围，然后用一张对比表列出你家该物质下的全部牌号，每行写清最关键的两三个区分字段，例如有效含量、粒径和形态，并链接到各自的详情页。</p>
+<p>牌号详情页是 AI 最常引用的那一页。页面标题建议写成「牌号 + 化学名 + 核心规格」，首段一句话说清：这个牌号是什么物质、CAS 号多少、和同系列其他牌号的主要差别是什么、主要用在哪里。然后是参数表，每个数值后面注明测试方法和单位，例如按哪个 ASTM、ISO 或 GB 方法测得。只有数值、没有方法，配方师没法和自己实验室的数据比较，AI 复述时也更容易出错。把 PDF 参数搬到网页的具体步骤，可以参考本站的<a href="/news/tds-to-html.html">TDS 在线化：把 PDF 搬进 HTML</a>。</p>
+<p>牌号命名也要一致。同一个牌号在官网、B2B 平台、展会资料、LinkedIn 上的写法应完全相同，包括大小写、空格和连字符。AI 依赖多源交叉印证，「XY-200」「XY200」「XY 200」在它看来可能是三个不同的东西。</p>
+
+<h2>复配产品没有单一 CAS 号，该怎么写？</h2>
+<p>很多特种化学品是复配物：分散剂溶液、母粒、预分散体、复合稳定剂等。复配物一般没有单一 CAS 号，硬给它配一个号码反而会误导买家和 AI。更稳妥的做法是参照 SDS 的口径：按全球统一的 SDS 格式，第 3 部分是成分 / 组分信息，危害组分的 CAS 号和含量范围会在这里披露。官网页面可以写明「本品为复配物，主要组分见 SDS 第 3 部分」，并在页面上列出你愿意公开的组分类别与 CAS 号，配方保密部分不写。</p>
+<p>此外要把产品类型写清楚：是溶液、乳液、粉体还是母粒，有效成分含量多少，载体或溶剂是什么。这些信息既是买家的筛选条件，也是 AI 判断「这个产品能不能回答用户问题」的依据。</p>
+
+<h2>应用数据写到什么程度，AI 才愿意引用？</h2>
+<p>AI 更倾向于引用具体、可核对的表述。一条有用的应用数据至少包含四个要素：测试体系（如某类胶种、树脂或涂料基料）、添加量（按什么基准计算）、测试方法、测得结果。例如「在某类体系中按某基准添加若干份，按某标准测得某指标」，而不是「显著提升耐热性」。如果数据来自自家实验室，就写明是自测结果，并说明该结果只代表该测试条件。</p>
+<p>推荐按「应用 × 体系 × 推荐牌号」做一张选型表，放在物质汇总页或单独的应用页上。买家以应用为入口提问时，AI 能从这张表直接找到对应牌号；这也是立德引擎在<a href="/solutions.html">行业方案</a>里给化工客户的常用交付物之一。</p>
+
+<h2>SDS、COA 和合规信息怎么配合页面使用？</h2>
+<p>文件层的作用是给页面上的数字提供证明。几个实用原则：</p>
+<ul>
+<li><strong>SDS：</strong>按美国 OSHA 危害沟通标准的说明，SDS 统一为 16 个部分，第 9 部分是理化特性。页面上的理化参数应与 SDS 第 9 部分一致，避免两处数字打架。可提供哪些语种版本也要写明。</li>
+<li><strong>COA：</strong>可以放一份去掉批号敏感信息的 COA 样例，展示你的出厂检验项目和指标范围，具体做法见<a href="/news/coa-online-display.html">COA 怎么在线展示</a>。</li>
+<li><strong>注册状态：</strong>出口欧盟时，欧盟 REACH 要求在欧盟境内每年制造或进口 1 吨及以上的物质进行注册。页面只写事实状态，例如已由谁完成注册、可提供哪些文件，不替买家下合规结论。</li>
+</ul>
+
+<h2>结构化数据该怎么加？</h2>
+<p>牌号详情页建议加 Product 结构化数据，把牌号作为产品名，用 additionalProperty 写入 CAS 号、纯度、粒径等关键参数，并在 FAQ 区加 FAQPage。schema.org 还提供了 ChemicalSubstance 和 MolecularEntity 两个类型，后者包含 molecularFormula、molecularWeight、iupacName、inChIKey、smiles 等属性。这两个类型目前在 schema.org 中仍属于新增区域，采用度不高，各家 AI 是否使用也没有公开说明，可以作为补充标注，但不能替代页面正文里清楚可读的参数表。</p>
+<p>如果想先知道你的牌号在 AI 答案里处于什么位置，可以申请一次免费的 <a href="/contact.html">AI 能见度诊断</a>：我们用海外买家的真实提问语言，包括 CAS 号、对标型号和应用场景三类问法，在 ChatGPT、Perplexity、Claude、Gemini 中实测你的品牌，交付带截图的诊断报告，再判断该先补哪一层信息。</p>
+<h2>常见问题</h2>
+<p><strong>问：官网上公开 CAS 号会不会泄露配方？</strong><br>
+答：单一物质公开 CAS 号通常不会泄露配方，因为它只说明是什么物质；真正需要保护的是复配比例与工艺。复配产品可以只公开主要组分类别，保密部分不写。</p>
+<p><strong>问：我们的产品是复配物，没有 CAS 号，还能被 AI 推荐吗？</strong><br>
+答：可以。复配物应写清产品类型、有效成分含量、适用体系和应用数据，并说明主要组分见 SDS 第 3 部分；AI 可以按应用场景和参数把你匹配进去。</p>
+<p><strong>问：同一个 CAS 号下有十几个牌号，每个都要单独做页面吗？</strong><br>
+答：建议主力牌号单独做页面，其余牌号至少在物质汇总页的对比表里列出区分字段。先挑出货量最大、对标关系最明确的 3–5 个牌号做深。</p>
+<p><strong>问：页面参数和 TDS PDF 不一致怎么办？</strong><br>
+答：以最新检测结果为准，统一修改网页、TDS 和 SDS 第 9 部分，并在页面注明更新日期。多处数字不一致会降低买家和 AI 对你资料的信任。</p>
+<p><strong>问：做完多久能看到 AI 推荐效果？</strong><br>
+答：没有固定时间，也没有人能保证一定被推荐。按立德引擎的服务口径，结构化改造上线后 2–6 周可观察到参数复述准确度改善，提及率的明显变化通常出现在第 2–4 个月。</p>
+<div class="post-src"><strong>参考来源</strong><ul><li><a href="https://www.cas.org/training/documentation/chemical-substances/checkdig" target="_blank" rel="noopener">CAS：Check digit verification of CAS Registry Numbers</a></li><li><a href="https://www.cas.org/cas-data/cas-registry" target="_blank" rel="noopener">CAS：CAS REGISTRY</a></li><li><a href="https://www.osha.gov/Publications/HazComm_QuickCard_SafetyData.html" target="_blank" rel="noopener">OSHA：Hazard Communication Standard Safety Data Sheets QuickCard</a></li><li><a href="https://europa.eu/youreurope/business/product-requirements/chemicals/registering-chemicals-reach" target="_blank" rel="noopener">Your Europe：Registering chemicals (REACH)</a></li><li><a href="https://schema.org/ChemicalSubstance" target="_blank" rel="noopener">schema.org：ChemicalSubstance</a></li><li><a href="https://schema.org/MolecularEntity" target="_blank" rel="noopener">schema.org：MolecularEntity</a></li></ul></div>
+    </div>
+  </div>
+</article>
+<aside class="inline-cta reveal">
+  <div class="inline-cta-txt"><strong>先看看 AI 现在怎么回答你的品类</strong><p>用海外买家的真实问法实测你的品牌与品类，3 个工作日交付带截图的《AI 能见度诊断报告》，免费。</p></div>
+  <div class="btn-row"><a class="btn btn--primary" href="/contact.html">免费领取诊断报告</a><a class="btn btn--ghost" href="/news.html">更多动态 →</a></div>
+</aside>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/index.html">
+          <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+          <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+        </a>
+        <p style="margin-top:14px;max-width:34ch">为中国出海工厂搭建询盘产线：一条主动线用 Email 找到他，一条被动线用 GEO 让他找到你。覆盖全行业，尤擅技术型与参数密集型产品。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/method.html">GEO 方法论</a></li>
+          <li><a href="/pipeline.html">出海询盘产线</a></li>
+          <li><a href="/pricing.html">服务档位与报价</a></li>
+          <li><a href="/solutions.html">行业方案</a></li>
+          <li><a href="/contact.html">AI 能见度诊断</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>公司</h4>
+        <ul>
+          <li><a href="/about.html">关于立德引擎</a></li>
+          <li><a href="/insights.html">资源中心</a></li>
+          <li><a href="/cases.html">客户实证</a></li>
+          <li><a href="/downloads.html">资料下载</a></li>
+          <li><a href="/checklist.html">GEO 自查工具</a></li>
+          <li><a href="/faq.html">技术问答</a></li>
+          <li><a href="/how-to.html">操作指南</a></li>
+          <li><a href="/quality.html">交付质量控制</a></li>
+          <li><a href="/privacy.html">隐私政策与合规</a></li>
+          <li><a href="/search.html">站内搜索</a></li>
+          <li><a href="/playbook.html">内容运营手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a></li>
+          <li><a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a></li>
+          <li>工作时间：周一至周五 9:00–18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> 立德引擎 Lead Engine 是立德引擎（龙岩市新罗区）科技有限责任公司旗下品牌，创始人蒋军· 统一社会信用代码 91350802MAKK5JW986 · 福建省龙岩市新罗区西陂街道商务板块青年创业大厦 2106</span>
+      <span><a href="/about.html#credentials">营业执照与企业资质</a> · 本站结构化数据与内容策略即为我们交付能力的样板间。</span>
+    </div>
+  </div>
+</footer>
+<!-- 常驻咨询条 -->
+<aside class="rail" aria-label="快捷联系">
+  <div class="rail-item">
+    <a href="tel:+8618950174503">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+      电话咨询
+    </a>
+    <div class="rail-pop"><strong>+86 189 5017 4503</strong><br>+1 619-609-3350</div>
+  </div>
+<div class="rail-item">
+    <button type="button" id="open-chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.9 8.9 0 01-4-.9L3 21l1.9-4.9A8.4 8.4 0 013 11.5a8.4 8.4 0 019-8.4 8.4 8.4 0 019 8.4z"/></svg>
+      在线咨询
+    </button>
+    <div class="rail-pop">留下联系方式，1 个工作日内回复</div>
+  </div>
+  <div class="rail-item">
+    <a href="mailto:sales@ileadengine.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+      邮件咨询
+    </a>
+    <div class="rail-pop">sales@ileadengine.com</div>
+  </div>
+  <div class="rail-item">
+    <a href="/contact.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg>
+      免费诊断
+    </a>
+    <div class="rail-pop">3 个工作日交付《AI 能见度诊断报告》</div>
+  </div>
+  <div class="rail-item">
+    <button type="button" id="to-top" aria-label="回到顶部">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      顶部
+    </button>
+  </div>
+</aside>
+
+<script src="/main.js?v=54"></script>
+</body>
+</html>
