@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 引用监测工具怎么选？手动复测与工具的取舍（2026） | 立德引擎</title>
+<meta name="description" content="AI 引用监测工具适合问题多、平台多、要看长期趋势的企业；问题少、刚起步的工厂，用固定问题集手动复测加上 Google、Bing 官方免费报告就够用。本文对比手动复测、官方报告与第三方工具的能力边界，给出按阶段的选择方法和选型清单。">
+<meta name="keywords" content="AI 引用监测工具,AI 引用监测,AI 提及率监测,GEO 效果监测,Bing AI Performance,Search Console 生成式 AI 报告,AI 能见度">
+<link rel="canonical" href="https://ileadengine.com/news/ai-citation-monitoring.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI 引用监测工具怎么选？手动复测与工具的取舍（2026）">
+<meta property="og:description" content="AI 引用监测工具适合问题多、平台多、要看长期趋势的企业；问题少、刚起步的工厂，用固定问题集手动复测加上 Google、Bing 官方免费报告就够用。本文对比手动复测、官方报告与第三方工具的能力边界，给出按阶段的选择方法和选型清单。">
+<meta property="og:url" content="https://ileadengine.com/news/ai-citation-monitoring.html">
+<meta property="og:site_name" content="立德引擎 Lead Engine">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ileadengine.com/og-cover.jpg">
+<meta property="article:published_time" content="2026-12-30T07:04:29+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 引用监测工具怎么选？手动复测与工具的取舍（2026）">
+<meta name="twitter:description" content="AI 引用监测工具适合问题多、平台多、要看长期趋势的企业；问题少、刚起步的工厂，用固定问题集手动复测加上 Google、Bing 官方免费报告就够用。本文对比手动复测、官方报告与第三方工具的能力边界，给出按阶段的选择方法和选型清单。">
+<meta name="twitter:image" content="https://ileadengine.com/og-cover.jpg">
+<meta name="theme-color" content="#2B5BFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=46">
+<style>
+.post-meta{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--mono);font-size:.76rem;color:var(--ink-3)}
+.post-tag{background:var(--grad-soft);color:var(--blue);padding:4px 11px;border-radius:999px;font-weight:500;letter-spacing:.06em}
+.post-src{margin-top:28px;padding:18px 20px;background:var(--surface-2);border-radius:var(--radius);border-left:3px solid var(--blue)}
+.post-src strong{font-size:.82rem;font-family:var(--mono);letter-spacing:.08em;color:var(--ink-2);text-transform:uppercase}
+.post-src ul{margin:8px 0 0;padding-left:1.1em}
+.post-src li{font-size:.88rem;margin-bottom:4px}
+.log{list-style:none;margin:0;padding:0;position:relative}
+.log::before{content:'';position:absolute;left:6px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(180deg,var(--blue),var(--violet),transparent)}
+.log li{display:flex;gap:22px;padding:0 0 26px 26px;position:relative;margin:0}
+.log li::before{content:'';position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--grad);border:3px solid var(--bg-soft)}
+.log time{flex:none;width:88px;font-family:var(--mono);font-size:.78rem;color:var(--ink-3);padding-top:5px}
+.log h3{font-size:1rem;margin:0 0 4px}
+.log p{font-size:.9rem;color:var(--ink-3);margin:0}
+@media (max-width:640px){.log li{flex-direction:column;gap:4px}.log time{width:auto}}
+article.section p code,article.section li code{font-family:var(--mono);font-size:.84em;background:var(--surface-2);color:var(--ink-2);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ileadengine.com/news/ai-citation-monitoring.html",
+      "mainEntityOfPage": "https://ileadengine.com/news/ai-citation-monitoring.html",
+      "headline": "AI 引用监测工具怎么选？手动复测与工具的取舍（2026）",
+      "description": "AI 引用监测工具适合问题多、平台多、要看长期趋势的企业；问题少、刚起步的工厂，用固定问题集手动复测加上 Google、Bing 官方免费报告就够用。本文对比手动复测、官方报告与第三方工具的能力边界，给出按阶段的选择方法和选型清单。",
+      "keywords": [
+        "AI 引用监测工具",
+        "AI 引用监测",
+        "AI 提及率监测",
+        "GEO 效果监测",
+        "Bing AI Performance",
+        "Search Console 生成式 AI 报告",
+        "AI 能见度"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-30T07:04:29+08:00",
+      "dateModified": "2026-12-30T07:04:29+08:00",
+      "image": "https://ileadengine.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ileadengine.com/about.html#founder",
+        "name": "蒋军",
+        "url": "https://ileadengine.com/about.html#founder"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "立德引擎",
+        "url": "https://ileadengine.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ileadengine.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://ileadengine.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "动态与行业观察",
+          "item": "https://ileadengine.com/news.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI 引用监测工具怎么选？手动复测与工具的取舍（2026）",
+          "item": "https://ileadengine.com/news/ai-citation-monitoring.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AI 引用监测一定要买付费工具吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不一定。问题集在 30 个以内、关注三四个平台时，固定问题集每月手动复测，加上 Google Search Console 和 Bing Webmaster Tools 的免费 AI 报告，已经能覆盖大部分需要；问题多、语种多、要周度追踪时再考虑付费工具。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Google Search Console 能看到 ChatGPT 有没有推荐我吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。Search Console 的生成式 AI 效果报告只统计 Google 搜索里 AI Overviews 和 AI Mode 的展示与点击，不包括 Gemini 应用，更不包括 ChatGPT、Perplexity 等其他平台，这些要靠复测或第三方工具。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bing 的 AI Performance 报告和提及率是一回事吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。Bing 报告统计的是你的网页在 Copilot 等场景中被列为引用来源的次数，衡量的是来源层；提及率看的是答案里有没有点名你的品牌。网页被引用但品牌没被点名的情况是存在的，两者要分开看。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "监测工具给出的提及率和我手动测的不一样，信哪个？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先看口径是否一致：问题原文、平台、是网页端还是 API、每题重复次数、是否联网。口径不同的数字不能直接比较；同一批问题下差异仍然很大，以能看到答案原文的那一方为准，再追查原因。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "多久监测一次比较合适？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "大多数工厂每月一次就够，固定在每月同一周完成；正在密集投放内容、想尽快确认效果时，可以对重点问题加测，但趋势判断仍以月度数据为准。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="立德引擎 动态与研究报告" href="https://ileadengine.com/feed.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <span>立德引擎 · 出海询盘产线：主动线 Email 开发 + 被动线 GEO 获客</span>
+      <div class="topbar-contact">
+        <a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a>
+        <a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="/index.html">
+        <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+        <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/index.html">首页</a></li>
+        <li><a href="/solutions.html">行业方案</a></li>
+        <li><a href="/method.html">方法论</a></li>
+        <li><a href="/pipeline.html">询盘产线</a></li>
+        <li><a href="/pricing.html">服务档位</a></li>
+        <li><a href="/insights.html">资源中心</a></li>
+        <li><a href="/cases.html">客户实证</a></li>
+        <li><a href="/about.html">关于我们</a></li>
+        <li><a href="/contact.html">免费诊断</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn--primary" href="/contact.html">免费 AI 能见度诊断</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+
+<article class="section" id="ai-citation-monitoring" data-kw="88">
+  <div class="container" style="max-width:820px">
+    <div class="reveal">
+      <p class="post-meta" style="margin-bottom:8px"><a href="/news.html">← 返回动态</a></p>
+      <div class="post-meta"><span class="post-tag">对比分析</span><time datetime="2026-12-30">2026-12-30</time><span class="post-author">作者 <a href="/about.html#founder" rel="author">蒋军</a></span></div>
+      <h1 style="font-size:clamp(1.6rem,3vw,2.2rem)">AI 引用监测工具怎么选？手动复测与工具的取舍（2026）</h1>
+<p><strong>AI 引用监测工具</strong>不是每家工厂都必须买：如果你只有十几个核心买家问题、关注三四个 AI 平台，用固定问题集每月手动复测，再配合 Google Search Console 和 Bing Webmaster Tools 的官方免费报告，已经能回答「AI 有没有提到我、引用了哪一页」；当问题集扩到上百个、要覆盖多语种多市场、需要每周看趋势和竞对时，第三方监测工具才真正省力。选择的关键不是工具功能多少，而是你的问题集规模、复测频率和团队有没有人手。</p>
+<div class="post-src"><strong>要点速览</strong><ul><li>AI 引用监测分三层：手动复测看「答案里有没有你」，官方报告看「哪些页面被引用、带来多少点击」，第三方工具负责把前两件事规模化。</li><li>Google Search Console 已向所有网站提供生成式 AI 效果报告，覆盖 AI Overviews 和 AI Mode 的展示与点击；Bing Webmaster Tools 的 AI Performance 报告统计 Copilot 等场景的引用次数。</li><li>官方报告只看自家生态，看不到 ChatGPT、Perplexity、Claude 里你是否被点名，这部分仍要靠复测或第三方工具。</li><li>第三方工具的数据同样是「替你去问 AI」的抽样结果，问题集设计不对，工具再贵也测不准。</li><li>起步阶段先手动做出基线，确认要长期看哪些问题，再决定是否上工具，避免为用不上的功能付费。</li></ul></div>
+<h2>AI 引用监测到底在监测什么？</h2>
+<p>很多人把「AI 引用监测」理解成一个数字，其实它至少包含三类不同的信息，对应的获取方式也不一样：</p>
+<ul><li><strong>答案层：</strong>买家问「推荐几家某某供应商」时，AI 的回答里有没有点名你、排第几、说的参数对不对。这是 GEO 的主指标，立德引擎在<a href="/method.html">方法论</a>里把它拆成提及率、推荐位次、被引用来源和参数准确度四项。</li><li><strong>来源层：</strong>AI 在回答时把哪些网页列为依据，是你的官网参数页、B2B 平台，还是竞对和第三方媒体。</li><li><strong>流量层：</strong>AI 答案里的链接给你的网站带来了多少展示和点击，最终有没有变成询盘。</li></ul>
+<p>手动复测最擅长答案层，官方报告最擅长来源层和流量层，第三方工具则试图把三层合在一个面板里。弄清楚自己最缺哪一层，选择就简单了一半。</p>
+<h2>手动复测、官方报告和第三方工具，各能看到什么？</h2>
+<div class="table-wrap"><table><thead><tr><th>方式</th><th>能看到什么</th><th>看不到什么</th><th>成本与门槛</th><th>适合谁</th></tr></thead><tbody><tr><td>手动复测（固定问题集）</td><td>答案原文、是否点名、位次、参数是否说对、引用链接；可留截图作证据</td><td>大规模趋势；问题多了人工吃不消</td><td>免费，但每月要投入人工，需要统一记录口径</td><td>起步期、问题集在 30 个以内的工厂</td></tr><tr><td>Google Search Console 生成式 AI 效果报告</td><td>AI Overviews 和 AI Mode 中，你的页面的展示次数、点击次数、点击率，可按页面、国家、设备、日期细分</td><td>Gemini 应用等非搜索产品的数据；答案里有没有点名你的品牌</td><td>免费，需验证网站所有权；展示量太少时可能看不到报告</td><td>所有做海外市场、有英文官网的企业</td></tr><tr><td>Bing Webmaster Tools AI Performance</td><td>Microsoft Copilot、Bing AI 摘要及部分合作方场景中的引用次数、被引用页面、引用触发的检索词样本、引用份额</td><td>点击数据；竞对具体是谁；ChatGPT 等其他平台</td><td>免费，需验证网站；目前处于预览阶段</td><td>同上，尤其关注欧美办公场景买家的企业</td></tr><tr><td>第三方 AI 引用监测工具</td><td>按设定问题定期自动提问多个 AI 平台，汇总提及率、位次、引用来源、竞对对比与趋势</td><td>工具问到的答案不一定等于买家实际看到的答案；问题集质量仍取决于你</td><td>通常按月订阅，费用随问题数和平台数增加；需要有人维护问题集和解读数据</td><td>问题集上百、多语种多市场、需要周度汇报的团队</td></tr></tbody></table></div>
+<p>表里两项官方报告都是 2026 年推出的：Google 在 6 月发布生成式 AI 效果报告，8 月底起向全部网站开放；Bing 在 2 月推出 AI Performance 公开预览，6 月又加入意图分类、主题聚类、引用份额和时段对比。它们的共同局限是只覆盖自家生态，回答不了「ChatGPT 推荐供应商时有没有我」。</p>
+<h2>什么情况下手动复测就够了？</h2>
+<p>判断标准可以很朴素：把问题数、平台数和每题重复次数乘一下。比如 15 个核心问题、4 个平台、每题问 3 次，一个月是 180 次提问，一个人集中一到两天可以做完并整理成表。这个规模下，手动复测有三个工具替代不了的好处：</p>
+<ul><li><strong>看得到完整答案。</strong>AI 把你描述成「贸易商」还是「工厂」，把关键参数说错在哪一位，只有读原文才发现，而这往往比提及率本身更值得修。</li><li><strong>问法可以贴着买家走。</strong>业务员刚收到的询盘里怎么问，下个月就能加进新增组，不受工具问题模板限制。</li><li><strong>证据可复现。</strong>截图、问题原文、日期一起存档，给老板或客户看时说服力更强。</li></ul>
+<p>手动复测的方法和记录表，我们在《<a href="/news/measure-geo-results.html">GEO 效果怎么衡量？4 个指标与月度复测方法</a>》里写过完整流程；核心是问题集、平台、重复次数和日期四项固定，每次开新对话，避免账号历史影响结果。</p>
+<h2>什么情况下值得上第三方工具？</h2>
+<p>出现下面任意两条，手动复测的成本就开始超过工具订阅费，值得认真评估工具：</p>
+<ul><li>问题集超过 50 个，或者要按英语、西语、阿语等多个语种分别测。</li><li>需要每周而不是每月看数据，比如正在密集投放内容，想尽快确认哪篇文章开始被引用。</li><li>要同时跟踪三家以上竞对，持续对比谁的被引用来源在增长。</li><li>团队里没有固定的人能每月抽出时间复测，复测经常被拖延或口径不一。</li></ul>
+<p>反过来，如果你连核心问题都还没定下来，先买工具往往是本末倒置：工具会忠实地每天问一遍错误的问题，给你一条漂亮但没意义的趋势线。</p>
+<h2>选 AI 引用监测工具，要问清哪几件事？</h2>
+<p>市面上的工具迭代很快，功能和价格经常变，与其比较品牌，不如带着下面这张清单去试用：</p>
+<div class="table-wrap"><table><thead><tr><th>要问的问题</th><th>为什么重要</th></tr></thead><tbody><tr><td>覆盖哪些平台和模型版本？是网页端还是 API 调用？</td><td>API 返回的答案和买家在网页端看到的可能不同，联网搜索开关也会影响结果</td></tr><tr><td>能否自定义问题原文，支持中文以外的语种和目标国家？</td><td>出口工厂的买家用英文或当地语言提问，模板问题测不出真实情况</td></tr><tr><td>每题每次重复几次？结果是否给出样本量？</td><td>AI 回答有随机性，样本太小的提及率波动很大，不标样本量的百分比要谨慎看</td></tr><tr><td>能否导出答案原文和引用链接？</td><td>只给分数、不给原文，就无法核对参数准确度，也没法追溯错误来源</td></tr><tr><td>竞对和品牌名的识别是否可人工校正？</td><td>型号、简称、中英文名混用时，自动识别容易漏算或误算</td></tr><tr><td>数据能否按问题类型分组？</td><td>品类问法、参数问法、型号替代问法的变化节奏不同，混在一起会掩盖进展</td></tr></tbody></table></div>
+<p>试用时最好拿你手动复测过的同一批问题去跑，对比工具结果和人工结果是否大体一致。差异很大，就要先弄清原因，再决定是否信任它的趋势数据。</p>
+<h2>一套适合出口工厂的组合打法</h2>
+<p>对大多数刚开始做 GEO 的工厂，我们建议分三步走：</p>
+<ul><li><strong>第一个月：</strong>定 15 到 30 个买家真实问题，手动在 ChatGPT、Perplexity、Claude、Gemini 上测出基线；同时在 Search Console 和 Bing Webmaster Tools 验证网站，打开两份官方 AI 报告。提及率的算法可参考《<a href="/news/ai-mention-rate.html">AI 提及率是什么？怎么测、怎么提升</a>》。</li><li><strong>第二到三个月：</strong>继续每月手动复测，对照官方报告看哪些页面开始被引用、带来点击；在网站分析里按来源识别 AI 流量，例如 ChatGPT 搜索的外链会带上 utm_source=chatgpt.com 参数。</li><li><strong>第三个月以后：</strong>问题集稳定、确实需要扩到多语种或周度追踪时，再用同一批问题试用两三款工具，按上面的清单选。</li></ul>
+<p>需要提醒的是，无论手动还是工具，监测本身不会让 AI 推荐你，它只是告诉你差距在哪里。真正改变结果的仍然是官网参数结构化、外部交叉验证和型号对标这些基础工作。</p>
+<h2>结语：先有一份可信的基线</h2>
+<p>监测方式没有绝对的好坏，只有和阶段匹配与否。最怕的不是没买工具，而是从来没有一份口径固定、能复现的基线，几个月后说不清 GEO 到底有没有用。如果你还不确定自己的品类该测哪些问题，可以先申请一份<a href="/contact.html">免费 AI 能见度诊断</a>，我们会用海外买家的真实问法在主流 AI 平台实测你和主要竞对，并附上截图，作为之后每月复测的起点。</p>
+<h2>常见问题</h2>
+<p><strong>问：AI 引用监测一定要买付费工具吗？</strong><br>
+答：不一定。问题集在 30 个以内、关注三四个平台时，固定问题集每月手动复测，加上 Google Search Console 和 Bing Webmaster Tools 的免费 AI 报告，已经能覆盖大部分需要；问题多、语种多、要周度追踪时再考虑付费工具。</p>
+<p><strong>问：Google Search Console 能看到 ChatGPT 有没有推荐我吗？</strong><br>
+答：不能。Search Console 的生成式 AI 效果报告只统计 Google 搜索里 AI Overviews 和 AI Mode 的展示与点击，不包括 Gemini 应用，更不包括 ChatGPT、Perplexity 等其他平台，这些要靠复测或第三方工具。</p>
+<p><strong>问：Bing 的 AI Performance 报告和提及率是一回事吗？</strong><br>
+答：不是。Bing 报告统计的是你的网页在 Copilot 等场景中被列为引用来源的次数，衡量的是来源层；提及率看的是答案里有没有点名你的品牌。网页被引用但品牌没被点名的情况是存在的，两者要分开看。</p>
+<p><strong>问：监测工具给出的提及率和我手动测的不一样，信哪个？</strong><br>
+答：先看口径是否一致：问题原文、平台、是网页端还是 API、每题重复次数、是否联网。口径不同的数字不能直接比较；同一批问题下差异仍然很大，以能看到答案原文的那一方为准，再追查原因。</p>
+<p><strong>问：多久监测一次比较合适？</strong><br>
+答：大多数工厂每月一次就够，固定在每月同一周完成；正在密集投放内容、想尽快确认效果时，可以对重点问题加测，但趋势判断仍以月度数据为准。</p>
+<div class="post-src"><strong>参考来源</strong><ul><li><a href="https://support.google.com/webmasters/answer/16984139?hl=en" target="_blank" rel="noopener">Google Search Console 帮助：Generative AI performance report (Search)</a></li><li><a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" target="_blank" rel="noopener">Google Search Central Blog：Introducing Search Generative AI performance reports in Search Console（2026-06）</a></li><li><a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/" target="_blank" rel="noopener">Bing Webmaster Blog：Introducing AI Performance in Bing Webmaster Tools Public Preview（2026-02）</a></li><li><a href="https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/" target="_blank" rel="noopener">Bing Search Blog：New AI Visibility Insights in Bing Webmaster Tools（2026-06）</a></li><li><a href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" target="_blank" rel="noopener">OpenAI Help Center：Publishers and Developers FAQ</a></li></ul></div>
+    </div>
+  </div>
+</article>
+<aside class="inline-cta reveal">
+  <div class="inline-cta-txt"><strong>先看看 AI 现在怎么回答你的品类</strong><p>用海外买家的真实问法实测你的品牌与品类，3 个工作日交付带截图的《AI 能见度诊断报告》，免费。</p></div>
+  <div class="btn-row"><a class="btn btn--primary" href="/contact.html">免费领取诊断报告</a><a class="btn btn--ghost" href="/news.html">更多动态 →</a></div>
+</aside>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/index.html">
+          <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+          <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+        </a>
+        <p style="margin-top:14px;max-width:34ch">为中国出海工厂搭建询盘产线：一条主动线用 Email 找到他，一条被动线用 GEO 让他找到你。覆盖全行业，尤擅技术型与参数密集型产品。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/method.html">GEO 方法论</a></li>
+          <li><a href="/pipeline.html">出海询盘产线</a></li>
+          <li><a href="/pricing.html">服务档位与报价</a></li>
+          <li><a href="/solutions.html">行业方案</a></li>
+          <li><a href="/contact.html">AI 能见度诊断</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>公司</h4>
+        <ul>
+          <li><a href="/about.html">关于立德引擎</a></li>
+          <li><a href="/insights.html">资源中心</a></li>
+          <li><a href="/cases.html">客户实证</a></li>
+          <li><a href="/downloads.html">资料下载</a></li>
+          <li><a href="/checklist.html">GEO 自查工具</a></li>
+          <li><a href="/faq.html">技术问答</a></li>
+          <li><a href="/how-to.html">操作指南</a></li>
+          <li><a href="/quality.html">交付质量控制</a></li>
+          <li><a href="/privacy.html">隐私政策与合规</a></li>
+          <li><a href="/search.html">站内搜索</a></li>
+          <li><a href="/playbook.html">内容运营手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a></li>
+          <li><a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a></li>
+          <li>工作时间：周一至周五 9:00–18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> 立德引擎 Lead Engine 是立德引擎（龙岩市新罗区）科技有限责任公司旗下品牌，创始人蒋军· 统一社会信用代码 91350802MAKK5JW986 · 福建省龙岩市新罗区西陂街道商务板块青年创业大厦 2106</span>
+      <span><a href="/about.html#credentials">营业执照与企业资质</a> · 本站结构化数据与内容策略即为我们交付能力的样板间。</span>
+    </div>
+  </div>
+</footer>
+<!-- 常驻咨询条 -->
+<aside class="rail" aria-label="快捷联系">
+  <div class="rail-item">
+    <a href="tel:+8618950174503">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+      电话咨询
+    </a>
+    <div class="rail-pop"><strong>+86 189 5017 4503</strong><br>+1 619-609-3350</div>
+  </div>
+<div class="rail-item">
+    <button type="button" id="open-chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.9 8.9 0 01-4-.9L3 21l1.9-4.9A8.4 8.4 0 013 11.5a8.4 8.4 0 019-8.4 8.4 8.4 0 019 8.4z"/></svg>
+      在线咨询
+    </button>
+    <div class="rail-pop">留下联系方式，1 个工作日内回复</div>
+  </div>
+  <div class="rail-item">
+    <a href="mailto:sales@ileadengine.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+      邮件咨询
+    </a>
+    <div class="rail-pop">sales@ileadengine.com</div>
+  </div>
+  <div class="rail-item">
+    <a href="/contact.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg>
+      免费诊断
+    </a>
+    <div class="rail-pop">3 个工作日交付《AI 能见度诊断报告》</div>
+  </div>
+  <div class="rail-item">
+    <button type="button" id="to-top" aria-label="回到顶部">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      顶部
+    </button>
+  </div>
+</aside>
+
+<script src="/main.js?v=54"></script>
+</body>
+</html>

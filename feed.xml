@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 06:12:03 +0800</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 07:04:29 +0800</lastBuildDate>
+<item>
+<title>AI 引用监测工具怎么选？手动复测与工具的取舍（2026）</title>
+<link>https://ileadengine.com/news/ai-citation-monitoring.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/ai-citation-monitoring.html</guid>
+<pubDate>Wed, 30 Dec 2026 07:04:29 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>AI 引用监测工具适合问题多、平台多、要看长期趋势的企业；问题少、刚起步的工厂，用固定问题集手动复测加上 Google、Bing 官方免费报告就够用。本文对比手动复测、官方报告与第三方工具的能力边界，给出按阶段的选择方法和选型清单。</description>
+</item>
 <item>
 <title>特种化学品 AI 推荐：CAS 号、牌号与应用数据怎么组织</title>
 <link>https://ileadengine.com/news/specialty-chemicals-ai.html</link>
