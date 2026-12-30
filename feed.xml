@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 07:04:29 +0800</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 06:12:31 +0800</lastBuildDate>
+<item>
+<title>Reddit、Quora 论坛影响 AI 推荐吗？工业品参与边界</title>
+<link>https://ileadengine.com/news/forums-reddit-quora.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/forums-reddit-quora.html</guid>
+<pubDate>Thu, 31 Dec 2026 06:12:31 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>会影响：Reddit、Quora 等论坛帖子是 ChatGPT、Perplexity、Google AI Mode 常引用的「用户旁证」，但引用比例波动大。工业品企业应以实名工程师身份回答具体技术问题、披露利益关系、保持参数口径一致，远离马甲刷帖和伪装推荐。本文附公开研究数据与参与边界对照表。</description>
+</item>
 <item>
 <title>AI 引用监测工具怎么选？手动复测与工具的取舍（2026）</title>
 <link>https://ileadengine.com/news/ai-citation-monitoring.html</link>
