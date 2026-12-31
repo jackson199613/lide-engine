@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 31 Dec 2026 07:08:28 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 06:12:24 +0800</lastBuildDate>
+<item>
+<title>GEO 需要哪些工具？从结构化数据检测到提及率记录（2026）</title>
+<link>https://ileadengine.com/news/geo-tools.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/geo-tools.html</guid>
+<pubDate>Fri, 01 Jan 2027 06:12:24 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>GEO 工具按「能抓取、能读懂、能核实、能衡量」四步配置：robots.txt 与日志查抓取，Rich Results Test 和 Schema Markup Validator 查结构化数据，实体对照表查一致性，提及率记录表配合 Search Console、Bing AI 报告做衡量，多数免费即可起步。</description>
+</item>
 <item>
 <title>从代工到品牌：出海工厂 AI 时代的品牌建设路径（2026）</title>
 <link>https://ileadengine.com/news/factory-brand-building.html</link>
