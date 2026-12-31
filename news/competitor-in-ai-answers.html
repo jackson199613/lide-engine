@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 推荐了竞争对手却没有你？原因排查与补位（2026） | 立德引擎</title>
+<meta name="description" content="AI 推荐了竞争对手却没有你，通常是因为 AI 能抓取、读懂并交叉印证的竞对事实更多。本文给出可抓取、可读懂、可对应问题、可印证、可对标五维排查表，以及按竞对被点名理由逐项补位和按月复测的方法。">
+<meta name="keywords" content="竞争对手出现在 AI 回答中,AI 推荐竞争对手,AI 不推荐我的品牌,GEO 排查,OAI-SearchBot,AI 能见度,AI 提及率,外贸 GEO">
+<link rel="canonical" href="https://ileadengine.com/news/competitor-in-ai-answers.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI 推荐了竞争对手却没有你？原因排查与补位（2026）">
+<meta property="og:description" content="AI 推荐了竞争对手却没有你，通常是因为 AI 能抓取、读懂并交叉印证的竞对事实更多。本文给出可抓取、可读懂、可对应问题、可印证、可对标五维排查表，以及按竞对被点名理由逐项补位和按月复测的方法。">
+<meta property="og:url" content="https://ileadengine.com/news/competitor-in-ai-answers.html">
+<meta property="og:site_name" content="立德引擎 Lead Engine">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ileadengine.com/og-cover.jpg">
+<meta property="article:published_time" content="2027-01-01T07:08:37+08:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 推荐了竞争对手却没有你？原因排查与补位（2026）">
+<meta name="twitter:description" content="AI 推荐了竞争对手却没有你，通常是因为 AI 能抓取、读懂并交叉印证的竞对事实更多。本文给出可抓取、可读懂、可对应问题、可印证、可对标五维排查表，以及按竞对被点名理由逐项补位和按月复测的方法。">
+<meta name="twitter:image" content="https://ileadengine.com/og-cover.jpg">
+<meta name="theme-color" content="#2B5BFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=46">
+<style>
+.post-meta{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--mono);font-size:.76rem;color:var(--ink-3)}
+.post-tag{background:var(--grad-soft);color:var(--blue);padding:4px 11px;border-radius:999px;font-weight:500;letter-spacing:.06em}
+.post-src{margin-top:28px;padding:18px 20px;background:var(--surface-2);border-radius:var(--radius);border-left:3px solid var(--blue)}
+.post-src strong{font-size:.82rem;font-family:var(--mono);letter-spacing:.08em;color:var(--ink-2);text-transform:uppercase}
+.post-src ul{margin:8px 0 0;padding-left:1.1em}
+.post-src li{font-size:.88rem;margin-bottom:4px}
+.log{list-style:none;margin:0;padding:0;position:relative}
+.log::before{content:'';position:absolute;left:6px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(180deg,var(--blue),var(--violet),transparent)}
+.log li{display:flex;gap:22px;padding:0 0 26px 26px;position:relative;margin:0}
+.log li::before{content:'';position:absolute;left:0;top:8px;width:13px;height:13px;border-radius:50%;background:var(--grad);border:3px solid var(--bg-soft)}
+.log time{flex:none;width:88px;font-family:var(--mono);font-size:.78rem;color:var(--ink-3);padding-top:5px}
+.log h3{font-size:1rem;margin:0 0 4px}
+.log p{font-size:.9rem;color:var(--ink-3);margin:0}
+@media (max-width:640px){.log li{flex-direction:column;gap:4px}.log time{width:auto}}
+article.section p code,article.section li code{font-family:var(--mono);font-size:.84em;background:var(--surface-2);color:var(--ink-2);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ileadengine.com/news/competitor-in-ai-answers.html",
+      "mainEntityOfPage": "https://ileadengine.com/news/competitor-in-ai-answers.html",
+      "headline": "AI 推荐了竞争对手却没有你？原因排查与补位（2026）",
+      "description": "AI 推荐了竞争对手却没有你，通常是因为 AI 能抓取、读懂并交叉印证的竞对事实更多。本文给出可抓取、可读懂、可对应问题、可印证、可对标五维排查表，以及按竞对被点名理由逐项补位和按月复测的方法。",
+      "keywords": [
+        "竞争对手出现在 AI 回答中",
+        "AI 推荐竞争对手",
+        "AI 不推荐我的品牌",
+        "GEO 排查",
+        "OAI-SearchBot",
+        "AI 能见度",
+        "AI 提及率",
+        "外贸 GEO"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2027-01-01T07:08:37+08:00",
+      "dateModified": "2027-01-01T07:08:37+08:00",
+      "image": "https://ileadengine.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ileadengine.com/about.html#founder",
+        "name": "蒋军",
+        "url": "https://ileadengine.com/about.html#founder"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "立德引擎",
+        "url": "https://ileadengine.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ileadengine.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://ileadengine.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "动态与行业观察",
+          "item": "https://ileadengine.com/news.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI 推荐了竞争对手却没有你？原因排查与补位（2026）",
+          "item": "https://ileadengine.com/news/competitor-in-ai-answers.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么我问 AI 时竞对总在名单里，而我们从来没出现过？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多数是因为 AI 能找到并印证的关于竞对的事实更多。先检查网站是否放行 AI 检索爬虫、核心页面是否已被索引，再看参数是否写在网页正文里、站外有没有独立来源提到你。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "屏蔽 GPTBot 会不会导致 ChatGPT 不推荐我们？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按 OpenAI 开发者文档，GPTBot 与用于搜索的 OAI-SearchBot 是相互独立的设置；影响能否出现在 ChatGPT 搜索答案里的是 OAI-SearchBot，是否屏蔽 GPTBot 可以按自己的训练数据政策决定。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以在文章里写「我们比某品牌更好」来抢推荐位吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不建议。点名贬低竞对有法律风险，也不会提高被推荐的概率；更有效的是给出有测试标准和条件的参数，以及有依据的型号对照，让 AI 能引用你的事实。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "补完内容后多久能被 AI 推荐？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有固定时间，也没有人能保证。比较可靠的做法是每月用同一批问题复测，先看被引用来源有没有出现你的页面，再看提及率是否上升。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "只在某一个 AI 平台缺位，需要单独处理吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "需要先看原因。不同平台的检索来源不同，比如 ChatGPT 搜索依赖 OAI-SearchBot，Google 的 AI 功能依赖 Google 索引；先确认对应的抓取与索引条件，再看内容和外部印证。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="立德引擎 动态与研究报告" href="https://ileadengine.com/feed.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <span>立德引擎 · 出海询盘产线：主动线 Email 开发 + 被动线 GEO 获客</span>
+      <div class="topbar-contact">
+        <a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a>
+        <a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="/index.html">
+        <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+        <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/index.html">首页</a></li>
+        <li><a href="/solutions.html">行业方案</a></li>
+        <li><a href="/method.html">方法论</a></li>
+        <li><a href="/pipeline.html">询盘产线</a></li>
+        <li><a href="/pricing.html">服务档位</a></li>
+        <li><a href="/insights.html">资源中心</a></li>
+        <li><a href="/cases.html">客户实证</a></li>
+        <li><a href="/about.html">关于我们</a></li>
+        <li><a href="/contact.html">免费诊断</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn--primary" href="/contact.html">免费 AI 能见度诊断</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+
+<article class="section" id="competitor-in-ai-answers" data-kw="92">
+  <div class="container" style="max-width:820px">
+    <div class="reveal">
+      <p class="post-meta" style="margin-bottom:8px"><a href="/news.html">← 返回动态</a></p>
+      <div class="post-meta"><span class="post-tag">实操技巧</span><time datetime="2027-01-01">2027-01-01</time><span class="post-author">作者 <a href="/about.html#founder" rel="author">蒋军</a></span></div>
+      <h1 style="font-size:clamp(1.6rem,3vw,2.2rem)">AI 推荐了竞争对手却没有你？原因排查与补位（2026）</h1>
+<p><strong>AI 推荐了竞争对手却没有你</strong>，通常不是因为 AI「偏心」，而是它在你的品类问题下，能找到、能读懂、能交叉印证的关于竞对的事实比关于你的多。排查顺序可以固定为四步：先确认问题问对了、再看 AI 能不能抓到你的页面、再看页面里有没有它要的参数和证据、最后看站外有没有第三方在说你。补位的方法也对应这四步，而不是去模仿竞对的文案。</p>
+<div class="post-src"><strong>要点速览</strong><ul><li>先复现：用买家真实问法、开新对话、多问几次，确认「没有你」是稳定现象而不是一次性的随机结果。</li><li>再拆原因：把竞对被点名的理由和 AI 引用的链接记下来，原因多半落在可抓取、可读懂、可印证、可对标四类里的某一类。</li><li>可抓取是底线：ChatGPT 搜索依赖 OAI-SearchBot，Google 的 AI 功能要求页面已被索引且可带摘要展示。</li><li>补位要对症：缺参数补参数页，缺第三方补外部语料，买家问大牌型号就补合规的替代对照。</li><li>不要指望一次改完马上见效，按月用同一批问题复测，看提及率和被引用来源的变化。</li></ul></div>
+<h2>先确认：AI 真的总是推荐竞对、不推荐你吗？</h2>
+<p>很多老板第一次发现问题，是自己或业务员随手问了一句 ChatGPT。单次结果说明不了太多：AI 的回答有随机性，账号历史、是否开启联网、提问语言都会影响名单。动手排查前，先把现象做实：</p>
+<ul><li><strong>换成买家的问法。</strong>海外采购员很少问「中国最好的某某工厂」，更常见的是带应用、带规格、带认证的问题，比如某个工况下用什么材料、某个大牌型号有没有替代。</li><li><strong>每题开新对话、重复三次以上。</strong>只有多数次都出现竞对、都没有你，才算稳定的缺位。</li><li><strong>覆盖多个平台。</strong>ChatGPT、Perplexity、Claude、Gemini 的检索来源不同，你可能只在其中一两个平台缺位，原因也不同。</li></ul>
+<p>具体的问题集设计和记录表，可以参考《<a href="/news/ai-visibility-audit.html">AI 能见度诊断怎么做？用 10 个买家问题自测你的品牌</a>》。这一步的产出是一张表：哪些问题下竞对出现、你缺席，AI 给竞对的理由是什么，引用了哪些链接。</p>
+<h2>竞对为什么会被点名？看 AI 给出的理由和引用</h2>
+<p>排查最有用的线索，就藏在 AI 的回答本身。把竞对被推荐时的那句理由抄下来，再点开它附带的引用链接，通常能归到下面几类：</p>
+<ul><li>理由是<strong>具体参数</strong>（耐温范围、精度等级、某项认证），引用的是竞对官网的产品页或规格页。</li><li>理由是<strong>行业声誉</strong>（「知名」「广泛使用」），引用的是行业媒体、目录网站、百科类页面或评测文章。</li><li>理由是<strong>型号替代</strong>，引用的是竞对或分销商发布的交叉对照表。</li><li>没有引用链接，只是模型凭训练数据给出名单，这类名单通常偏向历史长、被讨论多的品牌。</li></ul>
+<p>理由和来源决定了你该补什么。如果 AI 引用的全是竞对的规格页，你缺的是可读的参数；如果引用的全是第三方，你缺的是外部证据。不先看这一步，很容易把预算花在与问题无关的地方。</p>
+<h2>排查表：你缺位的常见原因与补位动作</h2>
+<div class="table-wrap"><table><thead><tr><th>排查维度</th><th>怎么检查</th><th>常见问题</th><th>补位动作</th></tr></thead><tbody><tr><td>可抓取</td><td>看 robots.txt 是否放行 OAI-SearchBot 等 AI 检索爬虫；在 Google Search Console 查核心页面是否已被索引</td><td>建站时默认屏蔽了陌生爬虫；产品页被设为 noindex；页面靠脚本加载，源码里没有正文</td><td>放行 AI 检索爬虫；修复索引问题；让关键内容在 HTML 里直接可见</td></tr><tr><td>可读懂</td><td>打开你的产品页，看关键参数是写在网页文字里，还是只在 PDF、图片里</td><td>TDS、证书都是扫描件；产品页只有营销文案，没有规格表</td><td>把选型参数做成 HTML 表格，补充 Organization、Product 等结构化数据</td></tr><tr><td>可对应问题</td><td>拿 AI 回答里的提问场景，去你网站上找有没有对应的页面</td><td>只有「产品中心」，没有按应用、工况、行业组织的内容</td><td>按买家问题建立应用场景页和选型说明</td></tr><tr><td>可印证</td><td>搜索你的品牌名，看除了官网和 B2B 平台外，还有没有独立来源提到你</td><td>只有自说自话；各平台上公司名称、地址、产品口径不一致</td><td>行业媒体、专业社区、目录收录，统一企业实体信息</td></tr><tr><td>可对标</td><td>看买家是否在用国际大牌型号提问</td><td>竞对有型号对照表，你没有；你的牌号命名与行业惯例脱节</td><td>建立有参数依据的替代型号对照页，标明差异与适用边界</td></tr></tbody></table></div>
+<p>建议按表格从上往下排查。前一层没过，后面做得再好也用不上：页面没被抓到，结构化数据写得再漂亮 AI 也看不见。</p>
+<h2>技术层面：先确认 AI 能抓到、能读懂你的页面</h2>
+<p>这是最容易被忽视、也最便宜修复的一层。几个可以核实的事实：</p>
+<ul><li>OpenAI 的开发者文档说明，OAI-SearchBot 用于 ChatGPT 的搜索功能，屏蔽它的网站不会出现在 ChatGPT 的搜索答案里；而 GPTBot 是用于模型训练的另一个设置，两者相互独立。修改 robots.txt 后，搜索系统大约需要 24 小时调整。</li><li>Google 的生成式 AI 优化指南写明，页面要出现在 Google 的 AI 功能中，前提是已被索引、并且可以带摘要显示在搜索结果里，没有额外的技术门槛。</li><li>同一份指南提到，AI 会围绕用户的问题同时生成一组相关的子查询去检索，Google 称之为 query fan-out。这意味着你的页面不一定要命中买家原话，但要能回答那些拆出来的细分问题，比如某参数、某认证、某应用。</li><li>Google 也明确结构化数据不是进入生成式 AI 搜索的必要条件，但它仍有助于富媒体结果，属于整体 SEO 的一部分。</li></ul>
+<p>所以检查顺序是：robots.txt 和索引状态先过关，再把参数从 PDF 释放到网页正文，最后补结构化数据。很多工厂网站的问题出在第一步，比如安全插件或主机商默认屏蔽了不认识的爬虫，自己并不知道。</p>
+<h2>内容与证据层面：补什么、怎么补？</h2>
+<p>技术层过关之后，差距通常在「AI 能拿来引用的事实」上。补位时盯住竞对被点名的那个理由，逐项补齐，而不是全面铺开：</p>
+<ul><li><strong>竞对靠参数被推荐：</strong>为对应产品建立独立的参数页，写清测试标准、测试条件和数值范围；不方便公开的数据就写区间，不要写成模糊的「性能优异」。</li><li><strong>竞对靠声誉被推荐：</strong>单靠官网很难追上。需要在行业技术媒体、专业社区、目录平台上留下可独立核实的内容，原理见《<a href="/news/third-party-validation.html">为什么 AI 更相信第三方？外部交叉验证的 6 类信源</a>》。</li><li><strong>竞对靠型号替代被推荐：</strong>建立你的牌号与主流型号之间的参数对照，标明哪些指标一致、哪些不同、适用于什么场景。写法和合规边界见《<a href="/news/competitor-model-cross-reference.html">竞品型号截流怎么做才合规？对照表、替代说明与边界</a>》。</li><li><strong>竞对靠历史知名度被推荐、且没有引用：</strong>这是最难短期改变的一类。可以先把精力放在更具体的长尾问题上，在细分场景里先进入名单。</li></ul>
+<p>需要提醒的是，补位不等于贬低竞对。在内容里点名批评别家，既有法律风险，也不会让 AI 更愿意推荐你；把自己的事实讲清楚、讲准确，才是可持续的做法。</p>
+<h2>补位之后，多久能看到变化？怎么判断有没有用？</h2>
+<p>没有人能保证某个时间点 AI 一定会推荐你。比较实际的做法是设一个固定口径的复测：同一批问题、同样的平台、每题同样的重复次数，每月测一次，记录三件事：</p>
+<ul><li>你的品牌在多少个问题里被点名，也就是提及率；</li><li>AI 引用的来源里，有没有开始出现你的官网页面或新投放的外部内容；</li><li>AI 复述你的参数、资质时是否准确。</li></ul>
+<p>通常先变化的是「被引用来源」，比如联网搜索开始抓到你的参数页，之后才是名单里出现你的名字。如果几个月后来源有变化、名单没变化，问题多半在外部印证不够；如果来源都没有变化，回头再查一遍技术层。立德引擎对外公开的服务口径是 AI 提及率提升 30%–70%，这是基于服务流程的整体目标区间，不同品类、起点差异很大，具体以诊断和复测数据为准。</p>
+<h2>结语：先找到你缺在哪一层</h2>
+<p>「AI 推荐了竞争对手却没有你」是一个结果，背后的原因可能完全不同：有人是爬虫被挡，有人是参数锁在 PDF，有人是站外没有任何声音。对症之前，先把问题问对、把原因拆清。如果你想知道自己的品类卡在哪一层，可以申请一份<a href="/contact.html">免费 AI 能见度诊断</a>，我们会用海外买家的真实问法，在主流 AI 平台实测你和主要竞对的被推荐情况，并附截图与差距分析。</p>
+<h2>常见问题</h2>
+<p><strong>问：为什么我问 AI 时竞对总在名单里，而我们从来没出现过？</strong><br>
+答：多数是因为 AI 能找到并印证的关于竞对的事实更多。先检查网站是否放行 AI 检索爬虫、核心页面是否已被索引，再看参数是否写在网页正文里、站外有没有独立来源提到你。</p>
+<p><strong>问：屏蔽 GPTBot 会不会导致 ChatGPT 不推荐我们？</strong><br>
+答：按 OpenAI 开发者文档，GPTBot 与用于搜索的 OAI-SearchBot 是相互独立的设置；影响能否出现在 ChatGPT 搜索答案里的是 OAI-SearchBot，是否屏蔽 GPTBot 可以按自己的训练数据政策决定。</p>
+<p><strong>问：可以在文章里写「我们比某品牌更好」来抢推荐位吗？</strong><br>
+答：不建议。点名贬低竞对有法律风险，也不会提高被推荐的概率；更有效的是给出有测试标准和条件的参数，以及有依据的型号对照，让 AI 能引用你的事实。</p>
+<p><strong>问：补完内容后多久能被 AI 推荐？</strong><br>
+答：没有固定时间，也没有人能保证。比较可靠的做法是每月用同一批问题复测，先看被引用来源有没有出现你的页面，再看提及率是否上升。</p>
+<p><strong>问：只在某一个 AI 平台缺位，需要单独处理吗？</strong><br>
+答：需要先看原因。不同平台的检索来源不同，比如 ChatGPT 搜索依赖 OAI-SearchBot，Google 的 AI 功能依赖 Google 索引；先确认对应的抓取与索引条件，再看内容和外部印证。</p>
+<div class="post-src"><strong>参考来源</strong><ul><li><a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">OpenAI 开发者文档：Overview of OpenAI Crawlers</a></li><li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Google Search Central：Optimizing your website for generative AI features on Google Search</a></li></ul></div>
+    </div>
+  </div>
+</article>
+<aside class="inline-cta reveal">
+  <div class="inline-cta-txt"><strong>先看看 AI 现在怎么回答你的品类</strong><p>用海外买家的真实问法实测你的品牌与品类，3 个工作日交付带截图的《AI 能见度诊断报告》，免费。</p></div>
+  <div class="btn-row"><a class="btn btn--primary" href="/contact.html">免费领取诊断报告</a><a class="btn btn--ghost" href="/news.html">更多动态 →</a></div>
+</aside>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/index.html">
+          <svg class="brand-mark" viewBox="-1 -1 102 103" aria-hidden="true"><path d="M99.8 0 46.6 21.5 42.7 78.4 18.9 68.5 17.6 14.2 0.2 3.8 2.75 81.1 45.3 100.4 90.4 82.5 93 65.3 65.6 74.5 61.8 65.5 92.2 51.2 96.4 34.2 66.1 43.7 61.9 35.5 95.7 18.5Z"/></svg>
+          <span>立德引擎<span class="brand-sub">Lead Engine · GEO</span></span>
+        </a>
+        <p style="margin-top:14px;max-width:34ch">为中国出海工厂搭建询盘产线：一条主动线用 Email 找到他，一条被动线用 GEO 让他找到你。覆盖全行业，尤擅技术型与参数密集型产品。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/method.html">GEO 方法论</a></li>
+          <li><a href="/pipeline.html">出海询盘产线</a></li>
+          <li><a href="/pricing.html">服务档位与报价</a></li>
+          <li><a href="/solutions.html">行业方案</a></li>
+          <li><a href="/contact.html">AI 能见度诊断</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>公司</h4>
+        <ul>
+          <li><a href="/about.html">关于立德引擎</a></li>
+          <li><a href="/insights.html">资源中心</a></li>
+          <li><a href="/cases.html">客户实证</a></li>
+          <li><a href="/downloads.html">资料下载</a></li>
+          <li><a href="/checklist.html">GEO 自查工具</a></li>
+          <li><a href="/faq.html">技术问答</a></li>
+          <li><a href="/how-to.html">操作指南</a></li>
+          <li><a href="/quality.html">交付质量控制</a></li>
+          <li><a href="/privacy.html">隐私政策与合规</a></li>
+          <li><a href="/search.html">站内搜索</a></li>
+          <li><a href="/playbook.html">内容运营手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:sales@ileadengine.com">sales@ileadengine.com</a></li>
+          <li><a href="tel:+8618950174503">+86 189 5017 4503</a>
+        <a href="tel:+16196093350">+1 619-609-3350</a></li>
+          <li>工作时间：周一至周五 9:00–18:00 (GMT+8)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> 立德引擎 Lead Engine 是立德引擎（龙岩市新罗区）科技有限责任公司旗下品牌，创始人蒋军· 统一社会信用代码 91350802MAKK5JW986 · 福建省龙岩市新罗区西陂街道商务板块青年创业大厦 2106</span>
+      <span><a href="/about.html#credentials">营业执照与企业资质</a> · 本站结构化数据与内容策略即为我们交付能力的样板间。</span>
+    </div>
+  </div>
+</footer>
+<!-- 常驻咨询条 -->
+<aside class="rail" aria-label="快捷联系">
+  <div class="rail-item">
+    <a href="tel:+8618950174503">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+      电话咨询
+    </a>
+    <div class="rail-pop"><strong>+86 189 5017 4503</strong><br>+1 619-609-3350</div>
+  </div>
+<div class="rail-item">
+    <button type="button" id="open-chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-9 8.4 8.9 8.9 0 01-4-.9L3 21l1.9-4.9A8.4 8.4 0 013 11.5a8.4 8.4 0 019-8.4 8.4 8.4 0 019 8.4z"/></svg>
+      在线咨询
+    </button>
+    <div class="rail-pop">留下联系方式，1 个工作日内回复</div>
+  </div>
+  <div class="rail-item">
+    <a href="mailto:sales@ileadengine.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+      邮件咨询
+    </a>
+    <div class="rail-pop">sales@ileadengine.com</div>
+  </div>
+  <div class="rail-item">
+    <a href="/contact.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg>
+      免费诊断
+    </a>
+    <div class="rail-pop">3 个工作日交付《AI 能见度诊断报告》</div>
+  </div>
+  <div class="rail-item">
+    <button type="button" id="to-top" aria-label="回到顶部">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      顶部
+    </button>
+  </div>
+</aside>
+
+<script src="/main.js?v=54"></script>
+</body>
+</html>
