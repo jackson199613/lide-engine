@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 01 Jan 2027 07:08:37 +0800</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:11:40 +0800</lastBuildDate>
+<item>
+<title>工厂视频对 AI 推荐有帮助吗？标题与字幕写法（2026）</title>
+<link>https://ileadengine.com/news/video-content-geo.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/video-content-geo.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:11:40 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>工厂视频对 AI 推荐有帮助，但前提是 AI 能“读”懂视频：标题、描述、字幕和章节是 AI 检索与引用视频时主要依赖的文字语料。本文讲清 YouTube 在 AI 答案中的引用现状，以及工厂视频标题、描述、字幕、章节和官网嵌入的具体写法。</description>
+</item>
 <item>
 <title>AI 推荐了竞争对手却没有你？原因排查与补位（2026）</title>
 <link>https://ileadengine.com/news/competitor-in-ai-answers.html</link>
