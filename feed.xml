@@ -6,7 +6,15 @@
 <atom:link href="https://ileadengine.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>立德引擎（Lead Engine）关于 GEO 生成式引擎优化、AI 推荐可见度实测与中国工厂出海获客的动态与研究。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 02 Jan 2027 06:11:40 +0800</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 07:04:27 +0800</lastBuildDate>
+<item>
+<title>外贸询盘越来越少？AI 改变了买家的哪一步（2026）</title>
+<link>https://ileadengine.com/news/fewer-export-inquiries.html</link>
+<guid isPermaLink="true">https://ileadengine.com/news/fewer-export-inquiries.html</guid>
+<pubDate>Sat, 02 Jan 2027 07:04:27 +0800</pubDate>
+<author>sales@ileadengine.com (蒋军)</author>
+<description>外贸询盘越来越少，除了需求、平台竞争和技术故障，还有一个常被忽视的原因：买家列候选供应商名单这一步越来越多在 AI 里完成。本文用 6sense 与 G2 的公开调研说明买家联系你之前已做了多少决定，并给出排查方法与应对步骤。</description>
+</item>
 <item>
 <title>工厂视频对 AI 推荐有帮助吗？标题与字幕写法（2026）</title>
 <link>https://ileadengine.com/news/video-content-geo.html</link>
